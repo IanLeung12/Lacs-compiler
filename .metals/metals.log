@@ -1,0 +1,1056 @@
+2026.09.17 23:50:16 INFO  Started: Metals version 1.6.9 in folders 'C:\Users\ianto\dev\cs241e' for client Visual Studio Code 1.138.0.
+2026.09.17 23:50:16 INFO  Memory monitor started
+2026.09.17 23:50:17 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.09.17 23:50:17 INFO  no build target found for C:\Users\ianto\dev\cs241e\build.sbt. Using presentation compiler with project's scala-library version: 3.3.8
+Sep. 17, 2026 11:50:25 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2
+Sep. 17, 2026 11:50:25 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 5
+Sep. 17, 2026 11:50:25 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 1
+2026.09.17 23:50:30 INFO  running 'C:\Users\ianto\AppData\Local\Coursier\cache\arc\https\github.com\adoptium\temurin17-binaries\releases\download\jdk-17.0.20.1%252B1\OpenJDK17U-jdk_x64_windows_hotspot_17.0.20.1_1.zip\jdk-17.0.20.1+1\bin\java.exe -Djline.terminal=jline.UnsupportedTerminal -Dsbt.log.noformat=true -Dfile.encoding=UTF-8 -jar C:\Users\ianto\AppData\Local\Temp\metals8192951180857606141\sbt-launch.jar -Dbloop.export-jar-classifiers=sources -Dbloop.export-meta-build=true bloopInstall'
+2026.09.17 23:50:30 INFO  no build target found for C:\Users\ianto\dev\cs241e\project\metals.sbt. Using presentation compiler with project's scala-library version: 3.3.8
+2026.09.17 23:50:30 WARN  no build target for: C:\Users\ianto\dev\cs241e\project\metals.sbt
+2026.09.17 23:50:30 WARN  no build target for: C:\Users\ianto\dev\cs241e\project\project\metals.sbt
+2026.09.17 23:50:30 ERROR [info] [launcher] getting org.scala-sbt sbt 1.11.4  (this may take some time)...
+2026.09.17 23:50:32 INFO  no build target found for C:\Users\ianto\dev\cs241e\project\project\metals.sbt. Using presentation compiler with project's scala-library version: 3.3.8
+2026.09.17 23:50:43 ERROR [info] [launcher] getting Scala 2.12.20 (for sbt)...
+2026.09.17 23:50:50 INFO  [info] welcome to sbt 1.11.4 (Eclipse Adoptium Java 17.0.20.1)
+2026.09.17 23:50:54 INFO  [info] loading settings for project cs241e-build-build from metals.sbt...
+2026.09.17 23:50:55 INFO  [info] loading project definition from C:\Users\ianto\dev\cs241e\project\project
+2026.09.17 23:50:59 INFO  [info] loading settings for project cs241e-build from metals.sbt...
+2026.09.17 23:50:59 INFO  [info] loading project definition from C:\Users\ianto\dev\cs241e\project
+2026.09.17 23:51:06 INFO  [success] Generated .bloop\cs241e-build.json
+2026.09.17 23:51:06 INFO  [success] Total time: 7 s, completed Sep. 17, 2026, 11:51:06 p.m.
+2026.09.17 23:51:11 INFO  [info] loading settings for project cs241e from build.sbt...
+2026.09.17 23:51:11 INFO  [info] set current project to cs241e (in build file:/C:/Users/ianto/dev/cs241e/)
+2026.09.17 23:51:26 INFO  [success] Generated .bloop\cs241e.json
+2026.09.17 23:51:26 INFO  [success] Generated .bloop\cs241e-test.json
+2026.09.17 23:51:26 INFO  [success] Total time: 15 s, completed Sep. 17, 2026, 11:51:26 p.m.
+2026.09.17 23:51:26 INFO  time: ran 'sbt bloopInstall' in 56s
+2026.09.17 23:51:26 INFO  Attempting to connect to the build server...
+2026.09.17 23:51:26 INFO  No running Bloop server found, starting one.
+2026.09.17 23:51:39 INFO  Starting compilation server
+2026.09.17 23:51:42 INFO  Tracing is disabled for protocol BSP. To enable tracing of incoming and outgoing JSON messages, create an empty file at C:\Users\ianto\dev\cs241e\.metals\bsp.trace.json or C:\Users\ianto\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2026.09.17 23:51:43 INFO  Attempting to connect to the build server...
+2026.09.17 23:51:43 INFO  Found a Bloop server running
+2026.09.17 23:51:43 INFO  Tracing is disabled for protocol BSP. To enable tracing of incoming and outgoing JSON messages, create an empty file at C:\Users\ianto\dev\cs241e\project\.metals\bsp.trace.json or C:\Users\ianto\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2026.09.17 23:51:46 INFO  time: Connected to build server in 19s
+2026.09.17 23:51:46 INFO  Connected to Build server: Bloop v2.1.2
+2026.09.17 23:51:46 INFO  time: Imported build in 0.24s
+2026.09.17 23:51:56 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.09.17 23:52:17 INFO  time: indexed workspace in 30s
+Sep. 17, 2026 11:55:22 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6
+2026.09.17 23:55:22 INFO  compiling cs241e (18 scala sources)
+2026.09.17 23:55:28 WARN  there was 1 feature warning; re-run with -feature for details
+2026.09.17 23:55:28 INFO  time: compiled cs241e in 6.72s
+2026.09.17 23:55:53 INFO  compiling cs241e (18 scala sources)
+2026.09.17 23:56:01 WARN  there was 1 feature warning; re-run with -feature for details
+2026.09.17 23:56:03 INFO  time: compiled cs241e in 10s
+2026.09.17 23:57:20 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:57:20 WARN  no build target for: C:\Users\ianto\dev\cs241e\ref\CPU.scala
+2026.09.17 23:57:33 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Bits.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:57:33 WARN  no build target for: C:\Users\ianto\dev\cs241e\ref\Bits.scala
+2026.09.17 23:57:42 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:57:42 WARN  no build target for: C:\Users\ianto\dev\cs241e\ref\State.scala
+2026.09.17 23:57:48 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Word.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:57:48 WARN  no build target for: C:\Users\ianto\dev\cs241e\ref\Word.scala
+2026.09.17 23:57:54 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Word.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:57:54 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Word.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:57:54 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Word.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:57:55 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Word.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:57:55 WARN  no build target for: C:\Users\ianto\dev\cs241e\ref\Word.scala
+2026.09.17 23:57:57 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Word.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:57:57 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Word.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:57:57 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Word.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:57:57 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Word.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:57:58 WARN  no build target for: C:\Users\ianto\dev\cs241e\ref\Bits.scala
+2026.09.17 23:57:58 WARN  no build target for: C:\Users\ianto\dev\cs241e\ref\Word.scala
+2026.09.17 23:57:59 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Bits.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:57:59 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Bits.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:00 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Bits.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:00 WARN  no build target for: C:\Users\ianto\dev\cs241e\ref\Bits.scala
+2026.09.17 23:58:01 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Bits.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:01 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Bits.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:01 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Bits.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:01 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Bits.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:01 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Bits.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:01 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Bits.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:02 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Bits.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:02 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Bits.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:03 WARN  no build target for: C:\Users\ianto\dev\cs241e\ref\Bits.scala
+2026.09.17 23:58:09 WARN  no build target for: C:\Users\ianto\dev\cs241e\ref\CPU.scala
+2026.09.17 23:58:10 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:10 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:11 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:11 WARN  no build target for: C:\Users\ianto\dev\cs241e\ref\CPU.scala
+2026.09.17 23:58:14 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:14 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:16 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:16 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:16 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:16 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+Sep. 17, 2026 11:58:17 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 173
+2026.09.17 23:58:16 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:16 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:17 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:17 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:18 WARN  no build target for: C:\Users\ianto\dev\cs241e\ref\CPU.scala
+2026.09.17 23:58:23 WARN  no build target for: C:\Users\ianto\dev\cs241e\ref\Word.scala
+2026.09.17 23:58:23 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:23 WARN  no build target for: C:\Users\ianto\dev\cs241e\ref\CPU.scala
+2026.09.17 23:58:23 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:23 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:23 WARN  no build target for: C:\Users\ianto\dev\cs241e\ref\State.scala
+2026.09.17 23:58:24 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:24 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:25 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:25 WARN  no build target for: C:\Users\ianto\dev\cs241e\ref\State.scala
+2026.09.17 23:58:26 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:26 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:26 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:26 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:26 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:26 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:27 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:27 WARN  no build target for: C:\Users\ianto\dev\cs241e\ref\State.scala
+2026.09.17 23:58:31 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:31 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:31 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:31 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:31 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:31 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:32 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:32 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:33 WARN  no build target for: C:\Users\ianto\dev\cs241e\ref\State.scala
+2026.09.17 23:58:32 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:32 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:34 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:34 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:34 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:34 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:35 WARN  no build target for: C:\Users\ianto\dev\cs241e\ref\State.scala
+2026.09.17 23:58:35 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:58 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:58 WARN  no build target for: C:\Users\ianto\dev\cs241e\ref\State.scala
+2026.09.17 23:58:58 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:58 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:58:59 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:02 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Bits.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:02 WARN  no build target for: C:\Users\ianto\dev\cs241e\ref\Bits.scala
+2026.09.17 23:59:02 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Bits.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:02 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Bits.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:03 WARN  no build target for: C:\Users\ianto\dev\cs241e\ref\Word.scala
+2026.09.17 23:59:03 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:04 WARN  no build target for: C:\Users\ianto\dev\cs241e\ref\CPU.scala
+2026.09.17 23:59:03 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:03 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:03 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Bits.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:04 WARN  no build target for: C:\Users\ianto\dev\cs241e\ref\Bits.scala
+2026.09.17 23:59:03 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Bits.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:05 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Bits.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:11 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Bits.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:16 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:16 WARN  no build target for: C:\Users\ianto\dev\cs241e\ref\State.scala
+2026.09.17 23:59:16 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:16 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:24 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:24 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:24 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:24 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:24 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:24 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:25 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:26 WARN  no build target for: C:\Users\ianto\dev\cs241e\ref\State.scala
+2026.09.17 23:59:27 WARN  no build target for: C:\Users\ianto\dev\cs241e\ref\Word.scala
+2026.09.17 23:59:33 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Word.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:33 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Word.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:34 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Word.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:33 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Word.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:35 WARN  no build target for: C:\Users\ianto\dev\cs241e\ref\Word.scala
+2026.09.17 23:59:35 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Bits.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:35 WARN  no build target for: C:\Users\ianto\dev\cs241e\ref\Bits.scala
+2026.09.17 23:59:35 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Bits.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:35 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Bits.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:37 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Bits.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:38 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:38 WARN  no build target for: C:\Users\ianto\dev\cs241e\ref\CPU.scala
+2026.09.17 23:59:38 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:38 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:38 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:43 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:47 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:47 WARN  no build target for: C:\Users\ianto\dev\cs241e\ref\State.scala
+2026.09.17 23:59:47 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:47 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:49 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:49 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:49 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:49 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:49 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:50 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:50 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:50 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:51 WARN  no build target for: C:\Users\ianto\dev\cs241e\ref\Word.scala
+2026.09.17 23:59:50 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Word.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:51 WARN  no build target for: C:\Users\ianto\dev\cs241e\ref\State.scala
+2026.09.17 23:59:51 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Word.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:52 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Word.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:52 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Word.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:52 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Word.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:52 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Word.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:53 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Word.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:53 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Word.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:53 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Word.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:54 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Word.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:55 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:55 WARN  no build target for: C:\Users\ianto\dev\cs241e\ref\State.scala
+2026.09.17 23:59:55 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:55 WARN  no build target for: C:\Users\ianto\dev\cs241e\ref\Word.scala
+2026.09.17 23:59:55 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:55 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.17 23:59:56 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:00:01 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:00:01 WARN  no build target for: C:\Users\ianto\dev\cs241e\ref\CPU.scala
+2026.09.18 00:00:01 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:00:01 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:00:03 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:00:03 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Bits.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:00:04 WARN  no build target for: C:\Users\ianto\dev\cs241e\ref\Bits.scala
+2026.09.18 00:00:04 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Bits.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:00:04 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Bits.scala. Using presentation compiler with project's scala-library version: 3.3.6
+Sep. 18, 2026 12:00:12 A.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 507
+Sep. 18, 2026 12:00:29 A.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 526
+2026.09.18 00:00:35 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:00:35 INFO  time: compiled cs241e in 0.71s
+Sep. 18, 2026 12:00:53 A.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 576
+2026.09.18 00:01:11 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Bits.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:01:11 WARN  no build target for: C:\Users\ianto\dev\cs241e\ref\Bits.scala
+2026.09.18 00:01:11 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Bits.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:01:11 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Bits.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:01:35 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:01:35 INFO  time: compiled cs241e in 0.25s
+2026.09.18 00:03:46 WARN  no build target for: C:\Users\ianto\dev\cs241e\ref\Word.scala
+2026.09.18 00:03:46 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Word.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:03:46 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Word.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:04:37 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:04:37 INFO  time: compiled cs241e in 0.36s
+2026.09.18 00:04:39 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:04:39 INFO  time: compiled cs241e in 0.68s
+2026.09.18 00:04:46 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:04:46 INFO  time: compiled cs241e in 0.56s
+2026.09.18 00:04:51 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:04:51 INFO  time: compiled cs241e in 0.49s
+2026.09.18 00:05:12 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:05:12 INFO  time: compiled cs241e in 0.44s
+2026.09.18 00:05:20 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:05:20 INFO  time: compiled cs241e in 0.44s
+2026.09.18 00:05:36 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:05:36 INFO  time: compiled cs241e in 0.42s
+2026.09.18 00:05:38 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:05:38 INFO  time: compiled cs241e in 0.46s
+2026.09.18 00:05:39 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:05:39 INFO  time: compiled cs241e in 0.41s
+2026.09.18 00:05:42 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:05:42 INFO  time: compiled cs241e in 0.39s
+2026.09.18 00:05:46 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:05:46 INFO  time: compiled cs241e in 0.39s
+2026.09.18 00:05:50 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:05:50 INFO  time: compiled cs241e in 0.46s
+2026.09.18 00:05:53 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:05:53 INFO  time: compiled cs241e in 0.35s
+2026.09.18 00:05:57 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:05:57 INFO  time: compiled cs241e in 0.34s
+2026.09.18 00:05:59 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A1.scala
+2026.09.18 00:05:59 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:05:59 INFO  time: compiled cs241e in 0.36s
+2026.09.18 00:06:01 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:06:01 INFO  time: compiled cs241e in 0.35s
+2026.09.18 00:08:32 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:08:32 INFO  time: compiled cs241e in 0.48s
+2026.09.18 00:08:35 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:08:35 INFO  time: compiled cs241e in 0.39s
+2026.09.18 00:08:44 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:08:44 INFO  time: compiled cs241e in 0.36s
+2026.09.18 00:08:46 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:08:46 INFO  time: compiled cs241e in 0.42s
+2026.09.18 00:08:53 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:08:53 INFO  time: compiled cs241e in 0.34s
+2026.09.18 00:09:02 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:09:02 INFO  time: compiled cs241e in 0.36s
+2026.09.18 00:09:13 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:09:13 INFO  time: compiled cs241e in 0.34s
+2026.09.18 00:09:16 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:09:16 INFO  time: compiled cs241e in 0.37s
+2026.09.18 00:09:21 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:09:21 INFO  time: compiled cs241e in 0.33s
+2026.09.18 00:09:24 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:09:24 INFO  time: compiled cs241e in 0.46s
+2026.09.18 00:09:26 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:09:26 INFO  time: compiled cs241e in 0.41s
+2026.09.18 00:09:28 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:09:28 INFO  time: compiled cs241e in 0.29s
+2026.09.18 00:09:33 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:09:33 INFO  time: compiled cs241e in 0.2s
+2026.09.18 00:09:36 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:09:36 INFO  time: compiled cs241e in 0.39s
+2026.09.18 00:09:43 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:09:43 INFO  time: compiled cs241e in 0.39s
+2026.09.18 00:09:52 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:09:52 INFO  time: compiled cs241e in 0.33s
+2026.09.18 00:09:55 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:09:55 INFO  time: compiled cs241e in 0.3s
+2026.09.18 00:09:58 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:09:58 INFO  time: compiled cs241e in 0.33s
+2026.09.18 00:10:01 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:10:01 INFO  time: compiled cs241e in 0.38s
+2026.09.18 00:10:04 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:10:04 INFO  time: compiled cs241e in 0.39s
+2026.09.18 00:10:06 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:10:06 INFO  time: compiled cs241e in 0.34s
+2026.09.18 00:10:09 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:10:09 INFO  time: compiled cs241e in 0.39s
+2026.09.18 00:10:11 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:10:11 INFO  time: compiled cs241e in 0.39s
+2026.09.18 00:10:14 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:10:14 INFO  time: compiled cs241e in 0.35s
+2026.09.18 00:10:16 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:10:16 INFO  time: compiled cs241e in 0.35s
+2026.09.18 00:10:18 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:10:18 INFO  time: compiled cs241e in 0.36s
+Sep. 18, 2026 12:10:19 A.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 1515
+2026.09.18 00:10:22 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:10:22 INFO  time: compiled cs241e in 0.32s
+2026.09.18 00:10:32 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:10:32 INFO  time: compiled cs241e in 0.12s
+2026.09.18 00:10:33 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A1.scala
+2026.09.18 00:10:33 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A1.scala
+2026.09.18 00:10:37 INFO  Created report: Optional[file:///C:/Users/ianto/dev/cs241e/src/cs241e/assignments/A1.scala]
+2026.09.18 00:10:37 INFO  empty definition using pc, found symbol in pc: cs241e/mips/Word. (full report at: "C:\Users\ianto\dev\cs241e\.metals\.reports\metals-full\2026-09-18\r_empty-definition_(cs241e)_00-10-37-577.md")
+2026.09.18 00:10:40 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:10:40 INFO  time: compiled cs241e in 0.3s
+2026.09.18 00:10:46 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:10:46 INFO  time: compiled cs241e in 0.31s
+2026.09.18 00:10:49 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:10:49 INFO  time: compiled cs241e in 0.34s
+2026.09.18 00:10:52 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:10:52 INFO  time: compiled cs241e in 0.38s
+2026.09.18 00:10:53 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:10:53 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A1.scala
+2026.09.18 00:10:53 INFO  time: compiled cs241e in 0.28s
+2026.09.18 00:10:55 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:10:55 INFO  time: compiled cs241e in 0.3s
+2026.09.18 00:10:57 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:10:57 INFO  time: compiled cs241e in 0.28s
+2026.09.18 00:11:02 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:11:02 INFO  time: compiled cs241e in 0.29s
+2026.09.18 00:11:05 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:11:05 INFO  time: compiled cs241e in 0.39s
+2026.09.18 00:12:36 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:36 WARN  no build target for: C:\Users\ianto\dev\cs241e\ref\CPU.scala
+2026.09.18 00:12:36 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:36 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:36 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:36 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:37 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:37 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:37 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:37 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:37 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:38 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:38 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:40 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:40 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:40 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:42 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:42 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:42 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:42 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:42 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:42 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:43 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:43 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:43 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:43 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:43 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:43 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:43 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:44 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:44 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:44 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:44 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:44 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:44 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:44 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:44 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:44 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:44 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:44 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:44 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:45 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:45 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:45 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:45 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:45 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:45 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:45 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:45 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:45 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:45 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:46 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:46 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:46 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:46 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:46 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:46 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:46 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:46 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:46 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:46 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:46 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:47 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:47 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:47 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:47 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:47 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:47 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:47 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:47 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:47 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:47 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:48 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:48 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:48 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:48 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:48 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:48 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:49 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:49 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:49 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:49 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:51 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:51 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:51 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:51 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:52 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:52 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:52 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:54 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:54 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:54 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:54 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:54 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:54 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:12:55 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+Sep. 18, 2026 12:13:23 A.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2044
+2026.09.18 00:19:33 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:19:33 WARN  no build target for: C:\Users\ianto\dev\cs241e\ref\CPU.scala
+2026.09.18 00:19:33 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:19:33 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:19:33 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:19:46 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Bits.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:19:46 WARN  no build target for: C:\Users\ianto\dev\cs241e\ref\Bits.scala
+2026.09.18 00:19:46 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Bits.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:19:46 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Bits.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:19:46 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:19:47 WARN  no build target for: C:\Users\ianto\dev\cs241e\ref\CPU.scala
+2026.09.18 00:19:47 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:19:47 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:19:47 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:19:47 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:19:51 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:19:51 WARN  no build target for: C:\Users\ianto\dev\cs241e\ref\State.scala
+2026.09.18 00:19:51 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:19:51 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:19:53 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:19:53 WARN  no build target for: C:\Users\ianto\dev\cs241e\ref\CPU.scala
+2026.09.18 00:19:53 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:19:53 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:19:53 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:20:04 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Bits.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:20:04 WARN  no build target for: C:\Users\ianto\dev\cs241e\ref\Bits.scala
+2026.09.18 00:20:04 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Bits.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:20:04 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Bits.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:20:18 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:20:18 WARN  no build target for: C:\Users\ianto\dev\cs241e\ref\CPU.scala
+2026.09.18 00:20:18 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:20:18 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:20:18 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:20:19 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:20:32 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:20:33 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:20:33 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:20:45 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:20:45 INFO  time: compiled cs241e in 0.25s
+2026.09.18 00:20:48 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:20:48 INFO  time: compiled cs241e in 0.18s
+2026.09.18 00:20:51 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:20:51 INFO  time: compiled cs241e in 0.2s
+2026.09.18 00:20:52 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:20:52 INFO  time: compiled cs241e in 0.23s
+2026.09.18 00:20:59 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:20:59 INFO  time: compiled cs241e in 0.16s
+2026.09.18 00:21:04 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:21:04 INFO  time: compiled cs241e in 0.18s
+2026.09.18 00:21:08 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:21:08 INFO  time: compiled cs241e in 0.16s
+Sep. 18, 2026 12:21:23 A.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2522
+2026.09.18 00:21:24 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:21:24 INFO  time: compiled cs241e in 0.57s
+2026.09.18 00:21:28 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:21:28 INFO  time: compiled cs241e in 0.58s
+2026.09.18 00:21:43 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:21:43 INFO  time: compiled cs241e in 0.64s
+2026.09.18 00:21:53 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:21:53 INFO  time: compiled cs241e in 0.19s
+Sep. 18, 2026 12:21:54 A.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2650
+2026.09.18 00:21:56 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:21:56 INFO  time: compiled cs241e in 0.24s
+2026.09.18 00:22:02 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:22:02 INFO  time: compiled cs241e in 0.19s
+2026.09.18 00:22:30 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:22:30 INFO  time: compiled cs241e in 0.19s
+2026.09.18 00:22:33 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:22:33 INFO  time: compiled cs241e in 0.44s
+2026.09.18 00:22:46 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:22:46 INFO  time: compiled cs241e in 0.53s
+2026.09.18 00:22:50 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:22:50 INFO  time: compiled cs241e in 0.26s
+2026.09.18 00:22:52 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:22:52 INFO  time: compiled cs241e in 0.51s
+2026.09.18 00:22:54 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:22:54 INFO  time: compiled cs241e in 0.48s
+2026.09.18 00:22:57 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:22:57 INFO  time: compiled cs241e in 0.36s
+2026.09.18 00:23:01 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:23:01 INFO  time: compiled cs241e in 0.32s
+2026.09.18 00:23:33 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:23:33 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+Sep. 18, 2026 12:23:33 A.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2980
+2026.09.18 00:23:33 INFO  time: compiled cs241e in 0.21s
+2026.09.18 00:23:34 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:23:34 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:23:35 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:23:35 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:23:35 INFO  time: compiled cs241e in 0.5s
+2026.09.18 00:23:48 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:23:48 INFO  time: compiled cs241e in 0.37s
+2026.09.18 00:23:53 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:23:53 INFO  time: compiled cs241e in 0.17s
+2026.09.18 00:23:54 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:23:55 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:23:56 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:23:57 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:23:58 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:23:58 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:23:58 INFO  time: compiled cs241e in 0.39s
+2026.09.18 00:24:02 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:24:02 INFO  time: compiled cs241e in 0.19s
+2026.09.18 00:24:20 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:24:20 INFO  time: compiled cs241e in 0.18s
+2026.09.18 00:24:24 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:24:24 INFO  time: compiled cs241e in 0.22s
+2026.09.18 00:24:26 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:24:26 INFO  time: compiled cs241e in 0.4s
+2026.09.18 00:24:33 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:24:33 INFO  time: compiled cs241e in 0.34s
+2026.09.18 00:24:35 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:24:35 INFO  time: compiled cs241e in 0.31s
+2026.09.18 00:24:38 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:24:38 INFO  time: compiled cs241e in 0.31s
+2026.09.18 00:24:41 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:24:41 INFO  time: compiled cs241e in 0.32s
+2026.09.18 00:24:42 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:24:42 INFO  time: compiled cs241e in 0.36s
+2026.09.18 00:25:41 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:25:41 INFO  time: compiled cs241e in 0.41s
+2026.09.18 00:25:47 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:25:47 INFO  time: compiled cs241e in 0.47s
+2026.09.18 00:25:50 INFO  Created report: Optional[file:///C:/Users/ianto/dev/cs241e/src/cs241e/assignments/Assembler.scala]
+2026.09.18 00:25:50 INFO  empty definition using pc, found symbol in pc: cs241e/mips/Word. (full report at: "C:\Users\ianto\dev\cs241e\.metals\.reports\metals-full\2026-09-18\r_empty-definition_(cs241e)_00-25-50-293.md")
+2026.09.18 00:25:51 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:25:51 INFO  time: compiled cs241e in 0.34s
+2026.09.18 00:26:00 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:26:00 INFO  time: compiled cs241e in 0.32s
+2026.09.18 00:26:07 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:26:07 INFO  time: compiled cs241e in 0.33s
+2026.09.18 00:26:10 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:26:10 INFO  time: compiled cs241e in 0.35s
+2026.09.18 00:26:15 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:26:15 INFO  time: compiled cs241e in 0.37s
+2026.09.18 00:26:18 INFO  empty definition using pc, found symbol in pc: cs241e/mips/Word. (full report at: "C:\Users\ianto\dev\cs241e\.metals\.reports\metals-full\2026-09-18\r_empty-definition_(cs241e)_00-25-50-293.md")
+2026.09.18 00:26:21 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:26:21 INFO  time: compiled cs241e in 0.16s
+2026.09.18 00:26:26 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:26:26 INFO  time: compiled cs241e in 0.35s
+2026.09.18 00:26:29 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:26:29 INFO  time: compiled cs241e in 0.35s
+2026.09.18 00:26:33 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:26:33 INFO  time: compiled cs241e in 0.3s
+2026.09.18 00:26:36 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:26:36 INFO  time: compiled cs241e in 0.27s
+2026.09.18 00:26:46 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:26:46 INFO  time: compiled cs241e in 0.31s
+2026.09.18 00:26:47 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:26:47 INFO  time: compiled cs241e in 0.31s
+2026.09.18 00:26:53 INFO  empty definition using pc, found symbol in pc: cs241e/mips/Word. (full report at: "C:\Users\ianto\dev\cs241e\.metals\.reports\metals-full\2026-09-18\r_empty-definition_(cs241e)_00-25-50-293.md")
+Exception in thread "pool-9-thread-1" java.lang.InterruptedException
+	at scala.meta.internal.metals.FutureCancelToken.checkCanceled(FutureCancelToken.scala:29)
+	at scala.meta.internal.pc.CompilerAccess.onCompilerJobQueue$$anonfun$1(CompilerAccess.scala:244)
+	at scala.meta.internal.pc.CompilerJobQueue$Job.run(CompilerJobQueue.scala:153)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026.09.18 00:26:55 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:26:55 INFO  time: compiled cs241e in 0.33s
+2026.09.18 00:26:58 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:26:58 INFO  time: compiled cs241e in 0.37s
+2026.09.18 00:27:07 INFO  empty definition using pc, found symbol in pc: cs241e/mips/Word. (full report at: "C:\Users\ianto\dev\cs241e\.metals\.reports\metals-full\2026-09-18\r_empty-definition_(cs241e)_00-25-50-293.md")
+2026.09.18 00:27:07 INFO  empty definition using pc, found symbol in pc: cs241e/mips/Word. (full report at: "C:\Users\ianto\dev\cs241e\.metals\.reports\metals-full\2026-09-18\r_empty-definition_(cs241e)_00-25-50-293.md")
+2026.09.18 00:27:09 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:27:09 INFO  time: compiled cs241e in 0.31s
+Sep. 18, 2026 12:27:21 A.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 3803
+2026.09.18 00:27:21 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:27:21 INFO  time: compiled cs241e in 0.31s
+2026.09.18 00:27:23 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:27:23 INFO  time: compiled cs241e in 0.28s
+2026.09.18 00:27:27 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:27:27 INFO  time: compiled cs241e in 0.36s
+2026.09.18 00:27:34 INFO  empty definition using pc, found symbol in pc: cs241e/mips/Word. (full report at: "C:\Users\ianto\dev\cs241e\.metals\.reports\metals-full\2026-09-18\r_empty-definition_(cs241e)_00-25-50-293.md")
+2026.09.18 00:27:35 INFO  empty definition using pc, found symbol in pc: cs241e/mips/Word. (full report at: "C:\Users\ianto\dev\cs241e\.metals\.reports\metals-full\2026-09-18\r_empty-definition_(cs241e)_00-25-50-293.md")
+2026.09.18 00:27:36 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:27:36 INFO  time: compiled cs241e in 0.21s
+2026.09.18 00:27:41 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:27:41 INFO  time: compiled cs241e in 0.15s
+2026.09.18 00:27:45 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:27:45 INFO  time: compiled cs241e in 0.35s
+2026.09.18 00:27:49 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:27:49 INFO  time: compiled cs241e in 0.31s
+2026.09.18 00:27:51 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:27:51 INFO  time: compiled cs241e in 0.35s
+2026.09.18 00:27:57 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:27:57 INFO  time: compiled cs241e in 0.17s
+2026.09.18 00:28:01 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:28:01 INFO  time: compiled cs241e in 0.19s
+2026.09.18 00:28:10 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:28:10 INFO  time: compiled cs241e in 0.16s
+Sep. 18, 2026 12:28:10 A.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 4063
+2026.09.18 00:28:12 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:28:12 INFO  time: compiled cs241e in 0.36s
+Sep. 18, 2026 12:28:19 A.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 4091
+2026.09.18 00:28:19 INFO  empty definition using pc, found symbol in pc: cs241e/mips/Word. (full report at: "C:\Users\ianto\dev\cs241e\.metals\.reports\metals-full\2026-09-18\r_empty-definition_(cs241e)_00-25-50-293.md")
+2026.09.18 00:28:20 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:28:20 INFO  time: compiled cs241e in 0.33s
+2026.09.18 00:28:25 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:28:25 INFO  time: compiled cs241e in 0.3s
+2026.09.18 00:28:28 INFO  empty definition using pc, found symbol in pc: cs241e/mips/Word. (full report at: "C:\Users\ianto\dev\cs241e\.metals\.reports\metals-full\2026-09-18\r_empty-definition_(cs241e)_00-25-50-293.md")
+2026.09.18 00:28:28 INFO  Created report: Optional[file:///C:/Users/ianto/dev/cs241e/src/cs241e/assignments/Assembler.scala]
+2026.09.18 00:28:28 INFO  empty definition using pc, found symbol in pc: cs241e/mips/Word# (full report at: "C:\Users\ianto\dev\cs241e\.metals\.reports\metals-full\2026-09-18\r_empty-definition_(cs241e)_00-28-28-838.md")
+2026.09.18 00:28:29 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:28:29 INFO  time: compiled cs241e in 0.31s
+2026.09.18 00:28:35 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:28:35 INFO  time: compiled cs241e in 0.35s
+2026.09.18 00:29:25 INFO  empty definition using pc, found symbol in pc: cs241e/mips/Word# (full report at: "C:\Users\ianto\dev\cs241e\.metals\.reports\metals-full\2026-09-18\r_empty-definition_(cs241e)_00-28-28-838.md")
+2026.09.18 00:29:27 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:29:27 INFO  time: compiled cs241e in 0.22s
+2026.09.18 00:29:46 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:29:46 INFO  time: compiled cs241e in 0.15s
+2026.09.18 00:29:52 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:29:52 INFO  time: compiled cs241e in 0.17s
+2026.09.18 00:30:46 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:30:46 INFO  time: compiled cs241e in 0.24s
+2026.09.18 00:30:48 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:30:48 INFO  time: compiled cs241e in 0.18s
+2026.09.18 00:30:54 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:30:54 INFO  time: compiled cs241e in 0.15s
+2026.09.18 00:30:58 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:30:58 INFO  time: compiled cs241e in 0.16s
+2026.09.18 00:31:01 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:31:01 INFO  time: compiled cs241e in 0.16s
+2026.09.18 00:31:19 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:31:19 INFO  time: compiled cs241e in 0.18s
+2026.09.18 00:31:42 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:31:42 INFO  time: compiled cs241e in 0.14s
+2026.09.18 00:31:44 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:31:44 INFO  time: compiled cs241e in 0.34s
+2026.09.18 00:31:47 INFO  empty definition using pc, found symbol in pc: cs241e/mips/Word. (full report at: "C:\Users\ianto\dev\cs241e\.metals\.reports\metals-full\2026-09-18\r_empty-definition_(cs241e)_00-25-50-293.md")
+2026.09.18 00:31:48 INFO  Created report: Optional[file:///C:/Users/ianto/dev/cs241e/src/cs241e/assignments/Assembler.scala]
+2026.09.18 00:31:48 INFO  empty definition using pc, found symbol in pc: `<none>`. (full report at: "C:\Users\ianto\dev\cs241e\.metals\.reports\metals-full\2026-09-18\r_empty-definition_(cs241e)_00-31-48-389.md")
+Sep. 18, 2026 12:31:49 A.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 4566
+2026.09.18 00:31:50 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:31:50 INFO  time: compiled cs241e in 0.34s
+2026.09.18 00:31:56 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:31:56 INFO  time: compiled cs241e in 0.37s
+Sep. 18, 2026 12:32:07 A.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 4617
+2026.09.18 00:32:08 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:32:08 INFO  time: compiled cs241e in 0.35s
+2026.09.18 00:32:18 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:32:18 INFO  time: compiled cs241e in 0.42s
+2026.09.18 00:32:24 INFO  empty definition using pc, found symbol in pc: cs241e/mips/Word. (full report at: "C:\Users\ianto\dev\cs241e\.metals\.reports\metals-full\2026-09-18\r_empty-definition_(cs241e)_00-25-50-293.md")
+2026.09.18 00:32:25 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:32:25 INFO  time: compiled cs241e in 0.41s
+2026.09.18 00:32:29 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:32:29 INFO  time: compiled cs241e in 0.41s
+2026.09.18 00:32:37 INFO  empty definition using pc, found symbol in pc: cs241e/mips/Word. (full report at: "C:\Users\ianto\dev\cs241e\.metals\.reports\metals-full\2026-09-18\r_empty-definition_(cs241e)_00-25-50-293.md")
+2026.09.18 00:32:39 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:32:39 INFO  time: compiled cs241e in 0.32s
+2026.09.18 00:32:45 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:32:45 INFO  time: compiled cs241e in 0.36s
+2026.09.18 00:32:46 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:32:46 INFO  time: compiled cs241e in 0.37s
+2026.09.18 00:32:49 INFO  empty definition using pc, found symbol in pc: cs241e/mips/Word. (full report at: "C:\Users\ianto\dev\cs241e\.metals\.reports\metals-full\2026-09-18\r_empty-definition_(cs241e)_00-25-50-293.md")
+2026.09.18 00:32:49 INFO  empty definition using pc, found symbol in pc: cs241e/mips/Word. (full report at: "C:\Users\ianto\dev\cs241e\.metals\.reports\metals-full\2026-09-18\r_empty-definition_(cs241e)_00-25-50-293.md")
+2026.09.18 00:32:50 INFO  empty definition using pc, found symbol in pc: cs241e/mips/Word. (full report at: "C:\Users\ianto\dev\cs241e\.metals\.reports\metals-full\2026-09-18\r_empty-definition_(cs241e)_00-25-50-293.md")
+2026.09.18 00:32:51 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:32:51 INFO  time: compiled cs241e in 0.41s
+2026.09.18 00:32:52 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:32:52 INFO  time: compiled cs241e in 0.34s
+2026.09.18 00:32:55 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:32:55 INFO  time: compiled cs241e in 0.33s
+Sep. 18, 2026 12:33:06 A.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 4813
+Exception in thread "pool-9-thread-2" java.lang.InterruptedException
+	at scala.meta.internal.metals.FutureCancelToken.checkCanceled(FutureCancelToken.scala:29)
+	at scala.meta.internal.pc.CompilerAccess.onCompilerJobQueue$$anonfun$1(CompilerAccess.scala:244)
+	at scala.meta.internal.pc.CompilerJobQueue$Job.run(CompilerJobQueue.scala:153)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Exception in thread "pool-9-thread-3" java.lang.InterruptedException
+	at scala.meta.internal.metals.FutureCancelToken.checkCanceled(FutureCancelToken.scala:29)
+	at scala.meta.internal.pc.CompilerAccess.onCompilerJobQueue$$anonfun$1(CompilerAccess.scala:244)
+	at scala.meta.internal.pc.CompilerJobQueue$Job.run(CompilerJobQueue.scala:153)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026.09.18 00:33:06 INFO  empty definition using pc, found symbol in pc: cs241e/mips/Word# (full report at: "C:\Users\ianto\dev\cs241e\.metals\.reports\metals-full\2026-09-18\r_empty-definition_(cs241e)_00-28-28-838.md")
+2026.09.18 00:33:06 INFO  empty definition using pc, found symbol in pc: cs241e/mips/Word. (full report at: "C:\Users\ianto\dev\cs241e\.metals\.reports\metals-full\2026-09-18\r_empty-definition_(cs241e)_00-25-50-293.md")
+2026.09.18 00:33:08 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:33:08 INFO  time: compiled cs241e in 0.15s
+2026.09.18 00:33:11 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:33:11 INFO  time: compiled cs241e in 0.18s
+2026.09.18 00:33:13 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:33:13 INFO  time: compiled cs241e in 0.29s
+2026.09.18 00:33:15 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:33:15 INFO  time: compiled cs241e in 0.36s
+2026.09.18 00:33:19 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:33:19 INFO  time: compiled cs241e in 0.3s
+2026.09.18 00:33:19 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:33:21 INFO  time: compiled cs241e in 0.29s
+2026.09.18 00:33:22 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:33:22 INFO  time: compiled cs241e in 0.44s
+2026.09.18 00:33:25 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:33:25 INFO  time: compiled cs241e in 0.37s
+2026.09.18 00:33:27 INFO  empty definition using pc, found symbol in pc: cs241e/mips/Word. (full report at: "C:\Users\ianto\dev\cs241e\.metals\.reports\metals-full\2026-09-18\r_empty-definition_(cs241e)_00-25-50-293.md")
+2026.09.18 00:33:29 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:33:29 INFO  time: compiled cs241e in 0.35s
+2026.09.18 00:33:31 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:33:31 INFO  time: compiled cs241e in 0.33s
+2026.09.18 00:34:44 WARN  no build target for: C:\Users\ianto\dev\cs241e\ref\Word.scala
+2026.09.18 00:34:44 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Word.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:34:44 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Word.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:34:52 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Word.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:34:52 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Word.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:35:17 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:35:17 INFO  time: compiled cs241e in 0.19s
+2026.09.18 00:35:17 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:35:19 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:35:25 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:35:26 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:35:27 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:35:28 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:35:29 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:35:29 INFO  time: compiled cs241e in 0.16s
+2026.09.18 00:35:29 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:35:37 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:35:37 INFO  time: compiled cs241e in 0.14s
+2026.09.18 00:35:38 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:35:40 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:36:04 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:36:06 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:36:06 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:36:07 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:36:07 INFO  time: compiled cs241e in 0.15s
+2026.09.18 00:36:08 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:36:11 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:36:14 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:36:15 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:36:16 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:36:16 INFO  time: compiled cs241e in 0.16s
+2026.09.18 00:36:17 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:36:17 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:36:21 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:36:22 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:36:22 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:36:23 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:36:24 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:36:24 INFO  time: compiled cs241e in 0.17s
+2026.09.18 00:36:24 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:36:25 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:36:26 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:36:27 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:36:27 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:36:27 INFO  time: compiled cs241e in 0.18s
+2026.09.18 00:36:27 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:36:29 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:36:29 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:36:29 INFO  time: compiled cs241e in 0.17s
+2026.09.18 00:36:31 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:36:32 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:36:32 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:36:33 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:36:33 INFO  time: compiled cs241e in 0.15s
+2026.09.18 00:36:33 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:36:34 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:36:40 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:36:50 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:36:51 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:36:52 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:36:52 INFO  time: compiled cs241e in 0.26s
+2026.09.18 00:36:53 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:36:53 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:36:54 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:36:54 INFO  time: compiled cs241e in 0.17s
+2026.09.18 00:36:54 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:36:57 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:36:58 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:36:59 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:37:00 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:37:00 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:37:00 INFO  time: compiled cs241e in 0.17s
+2026.09.18 00:37:01 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:37:09 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:37:10 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:37:10 INFO  time: compiled cs241e in 0.17s
+2026.09.18 00:37:11 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:37:11 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:37:12 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:37:13 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:37:14 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:37:14 INFO  time: compiled cs241e in 0.17s
+2026.09.18 00:37:14 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:37:15 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+Sep. 18, 2026 12:37:15 A.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 5385
+2026.09.18 00:37:15 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:37:16 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:37:16 INFO  time: compiled cs241e in 0.16s
+2026.09.18 00:37:17 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:37:23 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:37:25 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:37:25 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:37:26 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:37:26 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:37:26 INFO  time: compiled cs241e in 0.17s
+2026.09.18 00:37:27 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:37:28 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:37:28 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:37:28 INFO  time: compiled cs241e in 0.14s
+2026.09.18 00:37:28 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+Sep. 18, 2026 12:37:29 A.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 5431
+2026.09.18 00:37:29 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:37:30 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:37:32 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:37:32 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:37:33 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Assembler.scala
+2026.09.18 00:37:32 INFO  time: compiled cs241e in 0.38s
+2026.09.18 00:37:59 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:37:59 INFO  time: compiled cs241e in 0.38s
+2026.09.18 00:39:00 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:39:00 WARN  no build target for: C:\Users\ianto\dev\cs241e\ref\CPU.scala
+2026.09.18 00:39:00 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:39:00 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:39:00 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:39:00 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Bits.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:39:01 WARN  no build target for: C:\Users\ianto\dev\cs241e\ref\Bits.scala
+2026.09.18 00:39:00 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Bits.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:39:00 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\Bits.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:39:03 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:39:03 WARN  no build target for: C:\Users\ianto\dev\cs241e\ref\State.scala
+2026.09.18 00:39:03 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:39:03 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\State.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 00:39:51 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:39:51 INFO  time: compiled cs241e in 0.39s
+Sep. 18, 2026 12:40:18 A.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 5670
+2026.09.18 00:40:23 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:40:23 INFO  time: compiled cs241e in 0.14s
+2026.09.18 00:40:32 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:40:32 INFO  time: compiled cs241e in 0.13s
+2026.09.18 00:40:37 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:40:37 INFO  time: compiled cs241e in 0.15s
+2026.09.18 00:41:20 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:41:20 INFO  time: compiled cs241e in 0.24s
+2026.09.18 00:41:23 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:41:23 INFO  time: compiled cs241e in 0.37s
+2026.09.18 00:41:25 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:41:25 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A1.scala
+2026.09.18 00:41:25 INFO  time: compiled cs241e in 0.13s
+2026.09.18 00:41:26 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A1.scala
+2026.09.18 00:41:48 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A1.scala
+2026.09.18 00:41:49 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A1.scala
+2026.09.18 00:41:50 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A1.scala
+2026.09.18 00:42:00 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A1.scala
+2026.09.18 00:42:06 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A1.scala
+2026.09.18 00:42:06 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A1.scala
+2026.09.18 00:42:07 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:42:07 INFO  time: compiled cs241e in 0.56s
+2026.09.18 00:42:09 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:42:09 INFO  time: compiled cs241e in 0.13s
+2026.09.18 00:42:09 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A1.scala
+2026.09.18 00:42:10 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A1.scala
+2026.09.18 00:42:12 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A1.scala
+2026.09.18 00:42:13 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A1.scala
+2026.09.18 00:42:14 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:42:14 INFO  time: compiled cs241e in 0.15s
+2026.09.18 00:42:14 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A1.scala
+2026.09.18 00:42:14 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A1.scala
+2026.09.18 00:42:15 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A1.scala
+2026.09.18 00:42:16 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A1.scala
+2026.09.18 00:42:16 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A1.scala
+2026.09.18 00:42:17 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A1.scala
+2026.09.18 00:42:18 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A1.scala
+2026.09.18 00:42:19 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A1.scala
+2026.09.18 00:42:20 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A1.scala
+2026.09.18 00:42:21 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A1.scala
+2026.09.18 00:42:22 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:42:22 INFO  time: compiled cs241e in 0.14s
+2026.09.18 00:42:22 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A1.scala
+2026.09.18 00:42:30 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A1.scala
+2026.09.18 00:42:34 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A1.scala
+2026.09.18 00:42:50 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A1.scala
+2026.09.18 00:42:52 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A1.scala
+2026.09.18 00:42:53 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A1.scala
+2026.09.18 00:43:01 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A1.scala
+2026.09.18 00:43:03 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A1.scala
+2026.09.18 00:43:04 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:43:04 INFO  time: compiled cs241e in 0.43s
+2026.09.18 00:43:22 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:43:22 INFO  time: compiled cs241e in 0.15s
+2026.09.18 00:43:41 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:43:41 INFO  time: compiled cs241e in 0.66s
+2026.09.18 00:43:44 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:43:44 INFO  time: compiled cs241e in 0.12s
+2026.09.18 00:43:59 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:43:59 INFO  time: compiled cs241e in 0.14s
+2026.09.18 00:44:20 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:44:20 INFO  time: compiled cs241e in 0.15s
+2026.09.18 00:44:23 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:44:23 INFO  time: compiled cs241e in 0.14s
+2026.09.18 00:44:41 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:44:41 INFO  time: compiled cs241e in 0.18s
+2026.09.18 00:44:42 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:44:42 INFO  time: compiled cs241e in 0.2s
+2026.09.18 00:44:46 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:44:46 INFO  time: compiled cs241e in 0.14s
+2026.09.18 00:44:52 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:44:52 INFO  time: compiled cs241e in 0.12s
+2026.09.18 00:44:58 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:44:58 INFO  time: compiled cs241e in 0.19s
+2026.09.18 00:45:04 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:45:04 INFO  time: compiled cs241e in 0.32s
+2026.09.18 00:45:06 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:45:06 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A1.scala
+2026.09.18 00:45:06 INFO  time: compiled cs241e in 0.28s
+2026.09.18 00:50:01 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:50:01 INFO  time: compiled cs241e in 0.37s
+2026.09.18 00:50:04 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:50:04 INFO  time: compiled cs241e in 0.33s
+2026.09.18 00:50:55 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:50:55 INFO  time: compiled cs241e in 0.34s
+2026.09.18 00:52:11 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:52:11 INFO  time: compiled cs241e in 0.15s
+2026.09.18 00:52:21 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:52:21 INFO  time: compiled cs241e in 0.3s
+2026.09.18 00:52:24 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:52:24 INFO  time: compiled cs241e in 0.15s
+2026.09.18 00:52:28 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:52:28 INFO  time: compiled cs241e in 0.13s
+2026.09.18 00:52:30 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:52:30 INFO  time: compiled cs241e in 0.14s
+2026.09.18 00:52:41 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:52:41 INFO  time: compiled cs241e in 0.37s
+2026.09.18 00:53:47 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:53:47 INFO  time: compiled cs241e in 0.16s
+2026.09.18 00:53:48 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A1.scala
+2026.09.18 00:53:48 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A1.scala
+2026.09.18 00:53:50 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A1.scala
+2026.09.18 00:53:51 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A1.scala
+2026.09.18 00:53:52 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A1.scala
+2026.09.18 00:53:53 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A1.scala
+Sep. 18, 2026 12:53:54 A.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 7092
+2026.09.18 00:53:54 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A1.scala
+Sep. 18, 2026 12:53:54 A.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 7097
+2026.09.18 00:53:55 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:53:55 INFO  time: compiled cs241e in 0.38s
+2026.09.18 00:58:31 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:58:31 INFO  time: compiled cs241e in 0.2s
+2026.09.18 00:59:27 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:59:27 INFO  time: compiled cs241e in 0.16s
+2026.09.18 00:59:32 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:59:32 INFO  time: compiled cs241e in 0.32s
+2026.09.18 00:59:39 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:59:39 INFO  time: compiled cs241e in 0.16s
+2026.09.18 00:59:43 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:59:43 INFO  time: compiled cs241e in 0.14s
+2026.09.18 00:59:48 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:59:48 INFO  time: compiled cs241e in 0.21s
+2026.09.18 00:59:52 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:59:52 INFO  time: compiled cs241e in 0.16s
+2026.09.18 00:59:54 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:59:54 INFO  time: compiled cs241e in 0.16s
+2026.09.18 00:59:58 INFO  compiling cs241e (1 scala source)
+2026.09.18 00:59:58 INFO  time: compiled cs241e in 0.16s
+2026.09.18 01:00:03 INFO  compiling cs241e (1 scala source)
+2026.09.18 01:00:03 INFO  time: compiled cs241e in 0.13s
+2026.09.18 01:00:26 INFO  compiling cs241e (1 scala source)
+2026.09.18 01:00:26 INFO  time: compiled cs241e in 0.29s
+2026.09.18 01:01:14 INFO  compiling cs241e-test (1 scala source)
+2026.09.18 01:01:14 INFO  time: compiled cs241e-test in 0.86s
+2026.09.18 01:01:38 INFO  compiling cs241e-test (1 scala source)
+2026.09.18 01:01:38 INFO  time: compiled cs241e-test in 0.68s
+2026.09.18 01:01:46 INFO  Tracing is disabled for protocol dap-server. To enable tracing of incoming and outgoing JSON messages, create an empty file at C:\Users\ianto\dev\cs241e\.metals\dap-server.trace.json or C:\Users\ianto\AppData\Local\scalameta\metals\cache\dap-server.trace.json
+Sep. 18, 2026 1:01:53 A.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 7722
+Sep. 18, 2026 1:01:53 A.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 7721
+2026.09.18 01:01:55 INFO  Tracing is disabled for protocol dap-client. To enable tracing of incoming and outgoing JSON messages, create an empty file at C:\Users\ianto\dev\cs241e\.metals\dap-client.trace.json or C:\Users\ianto\AppData\Local\scalameta\metals\cache\dap-client.trace.json
+2026.09.18 01:01:55 INFO  Starting debug proxy for [A1Tests()]
+2026.09.18 01:01:55 INFO  Initialized Scala 3 decoder in 8 milliseconds
+2026.09.18 01:01:55 INFO  Trying to attach to remote debuggee VM kubernetes.docker.internal:58434 .
+2026.09.18 01:01:55 INFO  Attaching to debuggee VM succeeded.
+2026.09.18 01:01:57 INFO  Canceling debug proxy for [A1Tests()]
+2026.09.18 01:01:57 INFO  Closing debug server tcp://0.0.0.0:58430
+2026.09.18 01:01:59 INFO  compiling cs241e-test (1 scala source)
+2026.09.18 01:02:01 INFO  time: compiled cs241e-test in 1.21s
+2026.09.18 01:03:38 INFO  compiling cs241e-test (1 scala source)
+2026.09.18 01:03:39 INFO  time: compiled cs241e-test in 1.13s
+2026.09.18 01:13:56 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 01:13:56 WARN  no build target for: C:\Users\ianto\dev\cs241e\ref\CPU.scala
+2026.09.18 01:13:56 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 01:13:56 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 01:13:56 INFO  no build target found for C:\Users\ianto\dev\cs241e\ref\CPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2026.09.18 01:58:30 INFO  Shutting down server
+2026.09.18 01:58:30 INFO  Memory monitor stopped
+2026.09.18 01:58:30 INFO  shutting down Metals
+2026.09.18 01:58:30 INFO  Shut down connection with build server.
+2026.09.18 01:58:30 INFO  Shut down connection with build server.
+2026.09.18 01:58:30 INFO  Exiting server

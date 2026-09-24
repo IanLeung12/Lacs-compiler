@@ -1,0 +1,9 @@
+[error] -- [E006] Not Found Error: C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A1.scala:37:6 
+[error] 37 |      curAddr += 4
+[error]    |      ^^^^^^^
+[error]    |      Not found: curAddr
+[error]    |
+[error]    | longer explanation available when compiling with `-explain`
+[warn] there was 1 feature warning; re-run with -feature for details
+[warn] one warning found
+[error] one error found
