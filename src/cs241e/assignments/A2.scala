@@ -23,11 +23,14 @@ object A2 {
    * Transformations.scala in the section for Assignment 2.
    */
 
+  lazy val transferTo31 = Seq[Word](Word("00000011111000000000000000001000"))
+
   /* Registers 1 and 2 hold 32-bit integers (in two's-complement notation). Place the maximum of these integers
    * in register 3, and end execution.
    */
   lazy val maximum: Seq[Word] = {
-    val code = Seq[Code](???)
+    val elseLabel = new Label("else")
+    val code = Seq[Code](toCodeWord(SLT(Reg(3), Reg(1), Reg(2))), beq(Reg(3), Reg.zero, elseLabel), toCodeWord(ADD(Reg(3), Reg(2), Reg.zero)), toCodeWord(transferTo31(0)), Define(elseLabel), toCodeWord(ADD(Reg(3), Reg(1), Reg.zero)), toCodeWord(transferTo31(0)))
     eliminateLabels(code)
   }
 
@@ -35,7 +38,8 @@ object A2 {
    * in register 3, and end execution.
    */
   lazy val maximumUnsigned: Seq[Word] = {
-    val code = Seq[Code](???)
+    val elseLabel = new Label("else")
+    val code = Seq[Code](toCodeWord(SLTU(Reg(3), Reg(1), Reg(2))), beq(Reg(3), Reg.zero, elseLabel), toCodeWord(ADD(Reg(3), Reg(2), Reg.zero)), toCodeWord(transferTo31(0)), Define(elseLabel), toCodeWord(ADD(Reg(3), Reg(1), Reg.zero)), toCodeWord(transferTo31(0)))
     eliminateLabels(code)
   }
 

@@ -73,8 +73,8 @@ object Transformations {
     def setLabels(): Unit = {
       var address = 0
       code.foreach {
-        case Define(label) => ???
-        case _ => ???
+        case Define(label) => symbolTable += (label -> address)
+        case _ => address += 1
       }
     }
 
@@ -82,10 +82,16 @@ object Transformations {
     def translate: Seq[Word] = {
       var location = 0
       code.flatMap {
-        case Define(label) => ???
-        case CodeWord(word) => ???
-        case Use(label) => ???
-        case BeqBne(bits, label) => ???
+        case Define(label) => Seq()
+        case CodeWord(word) => 
+          location += 1
+          Seq[Word](word)
+        case Use(label) => 
+          location += 1
+          Seq[Word](Word(encodeUnsigned(symbolTable(label))))
+        case BeqBne(bits, label) => 
+          location += 1
+          Seq[Word](Word(bits ++ encodeSigned(symbolTable(label) - location, 16)))
         case other => impossible(s"Encountered unsupported code $other in eliminateLabels.")
       }
     }
@@ -102,7 +108,14 @@ object Transformations {
     * Assumes that the input sequence does not contain any `Code`
     * types that are defined after `Comment` in `ProgramRepresentation.scala`.
     */
-  def eliminateComments(codes: Seq[Code]): Seq[Code] = ???
+  def eliminateComments(codes: Seq[Code]): Seq[Code] = {
+    codes.flatMap {
+      case Comment(message) => Seq[CodeWord]()
+      case CodeWord(word) => Seq[CodeWord](CodeWord(word))
+      case other => impossible(s"Encountered unsupported code $other in eliminateComments.")
+    }
+  }
+
 
   /** Eliminate all `Block`s from a tree of `Code` by flattening the tree into a sequence of
     * `Code`s other than `Block`s.
@@ -111,8 +124,14 @@ object Transformations {
     * types that are defined after `Block` in `ProgramRepresentation.scala`.
     */
   def eliminateBlocks(code: Code): Seq[Code] = code match {
-    case Block(children) => ???
-    case _ => ???
+    case Block(children) => {
+      children.flatMap {
+        case Block(childs) => eliminateBlocks(Block(childs))
+        case CodeWord(word) => Seq[Code](CodeWord(word))
+        case other => impossible(s"Encountered unsupported code $other in eliminateBlocks.")
+      }
+    }
+    case _ => Seq[Code](code)
   }
 
   /** Transform a `Code` tree by applying the function `fun` to transform each node of the tree of type `Code`.
@@ -126,11 +145,18 @@ object Transformations {
   def transformCodeTotal(code: Code, fun: Code=>Code): Code = {
     /** Apply `transformCodeTotal` on all child code nodes of the argument code node `code`. */
     def processChildren(code: Code): Code = code match {
-      case Block(children) => ???
-      case Scope(variables, body) => ???
-      case IfStmt(elseLabel, e1, comp, e2, thens, elses) => ???
-      case Call(procedure, args, isTail) => ???
-      case CallClosure(closure, args, params, isTail) => ???
+      case Block(children) => Block(children.map(c => transformCodeTotal(c, fun)))
+      case Scope(variables, body) => Scope(variables, transformCodeTotal(body,fun))
+      case IfStmt(elseLabel, e1, comp, e2, thens, elses) => 
+        IfStmt(elseLabel,
+          transformCodeTotal(e1, fun),
+          comp,
+          transformCodeTotal(e2, fun),
+          transformCodeTotal(thens, fun),
+          transformCodeTotal(elses, fun))
+      case Call(procedure, args, isTail) => Call(procedure, args.map(a => transformCodeTotal(a, fun)), isTail)
+      case CallClosure(closure, args, params, isTail) =>
+        CallClosure(transformCodeTotal(closure, fun), args.map(a => transformCodeTotal(a, fun)), params, isTail)
       case _ => code
     }
 
