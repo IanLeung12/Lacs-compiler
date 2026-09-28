@@ -73,7 +73,11 @@ object Transformations {
     def setLabels(): Unit = {
       var address = 0
       code.foreach {
-        case Define(label) => symbolTable += (label -> address)
+        case Define(label) => if (symbolTable.contains(label)) {
+          sys.error("Label has already been defined!")
+        } else {
+          symbolTable += (label -> address)
+        }
         case _ => address += 1
       }
     }
@@ -88,7 +92,7 @@ object Transformations {
           Seq[Word](word)
         case Use(label) => 
           location += 1
-          Seq[Word](Word(encodeUnsigned(symbolTable(label))))
+          if (symbolTable.contains(label)) Seq[Word](Word(encodeUnsigned(symbolTable(label) * 4))) else sys.error("Label has not been defined")
         case BeqBne(bits, label) => 
           location += 1
           Seq[Word](Word(bits ++ encodeSigned(symbolTable(label) - location, 16)))
@@ -112,7 +116,7 @@ object Transformations {
     codes.flatMap {
       case Comment(message) => Seq[CodeWord]()
       case CodeWord(word) => Seq[CodeWord](CodeWord(word))
-      case other => impossible(s"Encountered unsupported code $other in eliminateComments.")
+      case other => Seq[Code](other)
     }
   }
 
@@ -128,7 +132,7 @@ object Transformations {
       children.flatMap {
         case Block(childs) => eliminateBlocks(Block(childs))
         case CodeWord(word) => Seq[Code](CodeWord(word))
-        case other => impossible(s"Encountered unsupported code $other in eliminateBlocks.")
+        case other => Seq(other)
       }
     }
     case _ => Seq[Code](code)
