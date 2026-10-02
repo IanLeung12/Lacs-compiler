@@ -73,14 +73,14 @@ object MemoryManagement {
       * Map('a' -> 0, 'b' -> 2, 'c' -> 4)
       *
       */
-    private val variableToOffset: Map[Variable, Int] = ???
+    private val variableToOffset: Map[Variable, Int] = variables.zipWithIndex.map{case (vari, index) => (vari, 8 + index*4)}.toMap
 
     /** Generate code to load the value at the offset corresponding to `variable` into `register`.
       *
       * Assume that `baseRegister` contains the address of the beginning of the chunk.
       **/
     def load(baseRegister: Reg, register: Reg, variable: Variable): Code = {
-      ???
+      LW(register, variableToOffset(variable), baseRegister)
     }
 
     /** Generate code to store the value of `register` at the offset corresponding to `variable`.
@@ -88,7 +88,7 @@ object MemoryManagement {
       * Assume that `baseRegister` contains the address of the beginning of the chunk.
       **/
     def store(baseRegister: Reg, variable: Variable, register: Reg): Code = {
-      ???
+      SW(register, variableToOffset(variable), baseRegister)
     }
 
     /** Generate code to initialize a `Chunk` that has just been allocated. The generated code should
@@ -103,7 +103,11 @@ object MemoryManagement {
       * Starting in Assignment 11, the generated code should also write the number of pointer variables into
       * word 1 of the `Chunk`.
       */
-    def initialize: Code = ???
+    def initialize: Code = {
+      var code = Seq[Code](LIS(Reg.scratch), Word(encodeSigned(bytes)), SW(Reg.scratch, 0, Reg.result))
+      code = code ++ variables.map(v => store(Reg.result, v, Reg.zero))
+      Block(code)
+    }
   }
 
   /** An abstract memory allocator that allocates memory either on the stack or on the heap. */
@@ -130,8 +134,7 @@ object MemoryManagement {
       * already listed in Reg.scala.
       */
     def allocate(chunk: Chunk): Code = block(
-      ???,
-      chunk.initialize
+      block(LIS(Reg.scratch), Word(encodeSigned(chunk.bytes)), SUB(Reg.stackPointer, Reg.stackPointer, Reg.scratch), ADD(Reg.result, Reg.stackPointer, Reg.zero), chunk.initialize)
     )
     /** Generate the code to deallocate the space for the `Chunk` that is at the top of the stack. To determine
       * the size of this `Chunk`, takes advantage of the convention that word 0 of each `Chunk` stores its size
@@ -141,7 +144,7 @@ object MemoryManagement {
       * If you need more than these registers, you may add new scratch registers to Reg.scala. The generated code
       * must not modify the values of any other registers that are already listed in Reg.scala.
       */
-    val pop: Code = ???
+    val pop: Code = block(LW(Reg.scratch, 0, Reg.stackPointer), ADD(Reg.stackPointer, Reg.stackPointer, Reg.scratch))
   }
 
   /** Code that copies a chunk whose address is in `fromRegister` to the address in `toRegister`.
