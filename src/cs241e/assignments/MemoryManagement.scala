@@ -134,7 +134,7 @@ object MemoryManagement {
       * already listed in Reg.scala.
       */
     def allocate(chunk: Chunk): Code = block(
-      block(LIS(Reg.scratch), Word(encodeSigned(chunk.bytes)), SUB(Reg.stackPointer, Reg.stackPointer, Reg.scratch), ADD(Reg.result, Reg.stackPointer, Reg.zero), chunk.initialize)
+      LIS(Reg.scratch), Word(encodeSigned(chunk.bytes)), SUB(Reg.stackPointer, Reg.stackPointer, Reg.scratch), ADD(Reg.result, Reg.stackPointer, Reg.zero), chunk.initialize
     )
     /** Generate the code to deallocate the space for the `Chunk` that is at the top of the stack. To determine
       * the size of this `Chunk`, takes advantage of the convention that word 0 of each `Chunk` stores its size

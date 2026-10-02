@@ -206,7 +206,10 @@ object Transformations {
   def eliminateVarAccessesA3(code: Code, frame: Chunk): Code = {
     def fun: PartialFunction[Code, Code] = {
       case va: VarAccess =>
-        ???
+        if (va.read) then
+          frame.load(Reg.framePointer, va.register, va.variable)
+        else
+          frame.store(Reg.framePointer, va.variable, va.register)
     }
 
     transformCode(code, fun)
@@ -219,7 +222,7 @@ object Transformations {
     * Note that `body` could modify registers 1 - 28.
     */
   def allocateFrameOnStack(body: Code, frame: Chunk): Code =
-    block(???, body, ???)
+    block(Stack.allocate(frame), ADD(Reg.framePointer, Reg.result), body, Stack.pop)
 
   /** A bundle of machine language code in the form of a sequence of `Word`s and a `debugTable` for the `Debugger`. */
   case class MachineCode(words: Seq[Word], debugTable: DebugTable)
