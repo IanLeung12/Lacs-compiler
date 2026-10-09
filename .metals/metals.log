@@ -4363,3 +4363,13 @@ WARNING: Unmatched cancel notification for request id 19582
 2026.10.09 16:48:24 INFO  time: compiled cs241e in 0.3s
 2026.10.09 16:48:26 INFO  compiling cs241e (1 scala source)
 2026.10.09 16:48:26 INFO  time: compiled cs241e in 0.31s
+Oct 09, 2026 4:50:20 P.M. org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.10.09 16:52:26 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:52:26 INFO  time: compiled cs241e in 0.34s
+2026.10.09 16:52:29 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:52:29 INFO  time: compiled cs241e in 0.36s
+2026.10.09 16:53:06 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:53:06 INFO  time: compiled cs241e in 0.32s
+2026.10.09 16:53:16 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:53:16 INFO  time: compiled cs241e in 0.39s

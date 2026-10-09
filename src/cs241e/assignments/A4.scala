@@ -98,8 +98,7 @@ object A4 {
         whileLoop(read(Reg.result, i), ltCmp, ADD(Reg.result, Reg(2)),
           block(
             ifStmt(elem, gtCmp, read(Reg.result, max), assign(max, elem)),
-            read(Reg.scratch, i), LIS(Reg.result), Word(encodeSigned(1)),
-            ADD(Reg.scratch, Reg.scratch, Reg.result), write(i, Reg.scratch))),
+            assign(i, binOp(read(Reg.result, i), plus, block(LIS(Reg.result), Word(encodeSigned(1))))))),
         read(Reg.result, max)))
       
     compilerA4(code)
@@ -130,8 +129,7 @@ object A4 {
         write(i, Reg.zero),
         whileLoop(read(Reg.result, i), ltCmp, ADD(Reg.result, Reg(2)),
           block(ifStmt(elem, eqCmp, ADD(Reg.result, Reg.zero), printChar(block(LIS(Reg.result), Word(encodeSigned(32)))), printChar(binOp(elem, plus, block(LIS(Reg.result), Word(encodeSigned(64)))))), 
-            read(Reg.scratch, i), LIS(Reg.result), Word(encodeSigned(1)),
-            ADD(Reg.scratch, Reg.scratch, Reg.result), write(i, Reg.scratch)))
+            assign(i, binOp(read(Reg.result, i), plus, block(LIS(Reg.result), Word(encodeSigned(1)))))))
       ))
     compilerA4(code)
   }
