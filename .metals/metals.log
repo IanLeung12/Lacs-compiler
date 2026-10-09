@@ -2643,3 +2643,1723 @@ Oct 02, 2026 3:36:32 P.M. scala.meta.internal.pc.CompilerAccess handleError
 SEVERE: A severe compiler error occurred, full details of the error can be found in the error report C:\Users\ianto\dev\cs241e\.metals\.reports\metals-full\2026-10-02\r_compiler-error_(cs241e)_15-36-32-336.md
 Oct 02, 2026 3:36:58 P.M. org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
 INFO: Unsupported notification method: $/setTrace
+2026.10.02 15:40:03 INFO  compiling cs241e (1 scala source)
+2026.10.02 15:40:07 INFO  time: compiled cs241e in 4s
+2026.10.02 15:40:07 INFO  compiling cs241e (1 scala source)
+2026.10.02 15:40:08 INFO  time: compiled cs241e in 1.04s
+2026.10.02 15:40:14 INFO  compiling cs241e (1 scala source)
+2026.10.02 15:40:14 INFO  time: compiled cs241e in 0.67s
+2026.10.02 15:40:15 INFO  compiling cs241e (1 scala source)
+2026.10.02 15:40:15 INFO  time: compiled cs241e in 0.53s
+2026.10.02 15:40:55 INFO  compiling cs241e (1 scala source)
+2026.10.02 15:40:55 INFO  time: compiled cs241e in 0.53s
+2026.10.02 15:41:04 INFO  compiling cs241e (1 scala source)
+2026.10.02 15:41:04 INFO  time: compiled cs241e in 0.51s
+2026.10.02 15:41:10 INFO  compiling cs241e (1 scala source)
+2026.10.02 15:41:10 INFO  time: compiled cs241e in 0.58s
+2026.10.02 15:41:27 INFO  compiling cs241e (1 scala source)
+2026.10.02 15:41:27 INFO  time: compiled cs241e in 0.53s
+2026.10.02 15:41:29 INFO  compiling cs241e (1 scala source)
+2026.10.02 15:41:29 INFO  time: compiled cs241e in 0.49s
+Oct 02, 2026 3:43:23 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 712
+2026.10.02 15:43:42 INFO  compiling cs241e (1 scala source)
+2026.10.02 15:43:44 INFO  time: compiled cs241e in 2.63s
+2026.10.02 15:43:46 INFO  compiling cs241e (1 scala source)
+2026.10.02 15:43:47 INFO  time: compiled cs241e in 1.12s
+2026.10.02 15:44:15 INFO  compiling cs241e (1 scala source)
+2026.10.02 15:44:15 INFO  time: compiled cs241e in 0.43s
+2026.10.02 15:44:24 INFO  compiling cs241e (1 scala source)
+2026.10.02 15:44:24 INFO  time: compiled cs241e in 0.39s
+2026.10.02 15:44:27 INFO  compiling cs241e (1 scala source)
+2026.10.02 15:44:27 INFO  time: compiled cs241e in 0.3s
+2026.10.02 15:44:30 INFO  compiling cs241e (1 scala source)
+2026.10.02 15:44:30 INFO  time: compiled cs241e in 0.35s
+2026.10.02 15:44:33 INFO  compiling cs241e (1 scala source)
+2026.10.02 15:44:33 INFO  time: compiled cs241e in 0.31s
+Exception in thread "pool-5-thread-1" java.lang.InterruptedException
+	at scala.meta.internal.metals.FutureCancelToken.checkCanceled(FutureCancelToken.scala:29)
+	at scala.meta.internal.pc.CompilerAccess.onCompilerJobQueue$$anonfun$1(CompilerAccess.scala:244)
+	at scala.meta.internal.pc.CompilerJobQueue$Job.run(CompilerJobQueue.scala:153)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1527)
+Exception in thread "pool-5-thread-2" java.lang.InterruptedException
+	at scala.meta.internal.metals.FutureCancelToken.checkCanceled(FutureCancelToken.scala:29)
+	at scala.meta.internal.pc.CompilerAccess.onCompilerJobQueue$$anonfun$1(CompilerAccess.scala:244)
+	at scala.meta.internal.pc.CompilerJobQueue$Job.run(CompilerJobQueue.scala:153)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1527)
+Exception in thread "pool-5-thread-3" java.lang.InterruptedException
+	at scala.meta.internal.metals.FutureCancelToken.checkCanceled(FutureCancelToken.scala:29)
+	at scala.meta.internal.pc.CompilerAccess.onCompilerJobQueue$$anonfun$1(CompilerAccess.scala:244)
+	at scala.meta.internal.pc.CompilerJobQueue$Job.run(CompilerJobQueue.scala:153)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1527)
+Exception in thread "pool-5-thread-4" java.lang.InterruptedException
+	at scala.meta.internal.metals.FutureCancelToken.checkCanceled(FutureCancelToken.scala:29)
+	at scala.meta.internal.pc.CompilerAccess.onCompilerJobQueue$$anonfun$1(CompilerAccess.scala:244)
+	at scala.meta.internal.pc.CompilerJobQueue$Job.run(CompilerJobQueue.scala:153)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1527)
+2026.10.02 15:44:39 INFO  compiling cs241e (1 scala source)
+2026.10.02 15:44:42 INFO  time: compiled cs241e in 2.73s
+2026.10.02 15:44:46 INFO  compiling cs241e (1 scala source)
+2026.10.02 15:44:46 INFO  time: compiled cs241e in 0.81s
+2026.10.02 15:45:00 INFO  compiling cs241e (1 scala source)
+2026.10.02 15:45:00 INFO  time: compiled cs241e in 0.94s
+2026.10.02 15:45:13 INFO  compiling cs241e (1 scala source)
+2026.10.02 15:45:13 INFO  time: compiled cs241e in 0.39s
+2026.10.02 15:45:14 INFO  compiling cs241e (1 scala source)
+2026.10.02 15:45:15 INFO  time: compiled cs241e in 1s
+2026.10.02 15:46:24 INFO  compiling cs241e (1 scala source)
+2026.10.02 15:46:27 INFO  time: compiled cs241e in 2.84s
+2026.10.02 15:46:30 INFO  compiling cs241e (1 scala source)
+2026.10.02 15:46:31 INFO  time: compiled cs241e in 1.42s
+Oct 02, 2026 3:47:26 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 1530
+2026.10.02 15:47:28 INFO  compiling cs241e (1 scala source)
+2026.10.02 15:47:31 INFO  time: compiled cs241e in 2.31s
+2026.10.02 15:47:36 INFO  compiling cs241e (1 scala source)
+2026.10.02 15:47:36 INFO  time: compiled cs241e in 0.95s
+2026.10.02 15:47:37 INFO  compiling cs241e (1 scala source)
+2026.10.02 15:47:37 INFO  time: compiled cs241e in 0.76s
+2026.10.02 15:47:40 INFO  compiling cs241e (1 scala source)
+2026.10.02 15:47:40 INFO  time: compiled cs241e in 0.74s
+2026.10.02 15:47:53 INFO  compiling cs241e (1 scala source)
+2026.10.02 15:47:53 INFO  time: compiled cs241e in 0.43s
+2026.10.02 15:48:08 INFO  compiling cs241e (1 scala source)
+2026.10.02 15:48:08 INFO  time: compiled cs241e in 0.4s
+2026.10.02 15:48:09 INFO  compiling cs241e (1 scala source)
+2026.10.02 15:48:10 INFO  time: compiled cs241e in 1.34s
+2026.10.02 15:48:28 INFO  compiling cs241e (1 scala source)
+2026.10.02 15:48:28 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Transformations.scala
+2026.10.02 15:48:28 INFO  time: compiled cs241e in 0.36s
+2026.10.02 15:48:34 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Transformations.scala
+2026.10.02 15:48:35 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Transformations.scala
+2026.10.02 15:48:35 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Transformations.scala
+2026.10.02 15:48:35 INFO  compiling cs241e (1 scala source)
+2026.10.02 15:48:35 INFO  time: compiled cs241e in 0.3s
+2026.10.02 15:48:36 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Transformations.scala
+Oct 02, 2026 3:48:40 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 1931
+2026.10.02 15:48:45 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Transformations.scala
+2026.10.02 15:48:50 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Transformations.scala
+2026.10.02 15:48:50 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Transformations.scala
+2026.10.02 15:48:51 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Transformations.scala
+2026.10.02 15:48:52 INFO  compiling cs241e (1 scala source)
+2026.10.02 15:48:52 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Transformations.scala
+2026.10.02 15:48:52 INFO  time: compiled cs241e in 0.46s
+2026.10.02 15:48:53 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Transformations.scala
+2026.10.02 15:48:54 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Transformations.scala
+2026.10.02 15:48:55 INFO  compiling cs241e (1 scala source)
+2026.10.02 15:48:55 INFO  time: compiled cs241e in 0.76s
+2026.10.02 15:49:31 INFO  compiling cs241e (1 scala source)
+2026.10.02 15:49:31 INFO  time: compiled cs241e in 0.38s
+Oct 02, 2026 3:49:33 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2134
+Oct 02, 2026 3:49:33 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2135
+2026.10.02 15:49:34 INFO  compiling cs241e (1 scala source)
+2026.10.02 15:49:34 INFO  time: compiled cs241e in 0.29s
+2026.10.02 15:49:37 INFO  compiling cs241e (1 scala source)
+2026.10.02 15:49:37 INFO  time: compiled cs241e in 0.73s
+2026.10.02 15:49:59 INFO  compiling cs241e (1 scala source)
+2026.10.02 15:49:59 INFO  time: compiled cs241e in 0.36s
+2026.10.02 15:50:02 INFO  compiling cs241e (1 scala source)
+2026.10.02 15:50:02 INFO  time: compiled cs241e in 0.67s
+2026.10.02 18:23:50 INFO  Shutting down server
+2026.10.02 18:23:50 INFO  Memory monitor stopped
+2026.10.02 18:23:50 INFO  shutting down Metals
+2026.10.02 18:23:50 INFO  Shut down connection with build server.
+2026.10.02 18:23:50 INFO  Shut down connection with build server.
+2026.10.02 18:23:50 INFO  Exiting server
+2026.10.07 19:38:22 INFO  Started: Metals version 1.6.9 in folders 'C:\Users\ianto\dev\cs241e' for client Visual Studio Code 1.140.0.
+2026.10.07 19:38:22 INFO  Memory monitor started
+2026.10.07 19:38:23 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.10.07 19:38:23 INFO  no build target found for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\MemoryManagement.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.10.07 19:38:26 INFO  Attempting to connect to the build server...
+2026.10.07 19:38:26 INFO  No running Bloop server found, starting one.
+Oct 07, 2026 7:38:26 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2
+Oct 07, 2026 7:38:26 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 5
+2026.10.07 19:38:26 INFO  no build target found for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\MemoryManagement.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.10.07 19:38:26 INFO  no build target found for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\MemoryManagement.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.10.07 19:38:26 INFO  no build target found for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\MemoryManagement.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.10.07 19:38:27 INFO  Starting compilation server
+2026.10.07 19:38:28 INFO  no build target found for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\MemoryManagement.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.10.07 19:38:29 INFO  Tracing is disabled for protocol BSP. To enable tracing of incoming and outgoing JSON messages, create an empty file at C:\Users\ianto\dev\cs241e\.metals\bsp.trace.json or C:\Users\ianto\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2026.10.07 19:38:30 INFO  Attempting to connect to the build server...
+2026.10.07 19:38:30 INFO  Found a Bloop server running
+2026.10.07 19:38:30 INFO  Tracing is disabled for protocol BSP. To enable tracing of incoming and outgoing JSON messages, create an empty file at C:\Users\ianto\dev\cs241e\project\.metals\bsp.trace.json or C:\Users\ianto\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2026.10.07 19:38:30 INFO  time: Connected to build server in 4.99s
+2026.10.07 19:38:30 INFO  Connected to Build server: Bloop v2.1.2
+2026.10.07 19:38:31 INFO  time: Imported build in 0.2s
+2026.10.07 19:38:38 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.10.07 19:38:43 INFO  time: indexed workspace in 11s
+2026.10.07 21:13:02 INFO  Shutting down server
+2026.10.07 21:13:02 INFO  Memory monitor stopped
+2026.10.07 21:13:02 INFO  shutting down Metals
+2026.10.07 21:13:02 INFO  Shut down connection with build server.
+2026.10.07 21:13:02 INFO  Shut down connection with build server.
+2026.10.07 21:13:02 INFO  Exiting server
+2026.10.09 01:19:00 INFO  Started: Metals version 1.6.9 in folders 'C:\Users\ianto\dev\cs241e' for client Visual Studio Code 1.141.0.
+2026.10.09 01:19:17 INFO  Memory monitor started
+2026.10.09 01:19:18 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.10.09 01:19:18 INFO  no build target found for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\MemoryManagement.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.10.09 01:19:21 INFO  no build target found for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\MemoryManagement.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.10.09 01:19:21 INFO  Attempting to connect to the build server...
+2026.10.09 01:19:21 INFO  No running Bloop server found, starting one.
+Oct 09, 2026 1:19:21 A.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6
+2026.10.09 01:19:21 INFO  no build target found for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\MemoryManagement.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.10.09 01:19:23 INFO  Starting compilation server
+2026.10.09 01:19:25 INFO  Tracing is disabled for protocol BSP. To enable tracing of incoming and outgoing JSON messages, create an empty file at C:\Users\ianto\dev\cs241e\.metals\bsp.trace.json or C:\Users\ianto\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2026.10.09 01:19:26 INFO  Attempting to connect to the build server...
+2026.10.09 01:19:26 INFO  Found a Bloop server running
+2026.10.09 01:19:27 INFO  Tracing is disabled for protocol BSP. To enable tracing of incoming and outgoing JSON messages, create an empty file at C:\Users\ianto\dev\cs241e\project\.metals\bsp.trace.json or C:\Users\ianto\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2026.10.09 01:19:27 INFO  time: Connected to build server in 5.57s
+2026.10.09 01:19:27 INFO  Connected to Build server: Bloop v2.1.2
+2026.10.09 01:19:27 INFO  time: Imported build in 0.16s
+2026.10.09 01:19:34 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.10.09 01:19:38 INFO  time: indexed workspace in 11s
+Oct 09, 2026 3:11:26 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 79
+2026.10.09 15:11:26 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:11:29 INFO  time: compiled cs241e in 3.15s
+2026.10.09 15:11:29 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:11:29 INFO  time: compiled cs241e in 0.85s
+Oct 09, 2026 3:11:34 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 192
+2026.10.09 15:11:36 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:11:38 INFO  time: compiled cs241e in 1.76s
+2026.10.09 15:11:41 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:11:41 INFO  time: compiled cs241e in 0.82s
+2026.10.09 15:11:42 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:11:43 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 15:11:42 INFO  time: compiled cs241e in 0.69s
+2026.10.09 15:13:28 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:13:28 INFO  time: compiled cs241e in 0.67s
+2026.10.09 15:13:37 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:13:37 INFO  time: compiled cs241e in 0.23s
+2026.10.09 15:13:55 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:13:55 INFO  time: compiled cs241e in 0.24s
+error while checking new Variable(_root_.scala.Predef.???)
+error while checking block(e1, new Variable(_root_.scala.Predef.???))
+error while checking {
+  block(e1, new Variable(_root_.scala.Predef.???))
+}
+error while checking def binOp(e1: Code, op: Code, e2: Code): Code =
+  {
+    block(e1, new Variable(_root_.scala.Predef.???))
+  }
+error while checking  {
+  def binOp(e1: Code, op: Code, e2: Code): Code =
+    {
+      block(e1, new Variable(_root_.scala.Predef.???))
+    }
+  e2, )lazy
+}
+error while checking module object CodeBuilders {
+  def binOp(e1: Code, op: Code, e2: Code): Code =
+    {
+      block(e1, new Variable(_root_.scala.Predef.???))
+    }
+  e2, )lazy
+}
+error while checking package cs241e.assignments {
+  import ProgramRepresentation.*
+  import Assembler.*
+  import cs241e.mips.*
+  module object CodeBuilders {
+    def binOp(e1: Code, op: Code, e2: Code): Code =
+      {
+        block(e1, new Variable(_root_.scala.Predef.???))
+      }
+    e2, )lazy
+  }
+  lazy val minus: Code = SUB(Reg.result, Reg.scratch, Reg.result)
+  lazy val times: Code = ???
+  lazy val divide: Code = ???
+  lazy val remainder: Code = ???
+  lazy val divideUnsigned: Code = ???
+  lazy val remainderUnsigned: Code = ???
+  def eqCmp(label: Label): Code = ???
+  def neCmp(label: Label): Code = ???
+  def ltCmp(label: Label): Code = ???
+  def gtCmp(label: Label): Code = ???
+  def leCmp(label: Label): Code = ???
+  def geCmp(label: Label): Code = ???
+  def gtUnsignedCmp(label: Label): Code = ???
+  def deref(expr: Code): Code = ???
+  def assignToAddr(target: Code, expr: Code): Code = ???
+  def whileLoop(e1: Code, comp: (Label) => Code, e2: Code, body: Code): Code =
+    {
+      ???
+    }
+}
+Oct 09, 2026 3:15:24 P.M. scala.meta.internal.pc.CompilerAccess handleError
+SEVERE: A severe compiler error occurred, full details of the error can be found in the error report C:\Users\ianto\dev\cs241e\.metals\.reports\metals-full\2026-10-09\r_compiler-error_(cs241e)_15-15-24-070.md
+2026.10.09 15:15:26 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:15:26 INFO  time: compiled cs241e in 0.28s
+Oct 09, 2026 3:15:28 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 470
+2026.10.09 15:15:33 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:15:34 INFO  time: compiled cs241e in 1.34s
+2026.10.09 15:15:37 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:15:37 INFO  time: compiled cs241e in 0.71s
+2026.10.09 15:16:08 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:16:08 INFO  time: compiled cs241e in 0.72s
+Oct 09, 2026 3:16:11 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 668
+2026.10.09 15:16:21 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:16:21 INFO  time: compiled cs241e in 0.72s
+2026.10.09 15:16:22 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:16:22 INFO  time: compiled cs241e in 0.71s
+error while checking new Variable(_root_.scala.Predef.???)
+error while checking block(e1, new Variable(_root_.scala.Predef.???))
+error while checking {
+  var temp = new Variable("e1")
+  block(e1, new Variable(_root_.scala.Predef.???))
+}
+error while checking def binOp(e1: Code, op: Code, e2: Code): Code =
+  {
+    var temp = new Variable("e1")
+    block(e1, new Variable(_root_.scala.Predef.???))
+  }
+error while checking  {
+  def binOp(e1: Code, op: Code, e2: Code): Code =
+    {
+      var temp = new Variable("e1")
+      block(e1, new Variable(_root_.scala.Predef.???))
+    }
+  e1, write(variable, Reg.result), read(e2, )lazy
+}
+error while checking module object CodeBuilders {
+  def binOp(e1: Code, op: Code, e2: Code): Code =
+    {
+      var temp = new Variable("e1")
+      block(e1, new Variable(_root_.scala.Predef.???))
+    }
+  e1, write(variable, Reg.result), read(e2, )lazy
+}
+error while checking package cs241e.assignments {
+  import ProgramRepresentation.*
+  import Assembler.*
+  import cs241e.mips.*
+  module object CodeBuilders {
+    def binOp(e1: Code, op: Code, e2: Code): Code =
+      {
+        var temp = new Variable("e1")
+        block(e1, new Variable(_root_.scala.Predef.???))
+      }
+    e1, write(variable, Reg.result), read(e2, )lazy
+  }
+  lazy val minus: Code = SUB(Reg.result, Reg.scratch, Reg.result)
+  lazy val times: Code = ???
+  lazy val divide: Code = ???
+  lazy val remainder: Code = ???
+  lazy val divideUnsigned: Code = ???
+  lazy val remainderUnsigned: Code = ???
+  def eqCmp(label: Label): Code = ???
+  def neCmp(label: Label): Code = ???
+  def ltCmp(label: Label): Code = ???
+  def gtCmp(label: Label): Code = ???
+  def leCmp(label: Label): Code = ???
+  def geCmp(label: Label): Code = ???
+  def gtUnsignedCmp(label: Label): Code = ???
+  def deref(expr: Code): Code = ???
+  def assignToAddr(target: Code, expr: Code): Code = ???
+  def whileLoop(e1: Code, comp: (Label) => Code, e2: Code, body: Code): Code =
+    {
+      ???
+    }
+}
+Oct 09, 2026 3:16:24 P.M. scala.meta.internal.pc.CompilerAccess handleError
+SEVERE: A severe compiler error occurred, full details of the error can be found in the error report C:\Users\ianto\dev\cs241e\.metals\.reports\metals-full\2026-10-09\r_compiler-error_(cs241e)_15-16-24-006.md
+2026.10.09 15:16:26 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:16:26 INFO  time: compiled cs241e in 0.5s
+2026.10.09 15:16:29 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:16:29 INFO  time: compiled cs241e in 0.62s
+2026.10.09 15:16:32 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:16:32 INFO  time: compiled cs241e in 0.5s
+2026.10.09 15:16:36 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:16:36 INFO  time: compiled cs241e in 0.26s
+Oct 09, 2026 3:16:37 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 915
+2026.10.09 15:16:41 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:16:41 INFO  time: compiled cs241e in 0.21s
+2026.10.09 15:16:42 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:16:42 INFO  time: compiled cs241e in 0.18s
+2026.10.09 15:16:46 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:16:46 INFO  time: compiled cs241e in 0.18s
+2026.10.09 15:16:47 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:16:47 INFO  time: compiled cs241e in 0.16s
+2026.10.09 15:16:50 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:16:50 INFO  time: compiled cs241e in 0.19s
+2026.10.09 15:16:53 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:16:53 INFO  time: compiled cs241e in 0.74s
+Oct 09, 2026 3:18:09 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 1073
+2026.10.09 15:18:09 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:18:09 INFO  time: compiled cs241e in 0.23s
+2026.10.09 15:18:10 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:18:10 INFO  time: compiled cs241e in 0.2s
+2026.10.09 15:18:13 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:18:13 INFO  time: compiled cs241e in 0.21s
+2026.10.09 15:18:20 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:18:20 INFO  time: compiled cs241e in 0.2s
+2026.10.09 15:18:35 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:18:35 INFO  time: compiled cs241e in 0.22s
+2026.10.09 15:18:37 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:18:37 INFO  time: compiled cs241e in 0.21s
+2026.10.09 15:18:40 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:18:40 INFO  time: compiled cs241e in 0.61s
+2026.10.09 15:19:53 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:19:53 INFO  time: compiled cs241e in 0.25s
+2026.10.09 15:19:54 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 15:19:55 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:19:55 INFO  time: compiled cs241e in 0.26s
+2026.10.09 15:19:56 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 15:19:56 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 15:19:56 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 15:19:57 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 15:19:58 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:19:59 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 15:19:58 INFO  time: compiled cs241e in 0.61s
+2026.10.09 15:19:59 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 15:20:00 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:20:00 INFO  time: compiled cs241e in 0.2s
+2026.10.09 15:20:00 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 15:20:01 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 15:20:01 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 15:20:03 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 15:20:04 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 15:20:06 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 15:20:07 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:20:07 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 15:20:07 INFO  time: compiled cs241e in 0.25s
+2026.10.09 15:20:08 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 15:20:10 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 15:20:11 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:20:11 INFO  time: compiled cs241e in 0.24s
+2026.10.09 15:20:11 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 15:20:12 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 15:20:12 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 15:20:13 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:20:13 INFO  time: compiled cs241e in 0.18s
+2026.10.09 15:20:14 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 15:20:22 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 15:20:23 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 15:20:27 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 15:20:27 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:20:28 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 15:20:27 INFO  time: compiled cs241e in 0.25s
+2026.10.09 15:20:28 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 15:20:29 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 15:20:29 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 15:20:31 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 15:20:31 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 15:20:32 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 15:20:33 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:20:33 INFO  time: compiled cs241e in 0.21s
+2026.10.09 15:21:46 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 15:21:47 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 15:21:48 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 15:21:48 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 15:22:17 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 15:22:17 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 15:22:18 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 15:22:19 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 15:22:37 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:22:37 INFO  time: compiled cs241e in 0.18s
+2026.10.09 15:22:44 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:22:44 INFO  time: compiled cs241e in 0.22s
+2026.10.09 15:22:55 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:22:55 INFO  time: compiled cs241e in 0.24s
+2026.10.09 15:23:06 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:23:06 INFO  time: compiled cs241e in 0.24s
+2026.10.09 15:23:11 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:23:11 INFO  time: compiled cs241e in 0.23s
+2026.10.09 15:23:19 WARN  Could not find 'result' using presentation compiler nor semanticdb. Trying to guess the definition using available information from local class context. 
+2026.10.09 15:23:19 INFO  Created report: Optional[file:///C:/Users/ianto/dev/cs241e/src/cs241e/assignments/CodeBuilders.scala]
+2026.10.09 15:23:19 INFO  empty definition using pc, found symbol in pc: `<none>`. (full report at: "C:\Users\ianto\dev\cs241e\.metals\.reports\metals-full\2026-10-09\r_empty-definition_(cs241e)_15-23-19-045.md")
+2026.10.09 15:23:27 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:23:27 INFO  time: compiled cs241e in 0.22s
+2026.10.09 15:23:28 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:23:28 INFO  time: compiled cs241e in 0.24s
+2026.10.09 15:23:30 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:23:30 INFO  time: compiled cs241e in 0.51s
+2026.10.09 15:23:35 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:23:35 INFO  time: compiled cs241e in 0.43s
+2026.10.09 15:24:08 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:24:08 INFO  time: compiled cs241e in 0.44s
+Oct 09, 2026 3:24:09 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2206
+2026.10.09 15:24:11 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:24:11 INFO  time: compiled cs241e in 0.41s
+Oct 09, 2026 3:24:15 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2224
+2026.10.09 15:24:18 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:24:18 INFO  time: compiled cs241e in 0.21s
+Oct 09, 2026 3:24:22 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2261
+2026.10.09 15:24:27 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:24:27 INFO  time: compiled cs241e in 0.41s
+2026.10.09 15:24:34 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:24:34 INFO  time: compiled cs241e in 0.35s
+2026.10.09 15:24:36 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:24:36 INFO  time: compiled cs241e in 0.38s
+Oct 09, 2026 3:24:38 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2390
+Oct 09, 2026 3:24:38 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2393
+Oct 09, 2026 3:24:38 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2394
+2026.10.09 15:24:40 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:24:40 INFO  time: compiled cs241e in 0.41s
+2026.10.09 15:24:42 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:24:42 INFO  time: compiled cs241e in 0.4s
+2026.10.09 15:24:44 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:24:44 INFO  time: compiled cs241e in 0.34s
+2026.10.09 15:24:46 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:24:46 INFO  time: compiled cs241e in 0.38s
+2026.10.09 15:24:58 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:24:58 INFO  time: compiled cs241e in 0.38s
+2026.10.09 15:25:04 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:25:04 INFO  time: compiled cs241e in 0.32s
+Oct 09, 2026 3:25:08 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2566
+Oct 09, 2026 3:25:09 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2570
+2026.10.09 15:25:11 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:25:11 INFO  time: compiled cs241e in 0.37s
+2026.10.09 15:25:13 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:25:13 INFO  time: compiled cs241e in 0.41s
+2026.10.09 15:25:17 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:25:17 INFO  time: compiled cs241e in 0.34s
+2026.10.09 15:25:19 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:25:19 INFO  time: compiled cs241e in 0.38s
+Oct 09, 2026 3:26:45 P.M. scala.meta.internal.pc.CompilerAccess handleError
+SEVERE: A severe compiler error occurred, full details of the error can be found in the error report C:\Users\ianto\dev\cs241e\.metals\.reports\metals-full\2026-10-09\r_compiler-error_(cs241e)_15-26-45-955.md
+Oct 09, 2026 3:26:50 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2683
+2026.10.09 15:27:00 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:27:00 INFO  time: compiled cs241e in 0.71s
+2026.10.09 15:27:12 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:27:12 INFO  time: compiled cs241e in 0.51s
+Oct 09, 2026 3:27:17 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2816
+2026.10.09 15:27:19 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:27:19 INFO  time: compiled cs241e in 0.43s
+2026.10.09 15:27:50 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:27:50 INFO  time: compiled cs241e in 0.4s
+Oct 09, 2026 3:29:31 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2920
+2026.10.09 15:29:34 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:29:34 INFO  time: compiled cs241e in 0.84s
+2026.10.09 15:29:50 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:29:50 INFO  time: compiled cs241e in 0.6s
+Oct 09, 2026 3:29:57 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 3085
+Oct 09, 2026 3:29:57 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 3088
+Oct 09, 2026 3:29:57 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 3101
+2026.10.09 15:29:59 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:29:59 INFO  time: compiled cs241e in 0.61s
+2026.10.09 15:30:02 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:30:02 INFO  time: compiled cs241e in 0.74s
+Oct 09, 2026 3:30:09 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 3171
+2026.10.09 15:30:10 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:30:10 INFO  time: compiled cs241e in 0.65s
+2026.10.09 15:30:17 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:30:17 INFO  time: compiled cs241e in 0.56s
+Oct 09, 2026 3:32:20 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 3282
+2026.10.09 15:32:27 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:32:27 INFO  time: compiled cs241e in 0.69s
+2026.10.09 15:32:38 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:32:38 INFO  time: compiled cs241e in 0.58s
+2026.10.09 15:32:43 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:32:43 INFO  time: compiled cs241e in 0.57s
+2026.10.09 15:32:54 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:32:54 INFO  time: compiled cs241e in 0.73s
+Oct 09, 2026 3:32:56 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 3456
+2026.10.09 15:33:14 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:33:14 INFO  time: compiled cs241e in 0.47s
+2026.10.09 15:33:19 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:33:19 INFO  time: compiled cs241e in 0.48s
+2026.10.09 15:33:21 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:33:21 INFO  time: compiled cs241e in 0.51s
+2026.10.09 15:33:46 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:33:46 INFO  time: compiled cs241e in 0.52s
+Oct 09, 2026 3:33:52 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 3738
+Oct 09, 2026 3:33:53 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 3741
+2026.10.09 15:33:54 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:33:54 INFO  time: compiled cs241e in 0.48s
+2026.10.09 15:33:59 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:33:59 INFO  time: compiled cs241e in 0.49s
+2026.10.09 15:34:16 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:34:16 INFO  time: compiled cs241e in 0.37s
+2026.10.09 15:34:18 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:34:18 INFO  time: compiled cs241e in 0.39s
+2026.10.09 15:34:20 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:34:20 INFO  time: compiled cs241e in 0.24s
+2026.10.09 15:34:23 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:34:25 INFO  time: compiled cs241e in 1.92s
+2026.10.09 15:34:44 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:34:44 INFO  time: compiled cs241e in 0.81s
+2026.10.09 15:34:51 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:34:51 INFO  time: compiled cs241e in 0.71s
+2026.10.09 15:34:58 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:34:58 INFO  time: compiled cs241e in 0.62s
+2026.10.09 15:35:27 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:35:27 INFO  time: compiled cs241e in 0.51s
+2026.10.09 15:35:29 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:35:29 INFO  time: compiled cs241e in 0.51s
+2026.10.09 15:36:11 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:36:11 INFO  time: compiled cs241e in 0.53s
+Oct 09, 2026 3:36:14 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 4076
+2026.10.09 15:36:15 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:36:15 INFO  time: compiled cs241e in 0.55s
+2026.10.09 15:36:19 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:36:19 INFO  time: compiled cs241e in 0.43s
+2026.10.09 15:36:28 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:36:28 INFO  time: compiled cs241e in 0.24s
+2026.10.09 15:36:30 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:36:30 INFO  time: compiled cs241e in 0.45s
+2026.10.09 15:37:40 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:37:40 INFO  time: compiled cs241e in 0.5s
+2026.10.09 15:37:51 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:37:51 INFO  time: compiled cs241e in 0.47s
+Oct 09, 2026 3:38:17 P.M. scala.meta.internal.pc.CompilerAccess handleError
+SEVERE: A severe compiler error occurred, full details of the error can be found in the error report C:\Users\ianto\dev\cs241e\.metals\.reports\metals-full\2026-10-09\r_compiler-error_(cs241e)_15-38-17-445.md
+2026.10.09 15:38:54 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:38:54 INFO  time: compiled cs241e in 0.26s
+2026.10.09 15:38:57 INFO  compiling cs241e (1 scala source)
+Oct 09, 2026 3:38:57 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 4366
+2026.10.09 15:38:57 INFO  time: compiled cs241e in 0.33s
+2026.10.09 15:39:00 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:39:02 INFO  time: compiled cs241e in 1.5s
+2026.10.09 15:39:05 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:39:05 INFO  time: compiled cs241e in 0.29s
+2026.10.09 15:39:06 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:39:06 INFO  time: compiled cs241e in 0.24s
+2026.10.09 15:39:16 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:39:16 INFO  time: compiled cs241e in 0.26s
+2026.10.09 15:40:35 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:40:35 INFO  time: compiled cs241e in 0.3s
+2026.10.09 15:40:49 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:40:49 INFO  time: compiled cs241e in 0.23s
+Oct 09, 2026 3:40:55 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 4554
+Oct 09, 2026 3:40:57 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 4576
+2026.10.09 15:41:02 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:41:02 INFO  time: compiled cs241e in 0.3s
+2026.10.09 15:41:11 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:41:11 INFO  time: compiled cs241e in 0.67s
+2026.10.09 15:41:18 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:41:18 INFO  time: compiled cs241e in 0.75s
+2026.10.09 15:41:26 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:41:26 INFO  time: compiled cs241e in 0.25s
+Oct 09, 2026 3:41:37 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 4945
+2026.10.09 15:41:38 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:41:38 INFO  time: compiled cs241e in 0.65s
+Exception in thread "pool-5-thread-1" java.lang.InterruptedException
+	at scala.meta.internal.metals.FutureCancelToken.checkCanceled(FutureCancelToken.scala:29)
+	at scala.meta.internal.pc.CompilerAccess.onCompilerJobQueue$$anonfun$1(CompilerAccess.scala:244)
+	at scala.meta.internal.pc.CompilerJobQueue$Job.run(CompilerJobQueue.scala:153)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1527)
+2026.10.09 15:42:59 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:42:59 INFO  time: compiled cs241e in 0.37s
+2026.10.09 15:43:10 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:43:10 INFO  time: compiled cs241e in 0.63s
+2026.10.09 15:43:13 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:43:13 INFO  time: compiled cs241e in 0.58s
+2026.10.09 15:43:18 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:43:18 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\Transformations.scala
+2026.10.09 15:43:18 INFO  time: compiled cs241e in 0.6s
+2026.10.09 15:43:20 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:43:20 INFO  time: compiled cs241e in 0.48s
+2026.10.09 15:43:23 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:43:23 INFO  time: compiled cs241e in 0.42s
+2026.10.09 15:43:26 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:43:26 INFO  time: compiled cs241e in 0.67s
+2026.10.09 15:43:28 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:43:28 INFO  time: compiled cs241e in 0.5s
+Oct 09, 2026 3:43:50 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 5191
+2026.10.09 15:44:40 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:44:40 INFO  time: compiled cs241e in 0.17s
+2026.10.09 15:44:51 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:44:51 INFO  time: compiled cs241e in 0.18s
+Oct 09, 2026 3:44:55 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 5382
+Oct 09, 2026 3:44:55 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 5387
+2026.10.09 15:44:56 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:44:56 INFO  time: compiled cs241e in 0.18s
+Oct 09, 2026 3:44:57 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 5406
+2026.10.09 15:45:01 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:45:01 INFO  time: compiled cs241e in 0.34s
+2026.10.09 15:45:50 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:45:50 INFO  time: compiled cs241e in 0.2s
+Oct 09, 2026 3:46:04 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 5567
+2026.10.09 15:46:07 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:46:07 INFO  time: compiled cs241e in 0.4s
+2026.10.09 15:46:16 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:46:16 INFO  time: compiled cs241e in 0.4s
+2026.10.09 15:46:18 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:46:18 INFO  time: compiled cs241e in 0.39s
+2026.10.09 15:46:20 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:46:20 INFO  time: compiled cs241e in 0.42s
+2026.10.09 15:47:01 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:47:01 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 15:47:01 INFO  time: compiled cs241e in 0.33s
+2026.10.09 15:47:06 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:47:06 INFO  time: compiled cs241e in 0.32s
+2026.10.09 15:47:39 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:47:39 INFO  time: compiled cs241e in 0.31s
+Oct 09, 2026 3:47:41 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 5903
+2026.10.09 15:47:41 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:47:41 INFO  time: compiled cs241e in 0.31s
+2026.10.09 15:47:52 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:47:52 INFO  time: compiled cs241e in 0.21s
+Oct 09, 2026 3:47:58 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6061
+2026.10.09 15:47:59 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:47:59 INFO  time: compiled cs241e in 0.22s
+2026.10.09 15:48:05 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:48:05 INFO  time: compiled cs241e in 0.41s
+2026.10.09 15:48:06 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:48:06 INFO  time: compiled cs241e in 0.38s
+2026.10.09 15:48:08 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:48:08 INFO  time: compiled cs241e in 0.45s
+Oct 09, 2026 3:48:16 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6267
+2026.10.09 15:48:19 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:48:19 INFO  time: compiled cs241e in 0.37s
+2026.10.09 15:48:25 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:48:25 INFO  time: compiled cs241e in 0.34s
+Oct 09, 2026 3:48:35 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6372
+2026.10.09 15:48:37 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:48:37 INFO  time: compiled cs241e in 0.44s
+2026.10.09 15:48:42 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:48:42 INFO  time: compiled cs241e in 0.34s
+2026.10.09 15:48:44 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:48:44 INFO  time: compiled cs241e in 0.17s
+2026.10.09 15:48:46 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:48:46 INFO  time: compiled cs241e in 0.24s
+2026.10.09 15:48:48 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:48:48 INFO  time: compiled cs241e in 0.34s
+2026.10.09 15:49:47 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:49:47 INFO  time: compiled cs241e in 0.38s
+Oct 09, 2026 3:50:18 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6571
+2026.10.09 15:50:59 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:50:59 INFO  time: compiled cs241e in 0.5s
+2026.10.09 15:51:01 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:51:01 INFO  time: compiled cs241e in 0.45s
+2026.10.09 15:51:07 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:51:07 INFO  time: compiled cs241e in 0.48s
+2026.10.09 15:51:10 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:51:10 INFO  time: compiled cs241e in 0.34s
+2026.10.09 15:51:30 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:51:30 INFO  time: compiled cs241e in 0.36s
+2026.10.09 15:51:34 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:51:34 INFO  time: compiled cs241e in 0.22s
+2026.10.09 15:51:40 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:51:40 INFO  time: compiled cs241e in 0.16s
+Oct 09, 2026 3:51:43 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6790
+2026.10.09 15:51:44 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:51:44 INFO  time: compiled cs241e in 0.17s
+2026.10.09 15:51:52 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:51:52 INFO  time: compiled cs241e in 0.29s
+2026.10.09 15:51:54 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:51:54 INFO  time: compiled cs241e in 0.3s
+2026.10.09 15:51:58 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:51:58 INFO  time: compiled cs241e in 0.31s
+2026.10.09 15:52:11 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:52:11 INFO  time: compiled cs241e in 0.36s
+2026.10.09 15:52:14 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:52:14 INFO  time: compiled cs241e in 0.36s
+Oct 09, 2026 3:52:16 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6970
+2026.10.09 15:52:17 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:52:17 INFO  time: compiled cs241e in 0.21s
+2026.10.09 15:52:27 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:52:27 INFO  time: compiled cs241e in 0.43s
+2026.10.09 15:52:30 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:52:30 INFO  time: compiled cs241e in 0.37s
+2026.10.09 15:52:40 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:52:40 INFO  time: compiled cs241e in 0.41s
+2026.10.09 15:52:48 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:52:48 INFO  time: compiled cs241e in 0.47s
+2026.10.09 15:53:08 INFO  compiling cs241e (1 scala source)
+Oct 09, 2026 3:53:08 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 7269
+2026.10.09 15:53:08 INFO  time: compiled cs241e in 0.5s
+2026.10.09 15:53:10 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:53:10 INFO  time: compiled cs241e in 0.42s
+2026.10.09 15:53:12 INFO  compiling cs241e (1 scala source)
+Oct 09, 2026 3:53:13 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 7307
+2026.10.09 15:53:12 INFO  time: compiled cs241e in 0.51s
+2026.10.09 15:53:15 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:53:15 INFO  time: compiled cs241e in 0.5s
+2026.10.09 15:53:17 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:53:17 INFO  time: compiled cs241e in 0.57s
+Oct 09, 2026 3:53:20 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 7386
+2026.10.09 15:53:24 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:53:24 INFO  time: compiled cs241e in 0.5s
+2026.10.09 15:53:34 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:53:34 INFO  time: compiled cs241e in 0.55s
+Oct 09, 2026 3:53:35 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 7481
+2026.10.09 15:53:37 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:53:37 INFO  time: compiled cs241e in 0.42s
+2026.10.09 15:53:42 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:53:42 INFO  time: compiled cs241e in 0.42s
+2026.10.09 15:53:51 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:53:51 INFO  time: compiled cs241e in 0.44s
+2026.10.09 15:54:12 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:54:12 INFO  time: compiled cs241e in 0.47s
+Oct 09, 2026 3:54:15 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 7621
+2026.10.09 15:54:17 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:54:17 INFO  time: compiled cs241e in 0.48s
+2026.10.09 15:54:24 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:54:24 INFO  time: compiled cs241e in 0.48s
+2026.10.09 15:54:29 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:54:29 INFO  time: compiled cs241e in 0.49s
+2026.10.09 15:55:40 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:55:40 INFO  time: compiled cs241e in 0.35s
+2026.10.09 15:55:43 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:55:43 INFO  time: compiled cs241e in 0.42s
+2026.10.09 15:55:47 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:55:47 INFO  time: compiled cs241e in 0.42s
+Exception in thread "pool-5-thread-2" java.lang.InterruptedException
+	at scala.meta.internal.metals.FutureCancelToken.checkCanceled(FutureCancelToken.scala:29)
+	at scala.meta.internal.pc.CompilerAccess.onCompilerJobQueue$$anonfun$1(CompilerAccess.scala:244)
+	at scala.meta.internal.pc.CompilerJobQueue$Job.run(CompilerJobQueue.scala:153)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1527)
+2026.10.09 15:55:54 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:55:54 INFO  time: compiled cs241e in 0.36s
+2026.10.09 15:55:57 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:55:57 INFO  time: compiled cs241e in 0.48s
+Oct 09, 2026 3:56:16 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 7928
+2026.10.09 15:56:17 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:56:17 INFO  time: compiled cs241e in 0.38s
+2026.10.09 15:56:19 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:56:19 INFO  time: compiled cs241e in 0.4s
+2026.10.09 15:56:28 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:56:28 INFO  time: compiled cs241e in 0.48s
+2026.10.09 15:56:33 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:56:33 INFO  time: compiled cs241e in 0.48s
+2026.10.09 15:56:37 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:56:37 INFO  time: compiled cs241e in 0.36s
+2026.10.09 15:56:39 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:56:39 INFO  time: compiled cs241e in 0.38s
+2026.10.09 15:56:45 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:56:45 INFO  time: compiled cs241e in 0.53s
+2026.10.09 15:56:48 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:56:48 INFO  time: compiled cs241e in 0.69s
+2026.10.09 15:56:51 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:56:51 INFO  time: compiled cs241e in 0.51s
+2026.10.09 15:56:53 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:56:53 INFO  time: compiled cs241e in 0.59s
+2026.10.09 15:56:56 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:56:56 INFO  time: compiled cs241e in 0.48s
+2026.10.09 15:56:58 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:56:58 INFO  time: compiled cs241e in 0.47s
+2026.10.09 15:57:02 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:57:02 INFO  time: compiled cs241e in 0.36s
+2026.10.09 15:57:06 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:57:06 INFO  time: compiled cs241e in 0.34s
+2026.10.09 15:57:19 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:57:19 INFO  time: compiled cs241e in 0.19s
+2026.10.09 15:57:23 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:57:23 INFO  time: compiled cs241e in 0.2s
+2026.10.09 15:57:48 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:57:48 INFO  time: compiled cs241e in 0.2s
+Oct 09, 2026 3:57:52 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 8480
+2026.10.09 15:57:56 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:57:56 INFO  time: compiled cs241e in 0.19s
+Exception in thread "pool-5-thread-3" java.lang.InterruptedException
+	at scala.meta.internal.metals.FutureCancelToken.checkCanceled(FutureCancelToken.scala:29)
+	at scala.meta.internal.pc.CompilerAccess.onCompilerJobQueue$$anonfun$1(CompilerAccess.scala:244)
+	at scala.meta.internal.pc.CompilerJobQueue$Job.run(CompilerJobQueue.scala:153)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1527)
+2026.10.09 15:58:02 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:58:02 INFO  time: compiled cs241e in 0.37s
+2026.10.09 15:58:05 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:58:05 INFO  time: compiled cs241e in 0.37s
+2026.10.09 15:58:05 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A4.scala
+2026.10.09 15:58:05 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A4.scala
+2026.10.09 15:58:07 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A4.scala
+2026.10.09 15:58:09 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A4.scala
+2026.10.09 15:58:10 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A4.scala
+2026.10.09 15:58:11 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A4.scala
+2026.10.09 15:58:12 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A4.scala
+2026.10.09 15:58:12 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:58:12 INFO  time: compiled cs241e in 0.21s
+2026.10.09 15:58:12 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A4.scala
+2026.10.09 15:58:13 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A4.scala
+2026.10.09 15:58:25 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A4.scala
+2026.10.09 15:58:26 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A4.scala
+2026.10.09 15:58:26 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\A4.scala
+2026.10.09 15:58:26 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:58:26 INFO  time: compiled cs241e in 0.35s
+2026.10.09 15:59:32 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:59:32 INFO  time: compiled cs241e in 0.35s
+2026.10.09 15:59:37 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:59:37 INFO  time: compiled cs241e in 0.35s
+2026.10.09 15:59:42 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:59:42 INFO  time: compiled cs241e in 0.34s
+2026.10.09 15:59:46 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:59:46 INFO  time: compiled cs241e in 0.39s
+Oct 09, 2026 3:59:55 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 8847
+2026.10.09 15:59:59 INFO  compiling cs241e (1 scala source)
+2026.10.09 15:59:59 INFO  time: compiled cs241e in 0.33s
+Oct 09, 2026 4:00:05 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 8942
+2026.10.09 16:00:07 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:00:07 INFO  time: compiled cs241e in 0.4s
+Oct 09, 2026 4:00:08 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 9004
+2026.10.09 16:00:09 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:00:09 INFO  time: compiled cs241e in 0.45s
+2026.10.09 16:00:15 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:00:15 INFO  time: compiled cs241e in 0.44s
+2026.10.09 16:00:18 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:00:18 INFO  time: compiled cs241e in 0.43s
+2026.10.09 16:00:24 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:00:24 INFO  time: compiled cs241e in 0.48s
+2026.10.09 16:00:29 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:00:29 INFO  time: compiled cs241e in 0.47s
+2026.10.09 16:00:32 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:00:32 INFO  time: compiled cs241e in 0.47s
+2026.10.09 16:00:36 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:00:36 INFO  time: compiled cs241e in 0.46s
+2026.10.09 16:00:40 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:00:40 INFO  time: compiled cs241e in 0.48s
+2026.10.09 16:00:44 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:00:44 INFO  time: compiled cs241e in 0.47s
+2026.10.09 16:00:46 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:00:46 INFO  time: compiled cs241e in 0.53s
+2026.10.09 16:00:52 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:00:52 INFO  time: compiled cs241e in 0.44s
+2026.10.09 16:00:55 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:00:55 INFO  time: compiled cs241e in 0.51s
+2026.10.09 16:00:56 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:00:56 INFO  time: compiled cs241e in 0.6s
+2026.10.09 16:00:59 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:00:59 INFO  time: compiled cs241e in 0.45s
+2026.10.09 16:01:04 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:01:04 INFO  time: compiled cs241e in 0.5s
+2026.10.09 16:01:08 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:01:08 INFO  time: compiled cs241e in 0.49s
+2026.10.09 16:01:14 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:01:14 INFO  time: compiled cs241e in 0.45s
+Oct 09, 2026 4:01:18 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 9622
+2026.10.09 16:01:21 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:01:21 INFO  time: compiled cs241e in 0.55s
+2026.10.09 16:01:31 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:01:31 INFO  time: compiled cs241e in 0.6s
+2026.10.09 16:01:32 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:01:32 INFO  time: compiled cs241e in 0.46s
+2026.10.09 16:01:41 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:01:41 INFO  time: compiled cs241e in 0.35s
+2026.10.09 16:01:43 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:01:43 INFO  time: compiled cs241e in 0.39s
+2026.10.09 16:01:50 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:01:50 INFO  time: compiled cs241e in 0.31s
+2026.10.09 16:02:04 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:02:04 INFO  time: compiled cs241e in 0.32s
+2026.10.09 16:02:14 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:02:14 INFO  time: compiled cs241e in 0.35s
+2026.10.09 16:03:22 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:03:22 INFO  time: compiled cs241e in 0.4s
+2026.10.09 16:05:31 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:05:31 INFO  time: compiled cs241e in 0.42s
+2026.10.09 16:06:39 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:06:39 INFO  time: compiled cs241e in 0.48s
+Oct 09, 2026 4:06:44 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 10489
+Oct 09, 2026 4:06:51 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 10592
+2026.10.09 16:06:53 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:06:53 INFO  time: compiled cs241e in 0.37s
+2026.10.09 16:06:56 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:06:56 INFO  time: compiled cs241e in 0.39s
+2026.10.09 16:06:58 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:06:58 INFO  time: compiled cs241e in 0.38s
+2026.10.09 16:07:01 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:07:01 INFO  time: compiled cs241e in 0.46s
+2026.10.09 16:07:06 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:07:06 INFO  time: compiled cs241e in 0.36s
+Oct 09, 2026 4:07:07 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 10788
+2026.10.09 16:07:10 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:07:10 INFO  time: compiled cs241e in 0.44s
+2026.10.09 16:07:13 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:07:13 INFO  time: compiled cs241e in 0.32s
+Oct 09, 2026 4:07:16 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 10910
+2026.10.09 16:07:18 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:07:18 INFO  time: compiled cs241e in 0.47s
+2026.10.09 16:07:24 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:07:24 INFO  time: compiled cs241e in 0.44s
+2026.10.09 16:07:25 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:07:25 INFO  time: compiled cs241e in 0.35s
+Oct 09, 2026 4:07:27 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 11055
+2026.10.09 16:07:35 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:07:35 INFO  time: compiled cs241e in 0.44s
+2026.10.09 16:07:38 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:07:38 INFO  time: compiled cs241e in 0.35s
+2026.10.09 16:07:52 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:07:52 INFO  time: compiled cs241e in 0.39s
+Oct 09, 2026 4:08:49 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 11278
+2026.10.09 16:09:14 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:09:14 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:09:14 INFO  time: compiled cs241e in 0.43s
+2026.10.09 16:09:15 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:09:15 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:09:18 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:09:19 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:09:21 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:09:21 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:09:22 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:09:22 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:09:23 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:09:24 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:09:24 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:09:24 INFO  time: compiled cs241e in 0.38s
+2026.10.09 16:09:25 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+Oct 09, 2026 4:09:26 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 11502
+2026.10.09 16:09:26 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:09:27 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:09:28 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:09:28 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:09:29 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:09:29 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:09:29 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:09:30 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:09:32 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:09:33 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:09:33 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:09:33 INFO  time: compiled cs241e in 0.2s
+2026.10.09 16:09:34 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:09:34 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:09:37 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:09:38 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:09:39 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:09:41 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:09:42 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:09:43 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:09:44 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+Oct 09, 2026 4:09:44 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 11685
+2026.10.09 16:09:45 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:09:46 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:09:46 INFO  time: compiled cs241e in 0.41s
+2026.10.09 16:09:46 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:09:47 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:09:47 INFO  time: compiled cs241e in 0.2s
+2026.10.09 16:09:48 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:09:48 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:09:49 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:09:50 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:09:52 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:09:53 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:09:53 INFO  time: compiled cs241e in 0.19s
+2026.10.09 16:09:53 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:10:02 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:10:04 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:10:06 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:10:07 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:10:14 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:10:19 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:10:20 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:10:21 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:10:22 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:10:23 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:10:23 INFO  time: compiled cs241e in 0.21s
+2026.10.09 16:10:23 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:10:24 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:10:24 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:10:24 INFO  time: compiled cs241e in 0.19s
+2026.10.09 16:10:25 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:10:25 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:10:25 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:10:26 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:10:26 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:10:28 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:10:29 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:10:30 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:10:30 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:10:30 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:10:30 INFO  time: compiled cs241e in 0.21s
+2026.10.09 16:10:31 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:10:30 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:10:31 INFO  time: compiled cs241e in 0.21s
+2026.10.09 16:10:32 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:11:20 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:11:42 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:11:58 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:11:59 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:12:00 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:12:00 INFO  time: compiled cs241e in 0.37s
+2026.10.09 16:12:00 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:12:01 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:12:01 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:12:03 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+Oct 09, 2026 4:12:03 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 11964
+2026.10.09 16:12:06 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:12:07 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:12:07 INFO  time: compiled cs241e in 0.19s
+2026.10.09 16:12:07 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:12:10 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:12:11 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:12:12 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+Oct 09, 2026 4:12:12 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 12024
+2026.10.09 16:12:12 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:12:13 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:12:13 INFO  time: compiled cs241e in 0.25s
+2026.10.09 16:12:14 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:12:15 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:12:15 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:12:15 INFO  time: compiled cs241e in 0.22s
+2026.10.09 16:12:16 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:12:16 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:12:41 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:12:42 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:12:43 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:12:43 INFO  time: compiled cs241e in 0.17s
+2026.10.09 16:12:44 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:12:44 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:12:45 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:12:45 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:12:46 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:12:46 INFO  time: compiled cs241e in 0.2s
+2026.10.09 16:12:47 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:12:47 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:12:51 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:12:51 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:12:52 WARN  Could not load snapshot text for C:\Users\ianto\dev\cs241e\src\cs241e\assignments\CodeBuilders.scala
+2026.10.09 16:12:52 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:12:52 INFO  time: compiled cs241e in 0.34s
+2026.10.09 16:13:12 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:13:12 INFO  time: compiled cs241e in 0.4s
+2026.10.09 16:13:14 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:13:14 INFO  time: compiled cs241e in 0.36s
+2026.10.09 16:14:15 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:14:15 INFO  time: compiled cs241e in 0.41s
+2026.10.09 16:14:31 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:14:31 INFO  time: compiled cs241e in 0.53s
+2026.10.09 16:15:57 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:15:57 INFO  time: compiled cs241e in 0.18s
+Oct 09, 2026 4:16:12 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 12416
+2026.10.09 16:16:15 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:16:15 INFO  time: compiled cs241e in 0.42s
+2026.10.09 16:16:18 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:16:18 INFO  time: compiled cs241e in 0.4s
+2026.10.09 16:16:21 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:16:21 INFO  time: compiled cs241e in 0.38s
+2026.10.09 16:16:24 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:16:24 INFO  time: compiled cs241e in 0.45s
+2026.10.09 16:16:30 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:16:30 INFO  time: compiled cs241e in 0.41s
+Oct 09, 2026 4:16:32 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 12616
+2026.10.09 16:16:46 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:16:46 INFO  time: compiled cs241e in 0.42s
+Oct 09, 2026 4:16:50 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 12699
+2026.10.09 16:16:51 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:16:51 INFO  time: compiled cs241e in 0.24s
+2026.10.09 16:16:59 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:16:59 INFO  time: compiled cs241e in 0.17s
+2026.10.09 16:17:16 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:17:16 INFO  time: compiled cs241e in 0.18s
+2026.10.09 16:17:23 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:17:23 INFO  time: compiled cs241e in 0.18s
+Oct 09, 2026 4:17:30 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 12913
+2026.10.09 16:17:31 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:17:31 INFO  time: compiled cs241e in 0.26s
+2026.10.09 16:17:32 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:17:32 INFO  time: compiled cs241e in 0.22s
+2026.10.09 16:18:36 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:18:36 INFO  time: compiled cs241e in 0.18s
+Exception in thread "pool-5-thread-4" java.lang.InterruptedException
+	at scala.meta.internal.metals.FutureCancelToken.checkCanceled(FutureCancelToken.scala:29)
+	at scala.meta.internal.pc.CompilerAccess.onCompilerJobQueue$$anonfun$1(CompilerAccess.scala:244)
+	at scala.meta.internal.pc.CompilerJobQueue$Job.run(CompilerJobQueue.scala:153)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1527)
+Exception in thread "pool-5-thread-5" java.lang.InterruptedException
+	at scala.meta.internal.metals.FutureCancelToken.checkCanceled(FutureCancelToken.scala:29)
+	at scala.meta.internal.pc.CompilerAccess.onCompilerJobQueue$$anonfun$1(CompilerAccess.scala:244)
+	at scala.meta.internal.pc.CompilerJobQueue$Job.run(CompilerJobQueue.scala:153)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1527)
+2026.10.09 16:19:48 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:19:48 INFO  time: compiled cs241e in 0.21s
+Oct 09, 2026 4:19:52 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 13080
+2026.10.09 16:19:55 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:19:55 INFO  time: compiled cs241e in 0.24s
+2026.10.09 16:20:02 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:20:02 INFO  time: compiled cs241e in 0.22s
+2026.10.09 16:20:04 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:20:04 INFO  time: compiled cs241e in 0.28s
+Oct 09, 2026 4:20:08 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 13286
+Oct 09, 2026 4:20:09 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 13294
+2026.10.09 16:20:12 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:20:12 INFO  time: compiled cs241e in 0.26s
+2026.10.09 16:20:15 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:20:15 INFO  time: compiled cs241e in 0.23s
+2026.10.09 16:20:23 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:20:23 INFO  time: compiled cs241e in 0.19s
+2026.10.09 16:20:28 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:20:28 INFO  time: compiled cs241e in 0.2s
+2026.10.09 16:20:31 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:20:31 INFO  time: compiled cs241e in 0.19s
+Oct 09, 2026 4:20:37 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 13426
+2026.10.09 16:20:40 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:20:40 INFO  time: compiled cs241e in 0.23s
+Oct 09, 2026 4:20:42 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 13483
+2026.10.09 16:20:46 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:20:46 INFO  time: compiled cs241e in 0.21s
+2026.10.09 16:21:03 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:21:03 INFO  time: compiled cs241e in 0.2s
+Oct 09, 2026 4:21:11 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 13596
+2026.10.09 16:21:14 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:21:14 INFO  time: compiled cs241e in 0.19s
+2026.10.09 16:21:17 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:21:17 INFO  time: compiled cs241e in 0.21s
+2026.10.09 16:21:25 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:21:25 INFO  time: compiled cs241e in 0.19s
+2026.10.09 16:21:34 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:21:34 INFO  time: compiled cs241e in 0.39s
+2026.10.09 16:21:38 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:21:38 INFO  time: compiled cs241e in 0.22s
+2026.10.09 16:21:48 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:21:48 INFO  time: compiled cs241e in 0.21s
+Oct 09, 2026 4:21:52 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 13827
+2026.10.09 16:21:53 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:21:53 INFO  time: compiled cs241e in 0.34s
+2026.10.09 16:22:05 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:22:05 INFO  time: compiled cs241e in 0.39s
+2026.10.09 16:22:06 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:22:06 INFO  time: compiled cs241e in 0.38s
+2026.10.09 16:22:14 WARN  Could not find 'Reg' using presentation compiler nor semanticdb. Trying to guess the definition using available information from local class context. 
+2026.10.09 16:22:14 INFO  Created report: Optional[file:///C:/Users/ianto/dev/cs241e/src/cs241e/assignments/A4.scala]
+2026.10.09 16:22:14 INFO  empty definition using pc, found symbol in pc: `<none>`. (full report at: "C:\Users\ianto\dev\cs241e\.metals\.reports\metals-full\2026-10-09\r_empty-definition_(cs241e)_16-22-14-393.md")
+2026.10.09 16:22:14 WARN  Could not find 'result' using presentation compiler nor semanticdb. Trying to guess the definition using available information from local class context. 
+2026.10.09 16:22:14 INFO  empty definition using pc, found symbol in pc: `<none>`. (full report at: "C:\Users\ianto\dev\cs241e\.metals\.reports\metals-full\2026-10-09\r_empty-definition_(cs241e)_16-22-14-393.md")
+Oct 09, 2026 4:22:15 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 14004
+Oct 09, 2026 4:22:15 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 14007
+Oct 09, 2026 4:22:19 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 14055
+2026.10.09 16:22:21 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:22:21 INFO  time: compiled cs241e in 0.39s
+2026.10.09 16:22:23 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:22:23 INFO  time: compiled cs241e in 0.38s
+2026.10.09 16:22:55 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:22:55 INFO  time: compiled cs241e in 0.36s
+2026.10.09 16:22:57 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:22:57 INFO  time: compiled cs241e in 0.37s
+2026.10.09 16:22:58 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:22:58 INFO  time: compiled cs241e in 0.18s
+Oct 09, 2026 4:23:11 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 14217
+2026.10.09 16:23:15 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:23:15 INFO  time: compiled cs241e in 0.19s
+2026.10.09 16:23:25 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:23:25 INFO  time: compiled cs241e in 0.2s
+2026.10.09 16:23:34 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:23:34 INFO  time: compiled cs241e in 0.22s
+2026.10.09 16:23:41 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:23:41 INFO  time: compiled cs241e in 0.18s
+2026.10.09 16:23:45 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:23:45 INFO  time: compiled cs241e in 0.36s
+2026.10.09 16:24:26 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:24:26 INFO  time: compiled cs241e in 0.41s
+Oct 09, 2026 4:24:30 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 14495
+2026.10.09 16:24:32 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:24:32 INFO  time: compiled cs241e in 0.23s
+2026.10.09 16:24:35 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:24:35 INFO  time: compiled cs241e in 0.27s
+2026.10.09 16:25:00 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:25:00 INFO  time: compiled cs241e in 0.2s
+Oct 09, 2026 4:25:01 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 14616
+2026.10.09 16:25:02 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:25:02 INFO  time: compiled cs241e in 0.34s
+2026.10.09 16:25:09 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:25:09 INFO  time: compiled cs241e in 0.25s
+2026.10.09 16:25:11 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:25:11 INFO  time: compiled cs241e in 0.21s
+2026.10.09 16:25:13 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:25:13 INFO  time: compiled cs241e in 0.2s
+2026.10.09 16:25:15 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:25:15 INFO  time: compiled cs241e in 0.2s
+Oct 09, 2026 4:25:16 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 14745
+2026.10.09 16:25:19 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:25:19 INFO  time: compiled cs241e in 0.21s
+2026.10.09 16:25:37 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:25:37 INFO  time: compiled cs241e in 0.35s
+2026.10.09 16:25:42 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:25:42 INFO  time: compiled cs241e in 0.22s
+Oct 09, 2026 4:25:46 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 14898
+2026.10.09 16:25:49 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:25:49 INFO  time: compiled cs241e in 0.37s
+Oct 09, 2026 4:25:52 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 14936
+2026.10.09 16:25:55 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:25:55 INFO  time: compiled cs241e in 0.41s
+2026.10.09 16:25:56 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:25:56 INFO  time: compiled cs241e in 0.37s
+2026.10.09 16:25:58 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:25:58 INFO  time: compiled cs241e in 0.41s
+Oct 09, 2026 4:26:02 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 15064
+2026.10.09 16:26:04 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:26:04 INFO  time: compiled cs241e in 0.45s
+2026.10.09 16:26:14 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:26:14 INFO  time: compiled cs241e in 0.22s
+Exception in thread "pool-5-thread-6" java.lang.InterruptedException
+	at scala.meta.internal.metals.FutureCancelToken.checkCanceled(FutureCancelToken.scala:29)
+	at scala.meta.internal.pc.CompilerAccess.onCompilerJobQueue$$anonfun$1(CompilerAccess.scala:244)
+	at scala.meta.internal.pc.CompilerJobQueue$Job.run(CompilerJobQueue.scala:153)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1527)
+Exception in thread "pool-5-thread-7" java.lang.InterruptedException
+	at scala.meta.internal.metals.FutureCancelToken.checkCanceled(FutureCancelToken.scala:29)
+	at scala.meta.internal.pc.CompilerAccess.onCompilerJobQueue$$anonfun$1(CompilerAccess.scala:244)
+	at scala.meta.internal.pc.CompilerJobQueue$Job.run(CompilerJobQueue.scala:153)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1527)
+2026.10.09 16:27:06 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:27:06 INFO  time: compiled cs241e in 0.25s
+2026.10.09 16:27:13 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:27:13 INFO  time: compiled cs241e in 0.23s
+Oct 09, 2026 4:27:13 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 15270
+2026.10.09 16:27:15 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:27:15 INFO  time: compiled cs241e in 0.23s
+2026.10.09 16:27:46 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:27:46 INFO  time: compiled cs241e in 0.19s
+2026.10.09 16:27:50 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:27:50 INFO  time: compiled cs241e in 0.23s
+2026.10.09 16:27:55 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:27:55 INFO  time: compiled cs241e in 0.25s
+2026.10.09 16:28:00 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:28:00 INFO  time: compiled cs241e in 0.21s
+2026.10.09 16:28:29 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:28:29 INFO  time: compiled cs241e in 0.4s
+2026.10.09 16:28:30 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:28:30 INFO  time: compiled cs241e in 0.17s
+2026.10.09 16:28:32 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:28:32 INFO  time: compiled cs241e in 0.18s
+Exception in thread "pool-5-thread-8" java.lang.InterruptedException
+	at scala.meta.internal.metals.FutureCancelToken.checkCanceled(FutureCancelToken.scala:29)
+	at scala.meta.internal.pc.CompilerAccess.onCompilerJobQueue$$anonfun$1(CompilerAccess.scala:244)
+	at scala.meta.internal.pc.CompilerJobQueue$Job.run(CompilerJobQueue.scala:153)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1527)
+2026.10.09 16:29:16 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:29:16 INFO  time: compiled cs241e in 0.4s
+2026.10.09 16:29:33 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:29:33 INFO  time: compiled cs241e in 0.41s
+2026.10.09 16:29:47 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:29:47 INFO  time: compiled cs241e in 0.23s
+2026.10.09 16:30:04 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:30:04 INFO  time: compiled cs241e in 0.2s
+2026.10.09 16:30:09 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:30:09 INFO  time: compiled cs241e in 0.44s
+2026.10.09 16:30:13 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:30:13 INFO  time: compiled cs241e in 0.21s
+2026.10.09 16:31:02 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:31:02 INFO  time: compiled cs241e in 0.41s
+Oct 09, 2026 4:31:04 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 16019
+2026.10.09 16:31:18 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:31:18 INFO  time: compiled cs241e in 0.21s
+2026.10.09 16:31:20 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:31:20 INFO  time: compiled cs241e in 0.42s
+2026.10.09 16:32:17 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:32:17 INFO  time: compiled cs241e in 0.38s
+2026.10.09 16:32:21 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:32:21 INFO  time: compiled cs241e in 0.33s
+2026.10.09 16:33:27 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:33:27 INFO  time: compiled cs241e in 0.36s
+Oct 09, 2026 4:33:33 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 16278
+2026.10.09 16:33:34 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:33:34 INFO  time: compiled cs241e in 0.43s
+Oct 09, 2026 4:33:36 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 16295
+2026.10.09 16:33:42 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:33:42 INFO  time: compiled cs241e in 0.38s
+2026.10.09 16:33:45 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:33:45 INFO  time: compiled cs241e in 0.24s
+2026.10.09 16:33:51 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:33:51 INFO  time: compiled cs241e in 0.23s
+2026.10.09 16:34:00 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:34:00 INFO  time: compiled cs241e in 0.24s
+2026.10.09 16:34:31 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:34:31 INFO  time: compiled cs241e in 0.39s
+2026.10.09 16:34:42 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:34:42 INFO  time: compiled cs241e in 0.38s
+Oct 09, 2026 4:34:43 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 16476
+2026.10.09 16:34:46 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:34:46 INFO  time: compiled cs241e in 0.39s
+2026.10.09 16:34:48 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:34:48 INFO  time: compiled cs241e in 0.49s
+2026.10.09 16:34:50 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:34:50 INFO  time: compiled cs241e in 0.39s
+Oct 09, 2026 4:34:54 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 16533
+Oct 09, 2026 4:35:44 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 16591
+Oct 09, 2026 4:35:44 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 16599
+2026.10.09 16:35:46 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:35:46 INFO  time: compiled cs241e in 0.32s
+2026.10.09 16:35:49 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:35:49 INFO  time: compiled cs241e in 0.18s
+2026.10.09 16:35:55 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:35:55 INFO  time: compiled cs241e in 0.41s
+2026.10.09 16:36:05 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:36:05 INFO  time: compiled cs241e in 0.43s
+2026.10.09 16:36:10 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:36:10 INFO  time: compiled cs241e in 0.19s
+2026.10.09 16:36:49 INFO  Created report: Optional[file:///C:/Users/ianto/dev/cs241e/src/cs241e/assignments/A4.scala]
+2026.10.09 16:36:49 INFO  empty definition using pc, found symbol in pc: cs241e/mips/CPU. (full report at: "C:\Users\ianto\dev\cs241e\.metals\.reports\metals-full\2026-10-09\r_empty-definition_(cs241e)_16-36-49-931.md")
+2026.10.09 16:36:56 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:36:56 INFO  time: compiled cs241e in 0.25s
+2026.10.09 16:37:01 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:37:01 INFO  time: compiled cs241e in 0.39s
+2026.10.09 16:37:05 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:37:05 INFO  time: compiled cs241e in 0.21s
+2026.10.09 16:37:07 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:37:07 INFO  time: compiled cs241e in 0.22s
+Oct 09, 2026 4:37:22 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 17004
+2026.10.09 16:37:31 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:37:31 INFO  time: compiled cs241e in 0.36s
+2026.10.09 16:37:34 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:37:34 INFO  time: compiled cs241e in 0.17s
+Oct 09, 2026 4:37:36 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 17216
+2026.10.09 16:37:38 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:37:38 INFO  time: compiled cs241e in 0.2s
+2026.10.09 16:37:44 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:37:44 INFO  time: compiled cs241e in 0.17s
+2026.10.09 16:37:48 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:37:48 INFO  time: compiled cs241e in 0.4s
+2026.10.09 16:37:51 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:37:51 INFO  time: compiled cs241e in 0.22s
+2026.10.09 16:37:58 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:37:58 INFO  time: compiled cs241e in 0.24s
+Oct 09, 2026 4:38:02 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 17472
+2026.10.09 16:38:06 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:38:06 INFO  time: compiled cs241e in 0.34s
+2026.10.09 16:38:28 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:38:28 INFO  time: compiled cs241e in 0.33s
+2026.10.09 16:38:58 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:38:58 INFO  time: compiled cs241e in 0.45s
+2026.10.09 16:39:00 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:39:00 INFO  time: compiled cs241e in 0.39s
+2026.10.09 16:39:02 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:39:02 INFO  time: compiled cs241e in 0.35s
+Oct 09, 2026 4:39:47 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 17721
+2026.10.09 16:39:51 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:39:51 INFO  time: compiled cs241e in 0.4s
+2026.10.09 16:39:55 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:39:55 INFO  time: compiled cs241e in 0.43s
+2026.10.09 16:40:01 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:40:01 INFO  time: compiled cs241e in 0.42s
+Oct 09, 2026 4:40:12 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 17844
+Oct 09, 2026 4:40:14 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 17889
+2026.10.09 16:40:17 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:40:17 INFO  time: compiled cs241e in 0.37s
+2026.10.09 16:41:46 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:41:46 INFO  time: compiled cs241e in 0.31s
+2026.10.09 16:41:48 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:41:48 INFO  time: compiled cs241e in 0.46s
+Oct 09, 2026 4:41:53 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 18001
+2026.10.09 16:41:53 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:41:53 INFO  time: compiled cs241e in 0.26s
+2026.10.09 16:41:59 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:41:59 INFO  time: compiled cs241e in 0.39s
+2026.10.09 16:42:05 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:42:05 INFO  time: compiled cs241e in 0.25s
+2026.10.09 16:42:12 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:42:12 INFO  time: compiled cs241e in 0.26s
+Oct 09, 2026 4:42:17 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 18102
+2026.10.09 16:42:18 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:42:18 INFO  time: compiled cs241e in 0.28s
+2026.10.09 16:42:22 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:42:22 INFO  time: compiled cs241e in 0.24s
+2026.10.09 16:42:24 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:42:24 INFO  time: compiled cs241e in 0.59s
+Oct 09, 2026 4:42:25 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 18160
+2026.10.09 16:42:26 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:42:26 INFO  time: compiled cs241e in 0.29s
+Oct 09, 2026 4:42:56 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 18302
+Oct 09, 2026 4:42:57 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 18319
+2026.10.09 16:42:59 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:42:59 INFO  time: compiled cs241e in 0.23s
+2026.10.09 16:43:01 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:43:01 INFO  time: compiled cs241e in 0.21s
+2026.10.09 16:43:03 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:43:03 INFO  time: compiled cs241e in 0.31s
+2026.10.09 16:43:04 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:43:04 INFO  time: compiled cs241e in 0.29s
+2026.10.09 16:43:06 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:43:06 INFO  time: compiled cs241e in 0.24s
+2026.10.09 16:43:13 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:43:13 INFO  time: compiled cs241e in 0.26s
+Exception in thread "pool-5-thread-9" java.lang.InterruptedException
+	at scala.meta.internal.metals.FutureCancelToken.checkCanceled(FutureCancelToken.scala:29)
+	at scala.meta.internal.pc.CompilerAccess.onCompilerJobQueue$$anonfun$1(CompilerAccess.scala:244)
+	at scala.meta.internal.pc.CompilerJobQueue$Job.run(CompilerJobQueue.scala:153)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1527)
+2026.10.09 16:43:23 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:43:23 INFO  time: compiled cs241e in 0.24s
+2026.10.09 16:43:25 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:43:25 INFO  time: compiled cs241e in 0.23s
+2026.10.09 16:43:29 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:43:29 INFO  time: compiled cs241e in 0.21s
+2026.10.09 16:43:30 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:43:30 INFO  time: compiled cs241e in 0.27s
+2026.10.09 16:43:34 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:43:34 INFO  time: compiled cs241e in 0.2s
+2026.10.09 16:43:36 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:43:36 INFO  time: compiled cs241e in 0.2s
+Exception in thread "pool-5-thread-10" java.lang.InterruptedException
+	at scala.meta.internal.metals.FutureCancelToken.checkCanceled(FutureCancelToken.scala:29)
+	at scala.meta.internal.pc.CompilerAccess.onCompilerJobQueue$$anonfun$1(CompilerAccess.scala:244)
+	at scala.meta.internal.pc.CompilerJobQueue$Job.run(CompilerJobQueue.scala:153)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1527)
+2026.10.09 16:43:38 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:43:38 INFO  time: compiled cs241e in 0.21s
+Oct 09, 2026 4:43:40 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 18606
+2026.10.09 16:43:41 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:43:41 INFO  time: compiled cs241e in 0.23s
+Exception in thread "pool-5-thread-11" java.lang.InterruptedException
+	at scala.meta.internal.metals.FutureCancelToken.checkCanceled(FutureCancelToken.scala:29)
+	at scala.meta.internal.pc.CompilerAccess.onCompilerJobQueue$$anonfun$1(CompilerAccess.scala:244)
+	at scala.meta.internal.pc.CompilerJobQueue$Job.run(CompilerJobQueue.scala:153)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1527)
+2026.10.09 16:43:43 INFO  compiling cs241e (1 scala source)
+Oct 09, 2026 4:43:43 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 18634
+2026.10.09 16:43:43 INFO  time: compiled cs241e in 0.22s
+2026.10.09 16:43:45 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:43:45 INFO  time: compiled cs241e in 0.21s
+Exception in thread "pool-5-thread-12" java.lang.InterruptedException
+	at scala.meta.internal.metals.FutureCancelToken.checkCanceled(FutureCancelToken.scala:29)
+	at scala.meta.internal.pc.CompilerAccess.onCompilerJobQueue$$anonfun$1(CompilerAccess.scala:244)
+	at scala.meta.internal.pc.CompilerJobQueue$Job.run(CompilerJobQueue.scala:153)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1527)
+2026.10.09 16:43:47 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:43:47 INFO  time: compiled cs241e in 0.21s
+2026.10.09 16:43:49 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:43:49 INFO  time: compiled cs241e in 0.2s
+2026.10.09 16:43:54 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:43:54 INFO  time: compiled cs241e in 0.21s
+2026.10.09 16:43:55 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:43:55 INFO  time: compiled cs241e in 0.21s
+Exception in thread "pool-5-thread-13" java.lang.InterruptedException
+	at scala.meta.internal.metals.FutureCancelToken.checkCanceled(FutureCancelToken.scala:29)
+	at scala.meta.internal.pc.CompilerAccess.onCompilerJobQueue$$anonfun$1(CompilerAccess.scala:244)
+	at scala.meta.internal.pc.CompilerJobQueue$Job.run(CompilerJobQueue.scala:153)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1527)
+Exception in thread "pool-5-thread-14" java.lang.InterruptedException
+	at scala.meta.internal.metals.FutureCancelToken.checkCanceled(FutureCancelToken.scala:29)
+	at scala.meta.internal.pc.CompilerAccess.onCompilerJobQueue$$anonfun$1(CompilerAccess.scala:244)
+	at scala.meta.internal.pc.CompilerJobQueue$Job.run(CompilerJobQueue.scala:153)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1527)
+Exception in thread "pool-5-thread-15" java.lang.InterruptedException
+	at scala.meta.internal.metals.FutureCancelToken.checkCanceled(FutureCancelToken.scala:29)
+	at scala.meta.internal.pc.CompilerAccess.onCompilerJobQueue$$anonfun$1(CompilerAccess.scala:244)
+	at scala.meta.internal.pc.CompilerJobQueue$Job.run(CompilerJobQueue.scala:153)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1527)
+Exception in thread "pool-5-thread-16" java.lang.InterruptedException
+	at scala.meta.internal.metals.FutureCancelToken.checkCanceled(FutureCancelToken.scala:29)
+	at scala.meta.internal.pc.CompilerAccess.onCompilerJobQueue$$anonfun$1(CompilerAccess.scala:244)
+	at scala.meta.internal.pc.CompilerJobQueue$Job.run(CompilerJobQueue.scala:153)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1527)
+Exception in thread "pool-5-thread-17" java.lang.InterruptedException
+	at scala.meta.internal.metals.FutureCancelToken.checkCanceled(FutureCancelToken.scala:29)
+	at scala.meta.internal.pc.CompilerAccess.onCompilerJobQueue$$anonfun$1(CompilerAccess.scala:244)
+	at scala.meta.internal.pc.CompilerJobQueue$Job.run(CompilerJobQueue.scala:153)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1527)
+Exception in thread "pool-5-thread-18" java.lang.InterruptedException
+	at scala.meta.internal.metals.FutureCancelToken.checkCanceled(FutureCancelToken.scala:29)
+	at scala.meta.internal.pc.CompilerAccess.onCompilerJobQueue$$anonfun$1(CompilerAccess.scala:244)
+	at scala.meta.internal.pc.CompilerJobQueue$Job.run(CompilerJobQueue.scala:153)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1527)
+2026.10.09 16:43:59 INFO  Created report: Optional[file:///C:/Users/ianto/dev/cs241e/src/cs241e/assignments/A4.scala]
+2026.10.09 16:43:59 INFO  empty definition using pc, found symbol in pc: cs241e/mips/Word. (full report at: "C:\Users\ianto\dev\cs241e\.metals\.reports\metals-full\2026-10-09\r_empty-definition_(cs241e)_16-43-59-382.md")
+2026.10.09 16:44:01 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:44:01 INFO  time: compiled cs241e in 0.39s
+Oct 09, 2026 4:44:41 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 18781
+2026.10.09 16:45:18 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:45:18 INFO  time: compiled cs241e in 0.32s
+Oct 09, 2026 4:45:27 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 18846
+2026.10.09 16:45:33 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:45:33 INFO  time: compiled cs241e in 0.4s
+2026.10.09 16:45:37 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:45:37 INFO  time: compiled cs241e in 0.3s
+2026.10.09 16:45:54 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:45:54 INFO  time: compiled cs241e in 0.32s
+Oct 09, 2026 4:45:55 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 18993
+2026.10.09 16:46:01 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:46:01 INFO  time: compiled cs241e in 0.16s
+Oct 09, 2026 4:46:38 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 19081
+Oct 09, 2026 4:46:38 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 19085
+2026.10.09 16:46:40 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:46:40 INFO  time: compiled cs241e in 0.21s
+Oct 09, 2026 4:46:42 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 19139
+Oct 09, 2026 4:46:42 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 19147
+Oct 09, 2026 4:46:43 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 19162
+2026.10.09 16:46:45 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:46:45 INFO  time: compiled cs241e in 0.3s
+2026.10.09 16:46:47 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:46:47 INFO  time: compiled cs241e in 0.21s
+2026.10.09 16:46:49 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:46:49 INFO  time: compiled cs241e in 0.23s
+2026.10.09 16:46:54 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:46:54 INFO  time: compiled cs241e in 0.23s
+2026.10.09 16:46:58 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:46:58 INFO  time: compiled cs241e in 0.31s
+2026.10.09 16:47:24 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:47:24 INFO  time: compiled cs241e in 0.31s
+2026.10.09 16:47:28 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:47:28 INFO  time: compiled cs241e in 0.28s
+2026.10.09 16:47:30 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:47:30 INFO  time: compiled cs241e in 0.26s
+2026.10.09 16:48:00 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:48:00 INFO  time: compiled cs241e in 0.3s
+2026.10.09 16:48:02 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:48:02 INFO  time: compiled cs241e in 0.28s
+2026.10.09 16:48:04 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:48:04 INFO  time: compiled cs241e in 0.28s
+2026.10.09 16:48:06 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:48:06 INFO  time: compiled cs241e in 0.28s
+2026.10.09 16:48:11 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:48:11 INFO  time: compiled cs241e in 0.33s
+2026.10.09 16:48:13 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:48:13 INFO  time: compiled cs241e in 0.28s
+Oct 09, 2026 4:48:20 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 19569
+Oct 09, 2026 4:48:21 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 19571
+Oct 09, 2026 4:48:21 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 19575
+Oct 09, 2026 4:48:21 P.M. org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 19582
+2026.10.09 16:48:22 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:48:22 INFO  time: compiled cs241e in 0.26s
+2026.10.09 16:48:23 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:48:23 INFO  time: compiled cs241e in 0.28s
+2026.10.09 16:48:24 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:48:24 INFO  time: compiled cs241e in 0.3s
+2026.10.09 16:48:26 INFO  compiling cs241e (1 scala source)
+2026.10.09 16:48:26 INFO  time: compiled cs241e in 0.31s

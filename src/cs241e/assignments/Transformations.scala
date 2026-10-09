@@ -269,8 +269,13 @@ object Transformations {
     * Hint: Use `transformCode`.
     */
   def eliminateScopes(code: Code): (Code, Seq[Variable]) = {
-    ???
-    (???, ???)
+    var vars = Seq[Variable]()
+    def fun: PartialFunction[Code, Code] = {
+      case Scope(variables, body) => 
+        vars = vars ++ variables
+        body
+    }
+    (transformCode(code, fun), vars)
   }
 
   /** Eliminate all `IfStmt`s from a tree of `Code` by translating them to simpler pieces
@@ -284,8 +289,11 @@ object Transformations {
     * must not modify the values of any other registers that are already listed in Reg.scala.
     */
   def eliminateIfStmts(code: Code): Code = {
+    
     def fun: PartialFunction[Code, Code] = {
-      ???
+      case IfStmt(elseLabel, e1, comp, e2, thens, elses) => 
+        val endLabel = new Label("endLabel")
+        block(binOp(e1, comp, e2), thens, beq(Reg.result, Reg.result, endLabel), Define(elseLabel), elses, Define(endLabel))
     }
 
     transformCode(code, fun)

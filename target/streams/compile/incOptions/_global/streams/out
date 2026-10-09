@@ -1,95 +1,123 @@
-[0m[[0m[0mdebug[0m] [0m[0mCreated transactional ClassFileManager with tempDir = C:\Users\ianto\dev\cs241e\target\scala-3.3.6\classes.bak[0m
-[0m[[0m[0mdebug[0m] [0m[0mAbout to delete class files:[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement$MemoryAllocator.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	Transformations$.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement$.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	Transformations.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	Transformations$MachineCode.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	Transformations$$anon$2.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	Transformations$MachineCode$.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement$Chunk$.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement$HeapSettings.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement$GarbageCollector$.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement$Chunk.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	Transformations$$anon$1.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement$Stack$.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement$SimpleHeapAllocator$.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement$MemoryAllocator.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	Transformations$.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement$.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	Transformations.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	Transformations$MachineCode.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	Transformations$$anon$2.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	Transformations$MachineCode$.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement$Chunk$.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement$HeapSettings.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement$GarbageCollector$.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement$Chunk.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	Transformations$$anon$1.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement$Stack$.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement$SimpleHeapAllocator$.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0mWe backup class files:[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement$MemoryAllocator.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	Transformations$.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement$.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	Transformations.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	Transformations$MachineCode.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	Transformations$$anon$2.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	Transformations$MachineCode$.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement$Chunk$.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement$HeapSettings.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement$GarbageCollector$.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement$Chunk.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	Transformations$$anon$1.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement$Stack$.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement$SimpleHeapAllocator$.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement$MemoryAllocator.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	Transformations$.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement$.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	Transformations.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	Transformations$MachineCode.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	Transformations$$anon$2.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	Transformations$MachineCode$.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement$Chunk$.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement$HeapSettings.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement$GarbageCollector$.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement$Chunk.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	Transformations$$anon$1.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement$Stack$.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement$SimpleHeapAllocator$.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0mRegistering generated classes:[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement$MemoryAllocator.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	Transformations$.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement$.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	Transformations.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	Transformations$MachineCode.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	Transformations$$anon$2.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	Transformations$MachineCode$.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement$Chunk$.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement$HeapSettings.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement$GarbageCollector$.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement$Chunk.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	Transformations$$anon$1.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement$Stack$.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement$SimpleHeapAllocator$.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement$MemoryAllocator.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	Transformations$.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement$.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	Transformations.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	Transformations$MachineCode.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	Transformations$$anon$2.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	Transformations$MachineCode$.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement$Chunk$.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement$HeapSettings.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement$GarbageCollector$.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement$Chunk.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	Transformations$$anon$1.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement$Stack$.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	MemoryManagement$SimpleHeapAllocator$.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0mRemoving the temporary directory used for backing up class files: C:\Users\ianto\dev\cs241e\target\scala-3.3.6\classes.bak[0m
+[debug] Created transactional ClassFileManager with tempDir = C:\Users\ianto\dev\cs241e\target\scala-3.3.6\classes.bak
+[debug] About to delete class files:
+[debug] 	A4.class
+[debug] 	MemoryManagement$MemoryAllocator.class
+[debug] 	MemoryManagement.class
+[debug] 	Transformations$.class
+[debug] 	MemoryManagement$.class
+[debug] 	Transformations.class
+[debug] 	A4$.class
+[debug] 	Transformations$MachineCode.class
+[debug] 	Transformations$$anon$2.class
+[debug] 	Transformations$MachineCode$.class
+[debug] 	CodeBuilders$.class
+[debug] 	CodeBuilders.class
+[debug] 	MemoryManagement$Chunk$.class
+[debug] 	MemoryManagement$HeapSettings.class
+[debug] 	MemoryManagement$GarbageCollector$.class
+[debug] 	MemoryManagement$Chunk.class
+[debug] 	Transformations$$anon$1.class
+[debug] 	MemoryManagement$Stack$.class
+[debug] 	MemoryManagement$SimpleHeapAllocator$.class
+[debug] 	A4.tasty
+[debug] 	MemoryManagement$MemoryAllocator.tasty
+[debug] 	MemoryManagement.tasty
+[debug] 	Transformations$.tasty
+[debug] 	MemoryManagement$.tasty
+[debug] 	Transformations.tasty
+[debug] 	A4$.tasty
+[debug] 	Transformations$MachineCode.tasty
+[debug] 	Transformations$$anon$2.tasty
+[debug] 	Transformations$MachineCode$.tasty
+[debug] 	CodeBuilders$.tasty
+[debug] 	CodeBuilders.tasty
+[debug] 	MemoryManagement$Chunk$.tasty
+[debug] 	MemoryManagement$HeapSettings.tasty
+[debug] 	MemoryManagement$GarbageCollector$.tasty
+[debug] 	MemoryManagement$Chunk.tasty
+[debug] 	Transformations$$anon$1.tasty
+[debug] 	MemoryManagement$Stack$.tasty
+[debug] 	MemoryManagement$SimpleHeapAllocator$.tasty
+[debug] We backup class files:
+[debug] 	A4.class
+[debug] 	MemoryManagement$MemoryAllocator.class
+[debug] 	MemoryManagement.class
+[debug] 	Transformations$.class
+[debug] 	MemoryManagement$.class
+[debug] 	Transformations.class
+[debug] 	A4$.class
+[debug] 	Transformations$MachineCode.class
+[debug] 	Transformations$$anon$2.class
+[debug] 	Transformations$MachineCode$.class
+[debug] 	CodeBuilders$.class
+[debug] 	CodeBuilders.class
+[debug] 	MemoryManagement$Chunk$.class
+[debug] 	MemoryManagement$HeapSettings.class
+[debug] 	MemoryManagement$GarbageCollector$.class
+[debug] 	MemoryManagement$Chunk.class
+[debug] 	Transformations$$anon$1.class
+[debug] 	MemoryManagement$Stack$.class
+[debug] 	MemoryManagement$SimpleHeapAllocator$.class
+[debug] 	A4.tasty
+[debug] 	MemoryManagement$MemoryAllocator.tasty
+[debug] 	MemoryManagement.tasty
+[debug] 	Transformations$.tasty
+[debug] 	MemoryManagement$.tasty
+[debug] 	Transformations.tasty
+[debug] 	A4$.tasty
+[debug] 	Transformations$MachineCode.tasty
+[debug] 	Transformations$$anon$2.tasty
+[debug] 	Transformations$MachineCode$.tasty
+[debug] 	CodeBuilders$.tasty
+[debug] 	CodeBuilders.tasty
+[debug] 	MemoryManagement$Chunk$.tasty
+[debug] 	MemoryManagement$HeapSettings.tasty
+[debug] 	MemoryManagement$GarbageCollector$.tasty
+[debug] 	MemoryManagement$Chunk.tasty
+[debug] 	Transformations$$anon$1.tasty
+[debug] 	MemoryManagement$Stack$.tasty
+[debug] 	MemoryManagement$SimpleHeapAllocator$.tasty
+[debug] Registering generated classes:
+[debug] 	A4.class
+[debug] 	MemoryManagement$MemoryAllocator.class
+[debug] 	MemoryManagement.class
+[debug] 	Transformations$.class
+[debug] 	MemoryManagement$.class
+[debug] 	Transformations.class
+[debug] 	A4$.class
+[debug] 	Transformations$MachineCode.class
+[debug] 	Transformations$$anon$2.class
+[debug] 	Transformations$MachineCode$.class
+[debug] 	CodeBuilders$.class
+[debug] 	Transformations$$anon$3.class
+[debug] 	CodeBuilders.class
+[debug] 	MemoryManagement$Chunk$.class
+[debug] 	MemoryManagement$HeapSettings.class
+[debug] 	MemoryManagement$GarbageCollector$.class
+[debug] 	MemoryManagement$Chunk.class
+[debug] 	Transformations$$anon$1.class
+[debug] 	MemoryManagement$Stack$.class
+[debug] 	Transformations$$anon$4.class
+[debug] 	MemoryManagement$SimpleHeapAllocator$.class
+[debug] 	A4.tasty
+[debug] 	MemoryManagement$MemoryAllocator.tasty
+[debug] 	MemoryManagement.tasty
+[debug] 	Transformations$.tasty
+[debug] 	MemoryManagement$.tasty
+[debug] 	Transformations.tasty
+[debug] 	A4$.tasty
+[debug] 	Transformations$MachineCode.tasty
+[debug] 	Transformations$$anon$2.tasty
+[debug] 	Transformations$MachineCode$.tasty
+[debug] 	CodeBuilders$.tasty
+[debug] 	Transformations$$anon$3.tasty
+[debug] 	CodeBuilders.tasty
+[debug] 	MemoryManagement$Chunk$.tasty
+[debug] 	MemoryManagement$HeapSettings.tasty
+[debug] 	MemoryManagement$GarbageCollector$.tasty
+[debug] 	MemoryManagement$Chunk.tasty
+[debug] 	Transformations$$anon$1.tasty
+[debug] 	MemoryManagement$Stack$.tasty
+[debug] 	Transformations$$anon$4.tasty
+[debug] 	MemoryManagement$SimpleHeapAllocator$.tasty
+[debug] Removing the temporary directory used for backing up class files: C:\Users\ianto\dev\cs241e\target\scala-3.3.6\classes.bak

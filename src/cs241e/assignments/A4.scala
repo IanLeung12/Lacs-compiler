@@ -71,7 +71,10 @@ object A4 {
     * Otherwise copy the last element of the array into register 3.
     */
   lazy val lastElement: MachineCode = {
-    val code: Code = ???
+    val code: Code = 
+      ifStmt(ADD(Reg.result, Reg(2), Reg.zero), eqCmp, ADD(Reg.result, Reg.zero, Reg.zero), 
+      block(LIS(Reg.result), Word(encodeSigned(-1)), ADD(Reg(3), Reg.zero, Reg.result)), 
+      block(LIS(Reg.scratch), Word(encodeSigned(4)), MULT(Reg(2), Reg.scratch), MFLO(Reg.result), ADD(Reg.result, Reg.result, Reg(1)), LW(Reg.result, -4, Reg.result)))
     compilerA4(code)
   }
 
@@ -82,9 +85,27 @@ object A4 {
     */
   lazy val arrayMaximum: MachineCode = {
     
-    val code: Code = ???
+    val code: Code = 
+      val i = new Variable("i")
+      val max = new Variable("max")
+      val elem: Code = block(
+        read(Reg.result, i), LIS(Reg.scratch), Word(encodeSigned(4)),
+        MULT(Reg.result, Reg.scratch), MFLO(Reg.result),
+        ADD(Reg.result, Reg.result, Reg(1)), LW(Reg.result, 0, Reg.result))
+      Scope(Seq(i, max), block(
+        write(i, Reg.zero),
+        assign(max, deref(ADD(Reg.result, Reg(1)))),
+        whileLoop(read(Reg.result, i), ltCmp, ADD(Reg.result, Reg(2)),
+          block(
+            ifStmt(elem, gtCmp, read(Reg.result, max), assign(max, elem)),
+            read(Reg.scratch, i), LIS(Reg.result), Word(encodeSigned(1)),
+            ADD(Reg.scratch, Reg.scratch, Reg.result), write(i, Reg.scratch))),
+        read(Reg.result, max)))
+      
     compilerA4(code)
   }
+
+  def printChar(c: Code): Code = block(c, LIS(Reg.scratch), CPU.printAddr, SW(Reg.result, 0, Reg.scratch))
 
   /** Register 1 holds the address of the beginning of an array of 32-bit integers, each representing a character.
     * The integer zero represents a space, and each integer i (1 <= i <= 26) represents the i'th letter of the
@@ -99,7 +120,19 @@ object A4 {
   
   lazy val outputLetters: MachineCode = {
     
-    val code: Code = ???
+    val code: Code = 
+      val i = new Variable("i")
+      val elem: Code = block(
+        read(Reg.result, i), LIS(Reg.scratch), Word(encodeSigned(4)),
+        MULT(Reg.result, Reg.scratch), MFLO(Reg.result),
+        ADD(Reg.result, Reg.result, Reg(1)), LW(Reg.result, 0, Reg.result))
+      Scope(Seq(i), block(
+        write(i, Reg.zero),
+        whileLoop(read(Reg.result, i), ltCmp, ADD(Reg.result, Reg(2)),
+          block(ifStmt(elem, eqCmp, ADD(Reg.result, Reg.zero), printChar(block(LIS(Reg.result), Word(encodeSigned(32)))), printChar(binOp(elem, plus, block(LIS(Reg.result), Word(encodeSigned(64)))))), 
+            read(Reg.scratch, i), LIS(Reg.result), Word(encodeSigned(1)),
+            ADD(Reg.scratch, Reg.scratch, Reg.result), write(i, Reg.scratch)))
+      ))
     compilerA4(code)
   }
 
@@ -107,6 +140,23 @@ object A4 {
     * Your program should format this integer in base 10, print it, then print a newline character.
     */
 
-  lazy val printIntegerCode: Code = ???
+  lazy val printIntegerCode: Code = {
+    val n = new Variable("n")
+    val p = new Variable("p")
+    Scope(Seq(n, p), block(
+      write(n, Reg(1)),
+      ifStmt(read(Reg.result, n), ltCmp, ADD(Reg.result, Reg.zero, Reg.zero),
+        block(printChar(block(LIS(Reg.result), Word(encodeSigned(45)))), assign(n, binOp(ADD(Reg.result, Reg.zero, Reg.zero), minus, read(Reg.result, n))))),
+      assign(p, block(LIS(Reg.result), Word(encodeSigned(1)))),
+      whileLoop(binOp(read(Reg.result, n), divideUnsigned, read(Reg.result, p)), gtUnsignedCmp, block(LIS(Reg.result), Word(encodeSigned(9))),
+        assign(p, binOp(read(Reg.result, p), times, block(LIS(Reg.result), Word(encodeSigned(10)))))),
+      whileLoop(read(Reg.result, p), neCmp, ADD(Reg.result, Reg.zero, Reg.zero),
+        block(
+          printChar(binOp(binOp(binOp(read(Reg.result, n), divideUnsigned, read(Reg.result, p)),
+                                remainderUnsigned, block(LIS(Reg.result), Word(encodeSigned(10)))), plus, block(LIS(Reg.result), Word(encodeSigned(48))))),
+          assign(p, binOp(read(Reg.result, p), divideUnsigned, block(LIS(Reg.result), Word(encodeSigned(10))))))),
+      printChar(block(LIS(Reg.result), Word(encodeSigned(10))))
+    ))
+  }
   lazy val printInteger: MachineCode = compilerA4(printIntegerCode)
 }
