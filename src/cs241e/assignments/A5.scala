@@ -13,6 +13,8 @@
 */
 package cs241e.assignments
 
+import Assembler.*
+import cs241e.mips.*
 import ProgramRepresentation.*
 import CodeBuilders.*
 
@@ -20,14 +22,15 @@ object A5 {
   /** The code of `printInteger` from Assignment 4 encapsulated as a `Procedure`. The procedure should have
     * exactly one parameter, the integer to be printed. */
   lazy val printProcedure: Procedure = {
-    ???
-    val procedure = new Procedure("printProcedure", ???)
+    val variable = new Variable("n")
+
+    val procedure = new Procedure("printProcedure", Seq(variable))
     procedure.code = block(
       // You may add code here before and/or after `A4.printIntegerCode`. If you do not want any
       // code before or after, replace the ??? with an empty `block()`.
-      ???,
+      block(read(Reg(1), variable)),
       A4.printIntegerCode,
-      ???
+      block()
     )
     procedure
   }
@@ -41,9 +44,24 @@ object A5 {
     * Test this procedure by compiling it with `printProcedure` and running it on various arrays.
     */
   lazy val printArray: Procedure = {
-    ???
-    val procedure = new Procedure("printArray", ???)
-    procedure.code = ???
+    val addr = new Variable("addr")
+    val len = new Variable("len")
+    val i = new Variable("i")
+    val procedure = new Procedure("printArray", Seq(addr, len))
+    val elem: Code = block(
+        read(Reg.result, i), LIS(Reg.scratch), Word(encodeSigned(4)),
+        MULT(Reg.result, Reg.scratch), MFLO(Reg.result),
+        read(Reg.scratch, addr), ADD(Reg.result, Reg.result, Reg.scratch),
+        LW(Reg.result, 0, Reg.result))
+    procedure.code = Scope(Seq(i), block(
+      write(i, Reg.zero),
+      whileLoop(read(Reg.result, i), ltCmp, read(Reg.result, len), block(
+        call(printProcedure, elem),
+        assign(i, binOp(read(Reg.result, i), plus, block(LIS(Reg.result), Word(encodeSigned(1)))))
+        )
+      )
+    )
+    )
     procedure
   }
 
@@ -96,11 +114,32 @@ object A5 {
     val array = new Variable("array")
     val length = new Variable("length")
     val treeHeight = new Procedure("treeHeight", Seq(array, length))
+
+    val arr = new Variable("arr")
+    val idx = new Variable("idx")
+    val height = new Procedure("height", Seq(arr, idx))
+    val l = new Variable("l")
+    val r = new Variable("r")
+
+    def num(n: Int) = block(LIS(Reg.result), Word(encodeSigned(n)))
+    def get(array: Variable, index: Code): Code =
+      deref(binOp(read(Reg.result, array), plus, binOp(index, times, num(4))))
+
+    height.code = ifStmt(read(Reg.result, idx), eqCmp, num(-1), num(0),
+      Scope(Seq(l, r), block(
+        assign(l, call(height, read(Reg.result, arr), get(arr, binOp(read(Reg.result, idx), plus, num(1))))),
+        assign(r, call(height, read(Reg.result, arr), get(arr, binOp(read(Reg.result, idx), plus, num(2))))),
+        ifStmt(read(Reg.result, l), gtCmp, read(Reg.result, r),
+          binOp(read(Reg.result, l), plus, num(1)),
+          binOp(read(Reg.result, r), plus, num(1)))
+      ))
+    )
+      
     
-    treeHeight.code = ???
+    treeHeight.code = call(height, read(Reg.result, array), num(0))
     /* You may, but are not required to, define and use more procedures in addition to `treeHeight`.
      * `treeHeight` must be the first procedure in the sequence that is returned.
      */
-    Seq(treeHeight, ??? )
+    Seq(treeHeight, height)
   }
 }

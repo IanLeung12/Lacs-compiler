@@ -362,7 +362,17 @@ object Transformations {
             // It is made explicit here only to distinguish it from `callee`.
             val caller = currentProcedure
             val callee = call.procedure
-            ???
+            val tempvars = createTempVars(callee.parameters)
+            val args = tempvars.zip(call.arguments).map{ case (temp,arg) => assign(temp, arg) }
+            val copies = tempvars.zip(callee.parameters).map { case (temp, param) =>
+              block(read(Reg.scratch, temp), paramChunks(callee).store(Reg.result, param, Reg.scratch))}
+            Scope(tempvars, block(Block(args),
+              Stack.allocate(paramChunks(callee)),
+              Block(copies),
+              LIS(Reg.targetPC),
+              Use(callee.label),
+              JALR(Reg.targetPC)
+              ))
         }
 
         transformCode(code, fun)
@@ -374,7 +384,7 @@ object Transformations {
       val (code3, variables) = eliminateScopes(code2)
       assert(variables.distinct == variables)
 
-      val frame = Chunk(???)
+      val frame = Chunk(variables ++ Seq(currentProcedure.paramPtr, currentProcedure.dynamicLink, currentProcedure.savedPC))
 
       /** Adds a prologue and epilogue to the `code` of a procedure.
         *
@@ -402,10 +412,19 @@ object Transformations {
         */
       def addEntryExit(code: Code): Code = {
         val enter = block(
-          ???
+          ADD(Reg.savedParamPtr, Reg.result, Reg.zero),
+          Stack.allocate(frame),
+          frame.store(Reg.result, currentProcedure.dynamicLink, Reg.framePointer),
+          ADD(Reg.framePointer, Reg.result, Reg.zero),
+          frame.store(Reg.result, currentProcedure.savedPC, Reg.link),
+          frame.store(Reg.result, currentProcedure.paramPtr, Reg.savedParamPtr)
         )
         val exit = block(
-          ???
+          frame.load(Reg.framePointer, Reg.link, currentProcedure.savedPC),
+          frame.load(Reg.framePointer, Reg.framePointer, currentProcedure.dynamicLink),
+          Stack.pop,
+          Stack.pop,
+          JR(Reg.link)
         )
         block(Define(currentProcedure.label), enter, code, exit)
       }
@@ -427,7 +446,24 @@ object Transformations {
         * Hint: this method can use the `frame` from its enclosing procedure `compileProcedure`.
         */
       def eliminateVarAccessesA5(code: Code): Code = {
-        def fun: PartialFunction[Code, Code] = ???
+        def fun: PartialFunction[Code, Code] = {
+          case VarAccess(register, variable, read) if currentProcedure.parameters.contains(variable) =>
+            if (read) then
+              block(
+                frame.load(Reg.framePointer, Reg.scratch, currentProcedure.paramPtr),
+                paramChunks(currentProcedure).load(Reg.scratch, register, variable)
+              )
+            else
+              block(
+                frame.load(Reg.framePointer, Reg.scratch, currentProcedure.paramPtr),
+                paramChunks(currentProcedure).store(Reg.scratch, variable, register)
+              )
+          case VarAccess(register, variable, read) =>
+            if (read) then
+              frame.load(Reg.framePointer, register, variable)
+            else
+              frame.store(Reg.framePointer, variable, register)
+        }
 
         transformCode(code, fun)
       }
