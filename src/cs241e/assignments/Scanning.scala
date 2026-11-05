@@ -19,7 +19,15 @@ import cs241e.scanparse.DFAs.*
 /** Implementations of a DFA recognizer and a scanner. */
 object Scanning {
   /** Given a DFA and an input string, determines whether the input string is in the language specified by the DFA. */
-  def recognize(dfa: DFA, input: List[Char]): Boolean = ???
+  def recognize(dfa: DFA, input: List[Char]): Boolean = {
+    def run(input: List[Char], state: State): Boolean = input match {
+      case Nil => dfa.accepting.contains(state)
+      case c :: rest =>
+        if (dfa.transition.isDefinedAt((state, c))) run(rest, dfa.transition((state, c)))
+        else false
+    }
+    run (input, dfa.start)
+  }
 
 
 
@@ -45,8 +53,9 @@ object Scanning {
       *         of the `dfa` after it has executed from `state` on the accepted prefix
       */
     
-    def scanOne(input: List[Char], state: State, backtrack: (List[Char], State) ): (List[Char], State) =
-    ???
+    def scanOne(input: List[Char], state: State, backtrack: (List[Char], State) ): (List[Char], State) = (
+      ???
+    )
 
     /** Given a `list` and `rest` such that `list.tail.tail....tail eq rest` for some sequence of zero or more
       * .tail operations, returns a list containing the elements that are in `list` but not in `rest` in the

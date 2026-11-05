@@ -1,0 +1,17 @@
+# Build output
+target/
+project/target/
+project/project/
+
+# Bloop / Metals (IDE)
+.bloop/
+.metals/
+project/.bloop/
+project/metals.sbt
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.swp
+
+*.md
