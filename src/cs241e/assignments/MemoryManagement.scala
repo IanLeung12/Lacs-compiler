@@ -165,8 +165,20 @@ object MemoryManagement {
     val modifiedRegisters = Set(Reg.scratch, Reg.copyChunkScratch)
     require(!modifiedRegisters.contains(toRegister))
     require(!modifiedRegisters.contains(fromRegister))
-
-    ???
+    val loop = new Label("loop")
+    block(
+      LW(Reg.scratch, 0, fromRegister),
+      Define(loop),
+      LIS(Reg.copyChunkScratch),
+      Word(encodeSigned(-4)),
+      ADD(Reg.scratch, Reg.scratch, Reg.copyChunkScratch),
+      ADD(Reg.copyChunkScratch, Reg.scratch, fromRegister),
+      LW(Reg.copyChunkScratch, 0, Reg.copyChunkScratch),
+      ADD(Reg.scratch, Reg.scratch, toRegister),
+      SW(Reg.copyChunkScratch, 0 , Reg.scratch),
+      SUB(Reg.scratch, Reg.scratch, toRegister),
+      bne(Reg.scratch, Reg.zero, loop),
+    )
   }
 
   private var heapImplementation: MemoryAllocator = SimpleHeapAllocator
@@ -201,7 +213,7 @@ object MemoryManagement {
       * `ProgramRepresentation.scala`.
       */
     def allocate(chunk: Chunk): Code = block(
-      ???,
+      ADD(Reg.result, Reg.heapPointer, Reg.zero), LIS(Reg.scratch), Word(encodeSigned(chunk.bytes)), ADD(Reg.heapPointer, Reg.heapPointer, Reg.scratch),
       chunk.initialize
     )
   }

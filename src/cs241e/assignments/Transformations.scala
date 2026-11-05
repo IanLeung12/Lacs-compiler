@@ -515,7 +515,7 @@ object Transformations {
     val procedures = startProcedure(inputProcedures.head) +: inputProcedures
 
     /** The `Chunk` to store the parameters and static link of each procedure. */
-    val paramChunks: Map[Procedure, Chunk] = makeMap(procedures, procedure => ???)
+    val paramChunks: Map[Procedure, Chunk] = makeMap(procedures, procedure => Chunk(procedure.parameters :+ procedure.staticLink))
 
     /** The set of procedures whose frame needs to be allocated on the heap (instead of on the stack).
       * This includes:
@@ -523,7 +523,12 @@ object Transformations {
       * - recursively, every enclosing procedure that contains an inner procedure nested within it whose frame is
       *   allocated on the heap
       */
-    val frameOnHeap: Set[Procedure] = Set()
+    val frameOnHeap: Set[Procedure] = {
+      var closures = Set[Procedure]()
+      procedures.foreach(p => transformCode(p.code, {case c @ Closure(q) => closures += q; c}))
+      def withOuters(p: Procedure): Set[Procedure] = p.outer.map(withOuters).getOrElse(Set()) + p
+      closures.flatMap(withOuters)
+    }
 
     
 
@@ -545,7 +550,15 @@ object Transformations {
         */
       def computeStaticLink(callee: Procedure): Code = {
         val caller = currentProcedure
-        ???
+        val n = caller.depth - callee.depth + 1
+        if (callee.outer.isEmpty) then
+          ADD(Reg.result, Reg.zero, Reg.zero)
+        else if (n == 0) then
+          ADD(Reg.result, Reg.framePointer)
+        else
+          var p = caller
+          for (_ <- 1 until n) p = p.outer.get
+          read(Reg.result, p.staticLink)
       }
 
       /** Eliminate all `Call`s and `CallClosure`s from a tree of `Code` by translating them to simpler pieces
@@ -556,9 +569,65 @@ object Transformations {
         */
       def eliminateCalls(code: Code): Code = {
         val caller = currentProcedure
-        
-
-        def fun: PartialFunction[Code, Code] = ???
+        val leaveCaller = if (frameOnHeap(caller)) then
+          block(read(Reg.link, caller.savedPC), read(Reg.framePointer, caller.dynamicLink))
+          else block(
+            read(Reg.link, caller.savedPC), 
+            ADD(Reg.stackPointer, Reg.framePointer), 
+            read(Reg.framePointer, caller.dynamicLink), 
+            Stack.pop, Stack.pop
+          )
+        def fun: PartialFunction[Code, Code] = {
+          case call: Call =>
+            // Note: `caller` does not need to be used in the solution for `eliminateCalls`.
+            // It is made explicit here only to distinguish it from `callee`.
+            val callee = call.procedure
+            val tempvars = createTempVars(callee.parameters)
+            val linktemp = Variable("temp", isPointer = true)
+            val args = tempvars.zip(call.arguments).map{ case (temp,arg) => assign(temp, arg) }
+            val copies = (tempvars :+ linktemp).zip(callee.parameters :+ callee.staticLink).map { case (temp, param) =>
+              block(read(Reg.scratch, temp), paramChunks(callee).store(Reg.result, param, Reg.scratch))}
+            val allocator = if (frameOnHeap(callee)) heap else Stack
+            Scope(tempvars :+ linktemp, block(Block(args),
+              assign(linktemp, computeStaticLink(callee)),
+              allocator.allocate(paramChunks(callee)),
+              Block(copies),
+              if (call.isTail) then
+                block(
+                  leaveCaller,
+                  if (!frameOnHeap(caller) && !frameOnHeap(callee)) then
+                    block(
+                      LW(Reg.scratch, 0, Reg.result),
+                      SUB(Reg.stackPointer, Reg.stackPointer, Reg.scratch),
+                      copyChunk(Reg.stackPointer, Reg.result),
+                      ADD(Reg.result, Reg.stackPointer)
+                    )
+                  else block(),
+                  LIS(Reg.targetPC), Use(callee.label), JR(Reg.targetPC)
+                )
+              else
+                block(LIS(Reg.targetPC), Use(callee.label), JALR(Reg.targetPC))
+              ))
+          case call: CallClosure =>
+            val tempclosure = Variable("temp", isPointer = true)
+            val linktemp = Variable("static link", isPointer = true)
+            val chunk = Chunk(call.parameters :+ linktemp)
+            val tempvars = createTempVars(call.parameters)
+            val args = tempvars.zip(call.arguments).map{ case (temp,arg) => assign(temp, arg) }
+            val copies = (tempvars :+ linktemp).zip(call.parameters).map { case (temp, param) =>
+              block(read(Reg.scratch, temp), chunk.store(Reg.result, param, Reg.scratch))}
+            Scope(tempclosure +: tempvars, block(
+              assign(tempclosure, call.closure),
+              Block(args),
+              heap.allocate(chunk),
+              Block(copies),
+              read(Reg.scratch, tempclosure),
+              closureChunk.load(Reg.scratch, Reg.targetPC, closureCode),
+              closureChunk.load(Reg.scratch, Reg.scratch, closureEnvironment),
+              chunk.store(Reg.result, linktemp, Reg.scratch),
+              if (call.isTail) then block(leaveCaller, JR(Reg.targetPC)) else block(JALR(Reg.targetPC))
+              ))
+        }
 
         transformCode(code, fun)
       }
@@ -569,7 +638,21 @@ object Transformations {
         * Assignment 6, you will change the method body to actually eliminate `Closure`s.
         *
         **/
-      def eliminateClosures(code: Code): Code = code
+      def eliminateClosures(code: Code): Code = {
+        def fun: PartialFunction[Code, Code] = {
+          case Closure(procedure) =>
+            val env = new Variable("env", isPointer = true)
+            Scope(Seq(env), block(
+              assign(env, computeStaticLink(procedure)),
+              heap.allocate(closureChunk),
+              LIS(Reg.scratch), Use(procedure.label),
+              closureChunk.store(Reg.result, closureCode, Reg.scratch),
+              read(Reg.scratch, env),
+              closureChunk.store(Reg.result, closureEnvironment, Reg.scratch)
+            ))
+        }
+        transformCode(code, fun)
+      }
 
       /** Find `Call`s that appear in tail position in their containing procedure. Replace each one with the same
         * `Call` but with `isTail` set to `true`.
@@ -580,7 +663,16 @@ object Transformations {
         * As given, this method just returns the `code` unchanged. When you implement handling of tail calls in
         * Assignment 6, you will change the method body to actually detect tail calls.
         */
-      def detectTailCalls(code: Code): Code = code
+      def detectTailCalls(code: Code): Code = code match {
+        case Block(stmts) if stmts.nonEmpty => Block(stmts.init :+ detectTailCalls(stmts.last))
+        case Scope(vars, body) => Scope(vars, detectTailCalls(body))
+        case IfStmt(elseLabel, e1, comp, e2, thens, elses) => IfStmt(elseLabel, e1, comp, e2, detectTailCalls(thens), detectTailCalls(elses))
+        case call: Call => 
+          val needsCallerFrame = call.procedure.outer.contains(currentProcedure) && !frameOnHeap(currentProcedure)
+          if (needsCallerFrame) then call else call.copy(isTail = true)
+        case call: CallClosure => call.copy(isTail = true)
+        case _ => code
+      }
 
       /* Main body of phaseOne. */
 
@@ -591,7 +683,7 @@ object Transformations {
       val (code5, variables) = eliminateScopes(code4)
       assert(variables.distinct == variables)
 
-      val frame = Chunk(???)
+      val frame = Chunk(variables ++ Seq(currentProcedure.paramPtr, currentProcedure.dynamicLink, currentProcedure.savedPC))
 
       (code5, frame)
     }
@@ -625,7 +717,23 @@ object Transformations {
         * Warning: this method transforms code after `eliminateVarAccesses` has been called. Therefore, this method
         * should not introduce any new `VarAccess`es into the code (by calling `read` or `write`).
         */
-      def addEntryExit(code: Code): Code = ???
+      def addEntryExit(code: Code): Code = {
+        val enter = block(
+          ADD(Reg.savedParamPtr, Reg.result, Reg.zero),
+          if (frameOnHeap(currentProcedure)) heap.allocate(frame) else Stack.allocate(frame),
+          frame.store(Reg.result, currentProcedure.dynamicLink, Reg.framePointer),
+          ADD(Reg.framePointer, Reg.result, Reg.zero),
+          frame.store(Reg.result, currentProcedure.savedPC, Reg.link),
+          frame.store(Reg.result, currentProcedure.paramPtr, Reg.savedParamPtr)
+        )
+        val exit = block(
+          frame.load(Reg.framePointer, Reg.link, currentProcedure.savedPC),
+          frame.load(Reg.framePointer, Reg.framePointer, currentProcedure.dynamicLink),
+          if (!frameOnHeap(currentProcedure)) block(Stack.pop, Stack.pop) else block(),
+          JR(Reg.link)
+        )
+        block(Define(currentProcedure.label), enter, code, exit)
+      }
 
       /** Eliminate all `VarAccess`es from a tree of `Code` by replacing them with machine language code for
         * reading or writing the relevant variable.
@@ -650,7 +758,30 @@ object Transformations {
         * in the chunk.
         */
       def eliminateVarAccesses(code: Code): Code = {
-        def fun: PartialFunction[Code, Code] = ???
+        def fun: PartialFunction[Code, Code] = {
+          case VarAccess(register, variable, read) =>
+            def access(p: Procedure, base: Reg): Code = {
+              val pFrame = phaseOneResults(p)._2
+              val pParams = paramChunks(p)
+              if (pFrame.variables.contains(variable)) then
+                if (read) then pFrame.load(base, register, variable)
+                else pFrame.store(base, variable, register)
+              else if (pParams.variables.contains(variable)) then
+                block(
+                  pFrame.load(base, Reg.scratch, p.paramPtr),
+                  if (read) then pParams.load(Reg.scratch, register, variable)
+                  else pParams.store(Reg.scratch, variable, register)
+                )
+              else
+                block(
+                  pFrame.load(base, Reg.scratch, p.paramPtr),
+                  pParams.load(Reg.scratch, Reg.scratch, p.staticLink),
+                  access(p.outer.get, Reg.scratch)
+                )
+
+            }
+            access(currentProcedure, Reg.framePointer)
+        }
 
         transformCode(code, fun)
       }
