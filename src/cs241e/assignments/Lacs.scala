@@ -80,10 +80,25 @@ object Lacs {
     
     DFA(
       alphabet = "<>=+-*/%(){},;:! \t\n\r".toSet ++ ('A' to 'Z') ++ ('a' to 'z') ++ ('0' to '9'),
-      states = ???,
-      start = ???,
-      accepting = ???,
-      transition = ???
+      states = symbols.values.toSet ++ Set("START", "ID", "NUM", "EQ", "NE", "LE", "GE", "ARROW", "BANG", "COMMENT"),
+      start = "START",
+      accepting = symbols.values.toSet ++ Set("ID", "NUM", "EQ", "NE", "LE", "GE", "ARROW", "COMMENT"),
+      transition = {
+        case ("START", c) if ('a' to 'z').contains(c) || ('A' to 'Z').contains(c) => "ID"
+        case ("START", c) if ('1' to '9').contains(c) => "NUM"
+        case ("START", c) if symbols.contains(c) => symbols(c)
+        case ("START", '!') => "BANG"
+        case ("ID", c) if ('a' to 'z').contains(c) || ('A' to 'Z').contains(c) || ('0' to '9').contains(c) => "ID"
+        case ("BECOMES", '=') => "EQ"
+        case ("LT", '=') => "LE"
+        case ("GT", '=') => "GE"
+        case ("BANG", '=') => "NE"
+        case ("BECOMES", '>') => "ARROW"
+        case ("SLASH", '/') => "COMMENT"
+        case ("NUM", c) if ('0' to '9').contains(c) => "NUM"
+        case ("COMMENT", c) if c != '\n' => "COMMENT"
+        
+      }
     )
   }
 
@@ -99,7 +114,22 @@ object Lacs {
     * {ID, DEF, VAR, INT, IF, ELSE, NUM}
     * {EQ, NE, LT, LE, GT, GE, BECOMES, ARROW}
    */
-  def scan(input: String): Seq[Token] = { ??? }
+  def scan(input: String): Seq[Token] = { 
+    val raw = Scanning.maximalMunchScan(dfa, input)
+
+    val relabeled = raw.map(t => 
+      if (t.kind == "ID" && keywords.contains(t.lexeme)) then Token(t.lexeme.toUpperCase, t.lexeme)
+      else if (t.kind == "ZERO") then Token("NUM", t.lexeme)
+      else t)
+
+    val idset = Set("ID", "DEF", "VAR", "INT", "IF", "ELSE", "NUM")
+    val cmpset = Set("EQ", "NE", "LT", "LE", "GT", "GE", "BECOMES", "ARROW")
+    relabeled.zip(relabeled.drop(1)).foreach { (a,b) =>
+      if ((idset.contains(a.kind) && idset.contains(b.kind)) || cmpset.contains(a.kind) && cmpset.contains(b.kind)) sys.error(s"Consecutive pair  ${a.lexeme} ${b.lexeme} not allowed in Lacs!") }
+
+    val filtered = relabeled.filter(t => !(t.kind == "WHITESPACE" || t.kind == "COMMENT"))
+    Token("BOF") +: filtered :+ Token("EOF")
+  }
 
   /** The grammar for the Lacs programming language copied from the language specification. */
   val grammar = parseGrammar("""

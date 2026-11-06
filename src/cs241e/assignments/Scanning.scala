@@ -37,7 +37,6 @@ object Scanning {
     * appropriate error message.
     */
   def maximalMunchScan(dfa: DFA, input: String): Seq[Token] = {
-    
 
     /** Scans a single token. More precisely, finds the longest prefix of `input` accepted by `dfa` if the `dfa`
       * starts executing in `state`.
@@ -53,9 +52,14 @@ object Scanning {
       *         of the `dfa` after it has executed from `state` on the accepted prefix
       */
     
-    def scanOne(input: List[Char], state: State, backtrack: (List[Char], State) ): (List[Char], State) = (
-      ???
-    )
+    def scanOne(input: List[Char], state: State, backtrack: (List[Char], State) ): (List[Char], State) = {
+      val newBt = if (dfa.accepting.contains(state)) (input, state) else backtrack
+      input match {
+        case c :: rest if dfa.transition.isDefinedAt((state, c)) => scanOne(rest, dfa.transition((state, c)), newBt)
+        case _  => newBt
+      }
+    }
+  
 
     /** Given a `list` and `rest` such that `list.tail.tail....tail eq rest` for some sequence of zero or more
       * .tail operations, returns a list containing the elements that are in `list` but not in `rest` in the
@@ -83,7 +87,14 @@ object Scanning {
       * This method can also be implemented using a loop, and you are free to do so if you prefer.
       */
     
-    def recur(input: List[Char], accumulator: List[Token] = List.empty): List[Token] = ???
+    def recur(input: List[Char], accumulator: List[Token] = List.empty): List[Token] = input match {
+      case Nil => accumulator
+      case _ => 
+        val (rest, state) = scanOne(input, dfa.start, (input, dfa.start))
+        if (rest eq input) sys.error(s"Input: {$input} invalid!") 
+        else
+          recur(rest, Token(state, listDiff(input, rest).mkString) :: accumulator)
+    }
 
     recur(input.toList).reverse
   }
