@@ -44,7 +44,41 @@ object Parsing {
       *
       * If `lhs` does not derive this substring of the input, returns `None`.
       */
-    def recur(lhs: List[String], from: Int, length: Int): Option[Seq[Tree]] = { ??? }
+    def recur(lhs: List[String], from: Int, length: Int): Option[Seq[Tree]] = {
+      val key = (lhs, from, length)
+      if (memo.contains(key)) memo(key)
+      else {
+        memo(key) = None
+        def parseFun(lhs: List[String], from: Int, length: Int): Option[Seq[Tree]] = lhs match {
+          case Nil => if (length == 0) Some(Seq()) else None
+          case List(sym) if grammar.terminals(sym) => 
+            if (length == 1 && input(from).kind == sym) Some(Seq(new Tree(input(from)))) else None
+          case List(sym) =>
+            var out: Option[Seq[Tree]] = None
+            for (p <- grammar.productionsExpanding(sym)) {
+              if (out == None) {
+                val children = recur(p.rhs.toList, from, length)
+                if (children != None) out = Some(Seq(new Tree(Token(sym), children.get)))
+              }
+            }
+            out
+          case first :: rest => 
+            var out: Option[Seq[Tree]] = None
+            for (i <- 0 to length) {
+              if (out == None) {
+                val lTree = recur(List(first), from, i)
+                if (lTree != None) {
+                  val rTree = recur(rest, from + i, length - i)
+                  if (rTree != None) out = Some(lTree.get ++ rTree.get)
+                }
+              }
+            }
+            out
+        }
+        memo(key) = parseFun(lhs, from, length)
+        memo(key)
+      }
+     }
 
     recur(List(grammar.start), 0, input.size).map(_.head)
   }
@@ -55,5 +89,48 @@ object Parsing {
     *
     * Note: Optional, for bonus only.
     */
-  def parseEarley(grammar: Grammar, input: IndexedSeq[String]): Boolean = { ??? }
+  def parseEarley(grammar: Grammar, input: IndexedSeq[String]): Boolean = { 
+    case class Item(rule: Int, dot: Int, origin: Int)
+    val chart = IndexedSeq.fill(input.size + 1)(mutable.Set[Item]())
+    val work = mutable.Queue[Item]()
+    var current = 0
+    for ((p, r) <- grammar.productions.zipWithIndex if p.lhs == grammar.start) {
+      chart(0) += Item(r, 0, 0)
+    }
+    def prod(item: Item): Production = grammar.productions(item.rule)
+    def complete(item: Item): Boolean = item.dot == prod(item).rhs.size
+    def next(item: Item): String = prod(item).rhs(item.dot)
+    def add(k: Int, item: Item): Unit = if (chart(k).add(item) && k == current) work.enqueue(item)
+    val nullable = mutable.Set[String]()
+    var changed = true
+    while (changed) {
+      changed = false
+      for (p <- grammar.productions)
+        if (p.rhs.forall(nullable) && nullable.add(p.lhs)) changed = true
+    }
+
+    for (i <- 0 to input.size) {
+      current = i
+      work.clear()
+      work ++= chart(i)
+      while (work.nonEmpty) {
+        val item = work.dequeue()
+        if (complete(item)) {
+          val b = prod(item).lhs
+          for (w <- chart(item.origin).toList if !complete(w) && next(w) == b)
+            add(i, w.copy(dot = w.dot + 1))
+        } else if (grammar.terminals(next(item))) {
+          if (i < input.size && input(i) == next(item))
+          chart(i + 1) += item.copy(dot = item.dot + 1)
+        } else {
+          val b = next(item)
+          for ((p, r) <- grammar.productions.zipWithIndex if p.lhs == b)
+            add(i, Item(r, 0, i))
+          if (nullable(b))
+            add(i, item.copy(dot = item.dot + 1))
+        }
+      }
+    }
+    chart(input.size).exists(it => complete(it) && it.origin == 0 && prod(it).lhs == grammar.start)
+   }
 }
