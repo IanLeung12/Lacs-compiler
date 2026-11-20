@@ -43,7 +43,11 @@ object Typer {
     val types = collect(tree, "type")
     require(types.size == 1)
 
-    ???
+    if (types(0).children.head.lhs.kind == "INT") then
+      IntType
+    else
+      val Seq(_, typesopt, _, _, retType) = types(0).children
+      FunctionType(collect(typesopt, "type").map(parseType), parseType(retType))
   }
 
   /** A variable combined with its declared type. */
@@ -58,7 +62,8 @@ object Typer {
 
   /** Given a tree containing subtrees rooted at "vardef", creates a `TypedVariable` for each such tree. */
   def parseVarDefs(tree: Tree): Seq[TypedVariable] = {
-    collect(tree, "vardef").map{ varDef => ??? }
+    collect(tree, "vardef").map{ varDef => val tpe = parseType(varDef.children(2))
+      TypedVariable(makeVariable(varDef.children(0).lhs.lexeme, tpe), tpe) }
   }
 
   /** Call `sys.error()` if any `String` occurs in `names` multiple times. */
@@ -80,33 +85,33 @@ object Typer {
     val Seq(_, id, _, parmsopt, _, _, retTypeTree, _, _, vardefs, defdefs, expras, _) = tree.children
 
     /** The name of the procedure. */
-    val name: String = ???
+    val name: String = id.lhs.lexeme
 
     /** The parameters of the procedure. */
-    val parms: Seq[TypedVariable] = ???
+    val parms: Seq[TypedVariable] = parseVarDefs(parmsopt)
 
     /** The variables declared in the procedure. */
-    val variables: Seq[TypedVariable] = ???
+    val variables: Seq[TypedVariable] = parseVarDefs(vardefs)
 
     /** The declared return type of the procedure. */
-    val returnType: Type = ???
+    val returnType: Type = parseType(retTypeTree)
 
     /** The type of the procedure. */
-    val tpe: FunctionType = ???
+    val tpe: FunctionType = FunctionType(parms.map(p => p.tpe), returnType)
 
     /** The new `Procedure` object that will represent this procedure. */
-    val procedure: Procedure = ???
+    val procedure: Procedure = new Procedure(name, parms.map(p => p.variable), outer.map(p => p.procedure))
 
     /** The `ProcedureScope`s of the nested procedures that are immediately nested within this procedure.
       *
       * Note: this `val` will recursively call `new ProcedureScope(...)`.
       */
-    val subProcedures: Seq[ProcedureScope] = ???
+    val subProcedures: Seq[ProcedureScope] = collect(defdefs, "defdef").map(d => new ProcedureScope(d, Some(this)))
 
     /** The names of parameters, variables, and nested procedures that are newly defined within this procedure
       * (as opposed to being inherited from some outer procedure).
       */
-    val newNames: Seq[String] = ???
+    val newNames: Seq[String] = parms.map(_.variable.name) ++ variables.map(_.variable.name) ++ subProcedures.map(_.name)
     checkDuplicates(newNames)
 
     /** Create and return a symbol table to be used when type-checking the body of this procedure. It
@@ -117,7 +122,11 @@ object Typer {
       * current procedure is nested, or, if the current procedure is a top-level procedure, a symbol
       * table containing the names of all of the top-level procedures).
       */
-    def symbolTable(outerSymbolTable: SymbolTable): SymbolTable = ???
+    def symbolTable(outerSymbolTable: SymbolTable): SymbolTable = 
+      outerSymbolTable ++
+        parms.map(p => p.variable.name -> p) ++
+        variables.map(v => v.variable.name -> v) ++
+        subProcedures.map(s => s.name -> s)
 
     /** Returns a sequence containing `this` `ProcedureScope` and the `ProcedureScope`s for all procedures
       * declared inside of this procedure, including those nested recursively within other nested procedures.
@@ -126,7 +135,7 @@ object Typer {
       * one place you can read about it is here:
       * http://www.artima.com/pins1ed/working-with-lists.html#sec:higher-order-methods
       */
-    def descendantScopes: Seq[ProcedureScope] = ???
+    def descendantScopes: Seq[ProcedureScope] = this +: subProcedures.flatMap(child => child.descendantScopes) 
 
     override def toString = s"ProcedureScope for $name"
   }
@@ -166,7 +175,45 @@ object Typer {
       */
     def typeOf(tree: Tree): Type = {
       def fun: Type = {
-        ???
+        tree.production match {
+          case "expras expra SEMI expras" => 
+            typeOf(tree.children(0)) 
+            typeOf(tree.children(2))
+          case "expras expra" | "expra expr" | "expr term" | "term factor" => typeOf(tree.children(0))
+          case "expra ID BECOMES expr" =>
+            val Seq(id, _, rhs) = tree.children
+            symbolTable.get(id.lhs.lexeme) match {
+              case Some(tv: TypedVariable) => mustEqual(typeOf(rhs), tv.tpe)
+              case Some(_: ProcedureScope) => sys.error(s"Cannot assign to procedure ${id.lhs.lexeme}")
+              case None                    => sys.error(s"Undeclared variable ${id.lhs.lexeme}")
+            }
+          case "expr IF LPAREN test RPAREN LBRACE expras RBRACE ELSE LBRACE expras RBRACE" => 
+            val Seq(_, _, test, _, _, thens, _, _, _, elses, _) = tree.children
+            val Seq(l, _, r) = test.children
+            mustEqual(typeOf(l), IntType)
+            mustEqual(typeOf(r), IntType)
+            mustEqual(typeOf(thens), typeOf(elses))
+          case "expr expr PLUS term" | "expr expr MINUS term" |
+               "term term STAR factor" | "term term SLASH factor" | "term term PCT factor" =>
+            mustEqual(typeOf(tree.children(0)), IntType)
+            mustEqual(typeOf(tree.children(2)), IntType)
+          case "factor ID" => symbolTable.get(tree.children(0).lhs.lexeme) match {
+            case Some(TypedVariable(_, tpe)) => tpe
+            case Some(p: ProcedureScope) => p.tpe
+            case _ => sys.error(s"Undeclared identifier ${tree.children(0).lhs.lexeme}" )
+          }
+          case "factor NUM" => IntType
+          case "factor LPAREN expr RPAREN" => typeOf(tree.children(1))
+          case "factor factor LPAREN argsopt RPAREN" => typeOf(tree.children(0)) match {
+            case FunctionType(params, ret) => 
+              val args = collect(tree.children(2), "expr")
+              if (params.size != args.size) sys.error(s"Expected ${params.size} arguments, got ${args.size}")
+              args.zip(params).foreach { (arg, p) => mustEqual(typeOf(arg), p) }
+              ret
+            case _ => sys.error("Cannot call a number")
+          }
+          case p => sys.error(s"typeOf: unhandled production $p")
+        }
       }
       treeToType.getOrElseUpdate(tree, fun)
     }
