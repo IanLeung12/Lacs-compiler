@@ -73,7 +73,7 @@ object MemoryManagement {
       * Map('a' -> 0, 'b' -> 2, 'c' -> 4)
       *
       */
-    private val variableToOffset: Map[Variable, Int] = variables.zipWithIndex.map{case (vari, index) => (vari, 8 + index*4)}.toMap
+    private val variableToOffset: Map[Variable, Int] = sortedVariables.zipWithIndex.map{case (vari, index) => (vari, 8 + index*4)}.toMap
 
     /** Generate code to load the value at the offset corresponding to `variable` into `register`.
       *
@@ -104,8 +104,9 @@ object MemoryManagement {
       * word 1 of the `Chunk`.
       */
     def initialize: Code = {
-      var code = Seq[Code](LIS(Reg.scratch), Word(encodeSigned(bytes)), SW(Reg.scratch, 0, Reg.result))
-      code = code ++ variables.map(v => store(Reg.result, v, Reg.zero))
+      var code = Seq[Code](LIS(Reg.scratch), Word(encodeSigned(bytes)), SW(Reg.scratch, 0, Reg.result),
+                           LIS(Reg.scratch), Word(encodeSigned(sortedVariables.count(_.isPointer))), SW(Reg.scratch, 4, Reg.result))
+      code = code ++ sortedVariables.map(v => store(Reg.result, v, Reg.zero))
       Block(code)
     }
   }
@@ -251,11 +252,22 @@ object MemoryManagement {
     val allocateProc = new Procedure("allocateProc", Seq(allocateProc_bytes))
     
     val collectGarbage = new Procedure("collectGarbage", Seq())
-    
+
+    /** Next free address in to-space during a collection. Must be declared in a `Scope` in `collectGarbage.code`. */
+    val free = new Variable("free")
+    val cp_block = new Variable("cp_block")
+    /** copy(block): if `block` points into from-space, copies it to to-space (once) and returns its new address. */
+    val copy = new Procedure("copy", Seq(cp_block), Some(collectGarbage))
+
+    val fp_block = new Variable("fp_block")
+    val fp_i     = new Variable("fp_i")
+    val forwardPtrs = new Procedure("forwardPtrs", Seq(fp_block), Some(collectGarbage))
+    def const(n: Long): Code = block(LIS(Reg.result), Word(encodeSigned(n)))
+
     /** The sequence of all procedures required by memory allocator. This sequence must
       * contain `allocateProc` and `collectGarbage`, as well as any additional helper procedures that you define.
       */
-    def procedures: Seq[Procedure] = Seq(allocateProc, collectGarbage)
+    def procedures: Seq[Procedure] = Seq(allocateProc, collectGarbage, copy, forwardPtrs)
     
     /** Code of the `allocateProc` procedure, which allocates an area of `allocateProc_bytes` consecutive bytes in memory
       * and places the address of the beginning of that area in `Reg.result`.
@@ -264,7 +276,25 @@ object MemoryManagement {
       * free up space. If there is still not enough space after the garbage collection pass, the behaviour of
       * `allocateProc` is undefined.
       */
-    allocateProc.code = ???
+    allocateProc.code = {
+      val elseLabel = new Label("elseLabel")
+      block(
+      IfStmt(elseLabel, block(
+          read(Reg.scratch, allocateProc_bytes),
+          ADD(Reg.result, Reg.heapPointer, Reg.scratch)
+          ),
+        gtCmp(elseLabel),
+          ADD(Reg.result, Reg.fromSpaceEnd, Reg.zero),
+        block(
+          call(collectGarbage),
+        ),
+        block()
+        ),
+        ADD(Reg.result, Reg.heapPointer, Reg.zero),
+        read(Reg.scratch, allocateProc_bytes),
+        ADD(Reg.heapPointer, Reg.heapPointer, Reg.scratch)
+    )
+    }
 
     /** Generate the code to call the `allocateProc` procedure to allocate enough memory to hold `chunk` and place
       * the address of the allocated `Chunk` in `Reg.result`. This code should be followed by the code
@@ -276,11 +306,64 @@ object MemoryManagement {
       * the `allocateProc` procedure must be implemented directly in terms of simpler `Code`s.
       */
     def allocate(chunk: Chunk): Code = { 
+      val paramChunk = Chunk(allocateProc.parameters :+ allocateProc.staticLink)
       block(
-        ???,
-        chunk.initialize
+        Stack.allocate(paramChunk),
+        LIS(Reg.scratch),
+        Word(encodeSigned(chunk.bytes)),
+        paramChunk.store(Reg.stackPointer, allocateProc_bytes, Reg.scratch),
+        LIS(Reg.targetPC),
+        Use(allocateProc.label),
+        JALR(Reg.targetPC),
+        chunk.initialize,
       )
     }
+
+    copy.code = {
+      def blockAddr: Code = read(Reg.result, cp_block)
+      def word1Addr: Code = binOp(blockAddr, plus, const(4))
+      def freeAddr: Code = read(Reg.result, free)
+      // From-space is [fromSpaceEnd - memSize/4, fromSpaceEnd). Reg.fromSpaceEnd must not change until the GC ends.
+      def fromSpaceStart: Code =
+        block(LIS(Reg.scratch), Word(encodeSigned(memSize / 4)), SUB(Reg.result, Reg.fromSpaceEnd, Reg.scratch))
+      def fromSpaceEnd: Code = ADD(Reg.result, Reg.fromSpaceEnd, Reg.zero)
+
+      ifStmt(blockAddr, geCmp, fromSpaceStart,
+        ifStmt(blockAddr, ltCmp, fromSpaceEnd,
+          block(
+            ifStmt(deref(blockAddr), geCmp, const(0),   // size >= 0: not copied yet
+              block(
+                read(Reg.scratchPtrForGC, cp_block),
+                read(Reg.result, free),
+                copyChunk(Reg.result, Reg.scratchPtrForGC),
+                assignToAddr(word1Addr, freeAddr),                                // forwarding address
+                assignToAddr(blockAddr, binOp(const(0), minus, deref(freeAddr))), // mark as copied
+                assign(free, binOp(freeAddr, plus, deref(freeAddr)))              // free += size of copy
+              )
+            ),
+            deref(word1Addr)   // return forwarding address
+          ),
+          blockAddr            // past from-space end: return unchanged
+        ),
+        blockAddr              // before from-space start: return unchanged
+      )
+    }
+
+    def slot: Code =
+        binOp(read(Reg.result, fp_block), plus,
+          binOp(const(8), plus, binOp(const(4), times, read(Reg.result, fp_i))))
+    forwardPtrs.code = Scope(Seq(fp_i), block(
+      assign(fp_i, const(0)),
+      whileLoop(
+        read(Reg.result, fp_i), ltCmp,
+        deref(binOp(read(Reg.result, fp_block), plus, const(4))),   // pointer count
+        block(
+          assignToAddr(slot, call(copy, deref(slot))),
+          assign(fp_i, binOp(read(Reg.result, fp_i), plus, const(1)))
+        )
+      )
+    ))
+
 
     /** The code of the procedure that performs a garbage collection pass over the heap. The procedure should take
       * zero parameters, and it should return in Reg.result an `Int`, the total number of bytes of memory
@@ -291,7 +374,38 @@ object MemoryManagement {
       * is stored on the stack, not on the heap. Thus, you may assume that the dynamic link in the `collectGarbage`
       * procedure points to what was the top of the stack before the `collectGarbage` procedure was called.
       */
-    collectGarbage.code = ???
+    val elseLabel = new Label("elseLabel")
+    val scan    = new Variable("scan")
+    val toStart = new Variable("toStart")
+
+    collectGarbage.code = Scope(Seq(free, scan, toStart), block(
+      assign(toStart, IfStmt(elseLabel, 
+                          ADD(Reg.result, Reg.fromSpaceEnd, Reg.zero), 
+                          eqCmp(elseLabel), 
+                          block(LIS(Reg.result), heapMiddle),
+                          block(LIS(Reg.result), heapMiddle),
+                          block(LIS(Reg.result), heapStart))),
+      assign(free, read(Reg.result, toStart)),
+
+      assign(scan, read(Reg.result, collectGarbage.dynamicLink)),
+      whileLoop(read(Reg.result, scan), ltCmp, block(LIS(Reg.result), CPU.maxAddr),
+        block(
+          call(forwardPtrs, read(Reg.result, scan)),
+          assign(scan, binOp(read(Reg.result, scan), plus, deref(read(Reg.result, scan))))
+        )),
+
+      assign(scan, read(Reg.result, toStart)),
+      whileLoop(read(Reg.result, scan), ltCmp, read(Reg.result, free),
+        block(
+          call(forwardPtrs, read(Reg.result, scan)),
+          assign(scan, binOp(read(Reg.result, scan), plus, deref(read(Reg.result, scan))))
+        )),
+
+      binOp(read(Reg.result, toStart), plus, const(memSize / 4)),
+      ADD(Reg.fromSpaceEnd, Reg.result, Reg.zero),
+      read(Reg.heapPointer, free),
+      binOp(read(Reg.result, free), minus, read(Reg.result, toStart))
+    ))
   }
 
   /** Runs the provided Scala code block using the GarbageCollector implementation of the heap. */

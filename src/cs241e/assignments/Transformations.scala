@@ -720,11 +720,17 @@ object Transformations {
       def addEntryExit(code: Code): Code = {
         val enter = block(
           ADD(Reg.savedParamPtr, Reg.result, Reg.zero),
-          if (frameOnHeap(currentProcedure)) heap.allocate(frame) else Stack.allocate(frame),
+          Stack.allocate(frame),
           frame.store(Reg.result, currentProcedure.dynamicLink, Reg.framePointer),
           ADD(Reg.framePointer, Reg.result, Reg.zero),
           frame.store(Reg.result, currentProcedure.savedPC, Reg.link),
-          frame.store(Reg.result, currentProcedure.paramPtr, Reg.savedParamPtr)
+          frame.store(Reg.result, currentProcedure.paramPtr, Reg.savedParamPtr),
+          if (frameOnHeap(currentProcedure)) block(
+            heap.allocate(frame),
+            copyChunk(Reg.result, Reg.framePointer),
+            ADD(Reg.framePointer, Reg.result, Reg.zero),
+            Stack.pop
+          ) else block()
         )
         val exit = block(
           frame.load(Reg.framePointer, Reg.link, currentProcedure.savedPC),
